@@ -1,0 +1,5177 @@
+[
+{
+"id": "057900",
+"src": "9935dfb5a4d3",
+"en": "PAUSE"
+},
+{
+"id": "057908",
+"src": "9c04854d2eec",
+"en": "Abandoned Bldg."
+},
+{
+"id": "057910",
+"src": "c6ad63b90263",
+"en": "Space Bureau"
+},
+{
+"id": "057918",
+"src": "0ba56a6cb76f",
+"en": "Tanker"
+},
+{
+"id": "057924",
+"src": "6c1ac919929f",
+"en": "Factory"
+},
+{
+"id": "05792C",
+"src": "db8a5a29ab51",
+"en": "Warehouse"
+},
+{
+"id": "057934",
+"src": "fa439fa901d1",
+"en": "Undersea Center"
+},
+{
+"id": "057944",
+"src": "b9a1264762a9",
+"en": "Stadium"
+},
+{
+"id": "057950",
+"src": "0513a0e7f2dc",
+"en": "Hospital"
+},
+{
+"id": "057958",
+"src": "327cdf816423",
+"en": "Elementary School"
+},
+{
+"id": "057960",
+"src": "5b7a4ca4a714",
+"en": "Conference Hall"
+},
+{
+"id": "057968",
+"src": "a2373c712191",
+"en": "Gas Tank"
+},
+{
+"id": "057974",
+"src": "15f5604771d1",
+"en": "Defense Center"
+},
+{
+"id": "057984",
+"src": "84af53978421",
+"en": "Osaka Castle"
+},
+{
+"id": "05798C",
+"src": "53a0a8ae2fb5",
+"en": "Science Patrol HQ"
+},
+{
+"id": "057998",
+"src": "c07d564bb430",
+"en": "Science Center"
+},
+{
+"id": "0579A8",
+"src": "203b1c40f154",
+"en": "Building"
+},
+{
+"id": "0579B0",
+"src": "0239385da461",
+"en": "Giant Yapool"
+},
+{
+"id": "0579C0",
+"src": "a7afafed42cb",
+"en": "Supply Truck"
+},
+{
+"id": "0579C8",
+"src": "b7841a88c1aa",
+"en": "Supply Plane"
+},
+{
+"id": "0579D0",
+"src": "fd0d74ea0bb9",
+"en": "??? Spaceship"
+},
+{
+"id": "0579E0",
+"src": "c80fbc8aea9e",
+"en": "Zelan Spaceship"
+},
+{
+"id": "0579F0",
+"src": "2488cbf1620b",
+"en": "Bat Spaceship"
+},
+{
+"id": "057A00",
+"src": "e1248da4e7e6",
+"en": "Nackle Spaceship"
+},
+{
+"id": "057A10",
+"src": "cadbefee6adc",
+"en": "Ultra Bracelet"
+},
+{
+"id": "057A28",
+"src": "f8c1f1332f49",
+"en": "Kato"
+},
+{
+"id": "057A34",
+"src": "7b17eb7b7a90",
+"en": "Go"
+},
+{
+"id": "057A3C",
+"src": "5e1a33ab73e2",
+"en": "Alien Baltan Jr."
+},
+{
+"id": "057A50",
+"src": "368052d4962f",
+"en": "Alien Bat"
+},
+{
+"id": "057A5C",
+"src": "9624b88950cb",
+"en": "Yametaranse"
+},
+{
+"id": "057A6C",
+"src": "c6a3d8aaf30e",
+"en": "Black King"
+},
+{
+"id": "057A7C",
+"src": "ea42337a20ec",
+"en": "Barricane"
+},
+{
+"id": "057A88",
+"src": "bc71ee900f24",
+"en": "Bemstar"
+},
+{
+"id": "057A94",
+"src": "23eb5d468992",
+"en": "Seagorath"
+},
+{
+"id": "057AA0",
+"src": "f841c51f3f65",
+"en": "Seamons"
+},
+{
+"id": "057AAC",
+"src": "66b693f2f161",
+"en": "Twin Tail"
+},
+{
+"id": "057ABC",
+"src": "00da73ae6b9b",
+"en": "Gudon"
+},
+{
+"id": "057AC4",
+"src": "e34e8e799284",
+"en": "Takkong"
+},
+{
+"id": "057AD0",
+"src": "b3313bb5ea6e",
+"en": "MAT Arrow 2"
+},
+{
+"id": "057AE4",
+"src": "fa6b01ed3732",
+"en": "MAT Arrow 1"
+},
+{
+"id": "057AF8",
+"src": "494018f6cf25",
+"en": "MAT Gyro"
+},
+{
+"id": "057B08",
+"src": "7be34e921580",
+"en": "Oka"
+},
+{
+"id": "057B14",
+"src": "ad782d91ec66",
+"en": "Ueno"
+},
+{
+"id": "057B20",
+"src": "61196c92a535",
+"en": "Kishida"
+},
+{
+"id": "057B2C",
+"src": "6ff1cf095c69",
+"en": "Minami"
+},
+{
+"id": "057B38",
+"src": "75c561cbc047",
+"en": "Ibuki"
+},
+{
+"id": "057B44",
+"src": "5232280e17a2",
+"en": "Kato"
+},
+{
+"id": "057B50",
+"src": "b798be8de894",
+"en": "Go"
+},
+{
+"id": "057B5C",
+"src": "9cd05095545b",
+"en": "Ultraman Jack"
+},
+{
+"id": "057B74",
+"src": "7805e1846964",
+"en": "Ghose Spaceship"
+},
+{
+"id": "057B84",
+"src": "5bc817772168",
+"en": "Pedan Spaceship"
+},
+{
+"id": "057B94",
+"src": "db7bdf900f44",
+"en": "Iyros Spaceship"
+},
+{
+"id": "057BA4",
+"src": "a06b8ee42d6a",
+"en": "Pitt Spaceship"
+},
+{
+"id": "057BB4",
+"src": "9e1580c98fa2",
+"en": "Cool Spaceship"
+},
+{
+"id": "057BC4",
+"src": "4746c2d7e052",
+"en": "King Joe Part D"
+},
+{
+"id": "057BD8",
+"src": "dffa8914bdd1",
+"en": "King Joe Part C"
+},
+{
+"id": "057BEC",
+"src": "1c60cf2e7ba8",
+"en": "King Joe Part B"
+},
+{
+"id": "057C00",
+"src": "889fa5bec23f",
+"en": "King Joe Part A"
+},
+{
+"id": "057C14",
+"src": "70578babed6f",
+"en": "Fake Amagi"
+},
+{
+"id": "057C20",
+"src": "8e8cc3c97355",
+"en": "Fake Furuhashi"
+},
+{
+"id": "057C30",
+"src": "ddf6b7068362",
+"en": "Toy Fighter"
+},
+{
+"id": "057C40",
+"src": "7b8a2238c96e",
+"en": "Toy Tank"
+},
+{
+"id": "057C4C",
+"src": "685e053dab25",
+"en": "Agira"
+},
+{
+"id": "057C54",
+"src": "b7579d70dfa0",
+"en": "Miclas"
+},
+{
+"id": "057C60",
+"src": "d76a66e2d9f6",
+"en": "Windom"
+},
+{
+"id": "057C6C",
+"src": "cca0eb9942e1",
+"en": "Pandon"
+},
+{
+"id": "057C78",
+"src": "656b3eda4f6f",
+"en": "Fake Ultraseven"
+},
+{
+"id": "057C90",
+"src": "fe2a1a7b2ac5",
+"en": "Guts Spaceship"
+},
+{
+"id": "057CA0",
+"src": "f7b19a93f34d",
+"en": "Alien Guts"
+},
+{
+"id": "057CAC",
+"src": "4993ff59cb68",
+"en": "Dinosaur Tank"
+},
+{
+"id": "057CB8",
+"src": "1a8582a4c585",
+"en": "Yu-Tom"
+},
+{
+"id": "057CC4",
+"src": "866aac7a73bf",
+"en": "King Joe"
+},
+{
+"id": "057CD4",
+"src": "9157f8239617",
+"en": "Alien Iyros"
+},
+{
+"id": "057CE4",
+"src": "1be678582d3e",
+"en": "Icarus Spaceship"
+},
+{
+"id": "057CF4",
+"src": "bd735488873a",
+"en": "Alien Icarus"
+},
+{
+"id": "057D04",
+"src": "b57b3fbcd3ea",
+"en": "Metron Spaceship"
+},
+{
+"id": "057D14",
+"src": "a4e3953fd11f",
+"en": "Alien Metron"
+},
+{
+"id": "057D24",
+"src": "650c83bc568d",
+"en": "Eleking"
+},
+{
+"id": "057D30",
+"src": "d1edbb3ab85d",
+"en": "Station Hawk 2"
+},
+{
+"id": "057D48",
+"src": "e2341792f3da",
+"en": "Station Hawk 1"
+},
+{
+"id": "057D60",
+"src": "2f244b8f526d",
+"en": "Magma Riser"
+},
+{
+"id": "057D70",
+"src": "97b10ae1c867",
+"en": "Pointer"
+},
+{
+"id": "057D7C",
+"src": "98f4f08305e1",
+"en": "Hydranger"
+},
+{
+"id": "057D90",
+"src": "0bb09e679451",
+"en": "Ultra Hawk 3"
+},
+{
+"id": "057DA4",
+"src": "26cdf8c79fb9",
+"en": "Ultra Hawk 2"
+},
+{
+"id": "057DB8",
+"src": "df74ca5c422a",
+"en": "Ultra Hawk 1 Gamma"
+},
+{
+"id": "057DD0",
+"src": "0464b7be0f91",
+"en": "Ultra Hawk 1 Beta"
+},
+{
+"id": "057DE8",
+"src": "b8d773a84836",
+"en": "Ultra Hawk 1 Alpha"
+},
+{
+"id": "057E00",
+"src": "9771e915402d",
+"en": "Ultra Hawk 1"
+},
+{
+"id": "057E14",
+"src": "5684cae0249e",
+"en": "Kurata"
+},
+{
+"id": "057E20",
+"src": "aaaef2922a8e",
+"en": "Anne"
+},
+{
+"id": "057E2C",
+"src": "fb33f47a6de4",
+"en": "Amagi"
+},
+{
+"id": "057E38",
+"src": "28a6cdaaf7dc",
+"en": "Soga"
+},
+{
+"id": "057E44",
+"src": "c5fe1bc656a5",
+"en": "Furuhashi"
+},
+{
+"id": "057E54",
+"src": "921265c07c9c",
+"en": "Kiriyama"
+},
+{
+"id": "057E64",
+"src": "d14d04185a1f",
+"en": "Dan"
+},
+{
+"id": "057E70",
+"src": "c5cf347bfc68",
+"en": "Ultraseven"
+},
+{
+"id": "057E80",
+"src": "8d796e985ab7",
+"en": "Zarab Spaceship"
+},
+{
+"id": "057E90",
+"src": "c8f8cc86b112",
+"en": "Pigmon"
+},
+{
+"id": "057E9C",
+"src": "0e4d0b0c782f",
+"en": "Jamila"
+},
+{
+"id": "057EA8",
+"src": "0e7305f2af60",
+"en": "Zetton"
+},
+{
+"id": "057EB4",
+"src": "84756021e924",
+"en": "Geronimon"
+},
+{
+"id": "057EC4",
+"src": "5c3f00af713b",
+"en": "Mefilas Spaceship"
+},
+{
+"id": "057ED8",
+"src": "fb984854740a",
+"en": "Alien Mefilas"
+},
+{
+"id": "057EE8",
+"src": "21529a05ddb3",
+"en": "Gomora"
+},
+{
+"id": "057EF0",
+"src": "35ba162a2a97",
+"en": "Telesdon"
+},
+{
+"id": "057EFC",
+"src": "58dd744d239e",
+"en": "Fake Ultraman"
+},
+{
+"id": "057F10",
+"src": "8e1eff36385d",
+"en": "Alien Zarab"
+},
+{
+"id": "057F1C",
+"src": "9157dba135bd",
+"en": "Red King"
+},
+{
+"id": "057F2C",
+"src": "115a51b584ab",
+"en": "Baltan Spaceship"
+},
+{
+"id": "057F3C",
+"src": "ccd9fb9f9c6b",
+"en": "Alien Baltan"
+},
+{
+"id": "057F4C",
+"src": "c340e628a6da",
+"en": "Bemular"
+},
+{
+"id": "057F58",
+"src": "788d9f7da345",
+"en": "F-4EJ Phantom II"
+},
+{
+"id": "057F70",
+"src": "392faba7b32c",
+"en": "Sherman"
+},
+{
+"id": "057F7C",
+"src": "ace5829ad509",
+"en": "JSDF Soldier"
+},
+{
+"id": "057F84",
+"src": "e0b8e79b032b",
+"en": "Pellucidar"
+},
+{
+"id": "057F98",
+"src": "8eb9de188821",
+"en": "S-1 Submersible"
+},
+{
+"id": "057FA8",
+"src": "a8a0f3083184",
+"en": "Small VTOL"
+},
+{
+"id": "057FB8",
+"src": "0acc21ac692a",
+"en": "Jet VTOL"
+},
+{
+"id": "057FCC",
+"src": "352d8ede0da9",
+"en": "Fuji"
+},
+{
+"id": "057FD8",
+"src": "9234ebf3e888",
+"en": "Ide"
+},
+{
+"id": "057FE4",
+"src": "698093c9a21a",
+"en": "Arashi"
+},
+{
+"id": "057FF0",
+"src": "7af2227e613f",
+"en": "Muramatsu"
+},
+{
+"id": "058004",
+"src": "2a54d78fe336",
+"en": "Hayata"
+},
+{
+"id": "058010",
+"src": "f68e4f02510f",
+"en": "Zoffy"
+},
+{
+"id": "05801C",
+"src": "39853c0e69d1",
+"en": "Ultraman"
+},
+{
+"id": "05802C",
+"src": "defc01dd6619",
+"en": "Flame Attack"
+},
+{
+"id": "058038",
+"src": "d94de4b60b20",
+"en": "33mm Cannon"
+},
+{
+"id": "05804C",
+"src": "bdcffe351b7a",
+"en": "Ultra Spark"
+},
+{
+"id": "058060",
+"src": "740910226bee",
+"en": "Ground Rockets"
+},
+{
+"id": "058070",
+"src": "cfde8165dfbf",
+"en": "Laziness Radiation"
+},
+{
+"id": "058080",
+"src": "dc741aca528b",
+"en": "Storm"
+},
+{
+"id": "058088",
+"src": "7234288edf41",
+"en": "Tornado"
+},
+{
+"id": "058090",
+"src": "d59e754a551e",
+"en": "Body Press"
+},
+{
+"id": "05809C",
+"src": "7384f84012da",
+"en": "Whip Attack"
+},
+{
+"id": "0580A8",
+"src": "ee7baee38237",
+"en": "Quad Ground Missiles"
+},
+{
+"id": "0580BC",
+"src": "fda2a148c837",
+"en": "30mm Autocannon"
+},
+{
+"id": "0580CC",
+"src": "205fcf6851bb",
+"en": "Special Laser"
+},
+{
+"id": "0580DC",
+"src": "71360eafdef9",
+"en": "Rocket Gun"
+},
+{
+"id": "0580E8",
+"src": "c2145da8053f",
+"en": "Laser Gun SP-70"
+},
+{
+"id": "058100",
+"src": "3d1ee2469bfb",
+"en": "MAT Gun"
+},
+{
+"id": "05810C",
+"src": "5e45e29da5e0",
+"en": "MAT Bazooka"
+},
+{
+"id": "05811C",
+"src": "0f5291c4a3b3",
+"en": "MAT Shoot"
+},
+{
+"id": "05812C",
+"src": "5a91391cf565",
+"en": "Meteor Kick"
+},
+{
+"id": "058138",
+"src": "0c9fc0723af5",
+"en": "Machine Gun"
+},
+{
+"id": "058140",
+"src": "e56cfa223633",
+"en": "Cannon"
+},
+{
+"id": "05814C",
+"src": "c7a5f66d9d77",
+"en": "Laser Shot"
+},
+{
+"id": "058160",
+"src": "d20e4d89e5d9",
+"en": "Clone Attack"
+},
+{
+"id": "05816C",
+"src": "a30681999f71",
+"en": "Capture Ray"
+},
+{
+"id": "058178",
+"src": "be9ef9bf8569",
+"en": "Main Gun"
+},
+{
+"id": "058180",
+"src": "437d9cf8d014",
+"en": "Charge"
+},
+{
+"id": "058188",
+"src": "c3641f84d006",
+"en": "Punching Hammer"
+},
+{
+"id": "05819C",
+"src": "58c0695b2838",
+"en": "Ray Gun"
+},
+{
+"id": "0581A4",
+"src": "dfdb7340f31f",
+"en": "Destruction Ray"
+},
+{
+"id": "0581B0",
+"src": "64d5f4733796",
+"en": "Ring Ray"
+},
+{
+"id": "0581BC",
+"src": "29913e2f486a",
+"en": "Scatter Beam Gun"
+},
+{
+"id": "0581CC",
+"src": "1cfdea0c7d73",
+"en": "Teleport Attack"
+},
+{
+"id": "0581DC",
+"src": "ff804111f1ea",
+"en": "Scatter Beam"
+},
+{
+"id": "0581E8",
+"src": "574bb18a6095",
+"en": "Strange Ray"
+},
+{
+"id": "0581F0",
+"src": "6ebbcd9de221",
+"en": "Drill"
+},
+{
+"id": "0581F8",
+"src": "9c2f0baf0880",
+"en": "Machine Gun"
+},
+{
+"id": "058200",
+"src": "30fe5e7f5f4f",
+"en": "Missile Torpedo"
+},
+{
+"id": "058210",
+"src": "31fb6c3d530a",
+"en": "Missile Pod"
+},
+{
+"id": "058220",
+"src": "8a7227af9eac",
+"en": "Missile"
+},
+{
+"id": "05822C",
+"src": "a5a074584d2b",
+"en": "Heavy Laser"
+},
+{
+"id": "05823C",
+"src": "8d47fc70f6c7",
+"en": "Spider"
+},
+{
+"id": "058248",
+"src": "d1a8308cbe69",
+"en": "Electro-H-Gun"
+},
+{
+"id": "058260",
+"src": "26df8f7888ef",
+"en": "Ultra Gun"
+},
+{
+"id": "058270",
+"src": "e9f719d0c78d",
+"en": "Wide Shot"
+},
+{
+"id": "058280",
+"src": "37fd606248c6",
+"en": "Eye Slugger"
+},
+{
+"id": "058290",
+"src": "4a8f949f5de8",
+"en": "Emerium Ray"
+},
+{
+"id": "0582A0",
+"src": "f9a799ae2032",
+"en": "Dummy"
+},
+{
+"id": "0582A8",
+"src": "7ac18af4d9df",
+"en": "Machine Gun"
+},
+{
+"id": "0582B4",
+"src": "13c0177a0697",
+"en": "Fireball"
+},
+{
+"id": "0582BC",
+"src": "ecd4c9df19ca",
+"en": "Poison Feathers"
+},
+{
+"id": "0582C8",
+"src": "6b5e4b679d30",
+"en": "Zero Gravity Ray"
+},
+{
+"id": "0582D4",
+"src": "ff3ff99e7362",
+"en": "Shock Ray"
+},
+{
+"id": "0582E4",
+"src": "f04230a47a74",
+"en": "Headbutt"
+},
+{
+"id": "0582EC",
+"src": "16b68e953de2",
+"en": "Flamethrower"
+},
+{
+"id": "0582F8",
+"src": "3a8f30e5441f",
+"en": "Tail"
+},
+{
+"id": "058300",
+"src": "42e224d30e55",
+"en": "Finger Vulcan"
+},
+{
+"id": "05830C",
+"src": "b8c91e2c885b",
+"en": "Ultrasonic Waves"
+},
+{
+"id": "058314",
+"src": "1cd5b1d4c0f4",
+"en": "Knee Kick"
+},
+{
+"id": "058320",
+"src": "9dc0bd2d5b54",
+"en": "Punch"
+},
+{
+"id": "058328",
+"src": "975c03bb7f4e",
+"en": "Rock Throw"
+},
+{
+"id": "058334",
+"src": "db1d53a9b7f8",
+"en": "Beam Cannon"
+},
+{
+"id": "058340",
+"src": "5e8e8ae6f8f0",
+"en": "White Destruction Ray"
+},
+{
+"id": "058350",
+"src": "df8b4651a22b",
+"en": "Red Freeze Ray"
+},
+{
+"id": "058360",
+"src": "aee74681c79e",
+"en": "Bite"
+},
+{
+"id": "05836C",
+"src": "aa77e64c41d8",
+"en": "Heat Ray"
+},
+{
+"id": "058374",
+"src": "1a8bbcb9d808",
+"en": "Sparrow Missile"
+},
+{
+"id": "058388",
+"src": "6323d58b16a9",
+"en": "21mm Machine Gun"
+},
+{
+"id": "058398",
+"src": "e20102ecefca",
+"en": "12.8mm Machine Gun"
+},
+{
+"id": "0583AC",
+"src": "24052d08eddb",
+"en": "77mm Cannon"
+},
+{
+"id": "0583C0",
+"src": "fa2e45ff36e5",
+"en": "Bazooka"
+},
+{
+"id": "0583CC",
+"src": "19b90b8ef378",
+"en": "Burrowing Torpedo"
+},
+{
+"id": "0583D8",
+"src": "603d513ea1b7",
+"en": "Rock Drill"
+},
+{
+"id": "0583E4",
+"src": "6727530e19be",
+"en": "Underwater Missile"
+},
+{
+"id": "0583F4",
+"src": "2c13c7f68879",
+"en": "Flash Round"
+},
+{
+"id": "058404",
+"src": "de2ee0446bb9",
+"en": "Napalm Bomb"
+},
+{
+"id": "058410",
+"src": "ce07ceba07e2",
+"en": "Laser Cannon"
+},
+{
+"id": "05841C",
+"src": "e969bcd4e478",
+"en": "Anti-Monster Missile"
+},
+{
+"id": "058434",
+"src": "6d4522d3030e",
+"en": "Spark 8"
+},
+{
+"id": "058440",
+"src": "12300d396271",
+"en": "Spider Shot"
+},
+{
+"id": "058454",
+"src": "ab8ade06b628",
+"en": "Mars 133"
+},
+{
+"id": "058464",
+"src": "8f771574dc91",
+"en": "Super Gun"
+},
+{
+"id": "058474",
+"src": "95116f55f4fe",
+"en": "M87 Ray"
+},
+{
+"id": "058480",
+"src": "f0f92f0335d4",
+"en": "Tackle"
+},
+{
+"id": "05848C",
+"src": "fa600f8ffd75",
+"en": "Ultra Slash"
+},
+{
+"id": "0584A0",
+"src": "b476c42937b5",
+"en": "Spacium Beam"
+},
+{
+"id": "0584B0",
+"src": "951dc6e009f3",
+"en": "Kick"
+},
+{
+"id": "0584B8",
+"src": "ca846228d784",
+"en": "Chop"
+},
+{
+"id": "0584C4",
+"src": "4c91035c9471",
+"en": "Dummy string"
+},
+{
+"id": "058504",
+"src": "75a6f2ef8086",
+"en": "C2No"
+},
+{
+"id": "058510",
+"src": "851730b5e28d",
+"en": "C2Yes"
+},
+{
+"id": "058518",
+"src": "eba8f9f740cb",
+"en": "Save your progress?"
+},
+{
+"id": "05852C",
+"src": "7b7e68084e45",
+"en": "Saving…"
+},
+{
+"id": "05853C",
+"src": "73222ac213cc",
+"en": "Save complete."
+},
+{
+"id": "058554",
+"src": "b31f0373a7e1",
+"en": "C9"
+},
+{
+"id": "058558",
+"src": "28c27031fe71",
+"en": "C1"
+},
+{
+"id": "05855C",
+"src": "65296b6e5d25",
+"en": "%sR2%sR0"
+},
+{
+"id": "058568",
+"src": "672b0e0b0579",
+"en": "C9None"
+},
+{
+"id": "058574",
+"src": "b54d0d10947f",
+"en": "%RI040%sR2%dR0"
+},
+{
+"id": "058584",
+"src": "7a7634b9c653",
+"en": "%sR2%dR0~%dR1"
+},
+{
+"id": "058594",
+"src": "6c00f21bace5",
+"en": "%RI024%sR2+%dR0"
+},
+{
+"id": "0585A8",
+"src": "965a15c6c798",
+"en": "No limit"
+},
+{
+"id": "0585B4",
+"src": "ba8343421f99",
+"en": "Ammo %dR0/%dR1"
+},
+{
+"id": "0585C8",
+"src": "a5f961011512",
+"en": "Energy needed %dR0/%dR1"
+},
+{
+"id": "0585E4",
+"src": "70fd46f8ef10",
+"en": "[Can counter]"
+},
+{
+"id": "0585F4",
+"src": "4f4f3dc5ba0a",
+"en": "Front"
+},
+{
+"id": "0585FC",
+"src": "f10756386fa6",
+"en": "Wide front"
+},
+{
+"id": "058608",
+"src": "6df1498c0387",
+"en": "All around"
+},
+{
+"id": "058610",
+"src": "63d8f43c5bda",
+"en": "Attack"
+},
+{
+"id": "058618",
+"src": "732f0baf689b",
+"en": "Air attack"
+},
+{
+"id": "058624",
+"src": "6477be265089",
+"en": "Ground attack"
+},
+{
+"id": "058630",
+"src": "294dd96f3e04",
+"en": "%sR1: %sR0"
+},
+{
+"id": "058648",
+"src": "77fbcb984a7c",
+"en": "Can't be used after moving"
+},
+{
+"id": "058660",
+"src": "5b1c9502f0a0",
+"en": "C1Weakest"
+},
+{
+"id": "058668",
+"src": "5e08930f1ec1",
+"en": "C1Speed upgrade"
+},
+{
+"id": "058678",
+"src": "17e8564a0dc5",
+"en": "C1Defense upgrade"
+},
+{
+"id": "058684",
+"src": "998efac5c000",
+"en": "C1Self-destruct"
+},
+{
+"id": "05868C",
+"src": "49bf3e306f3f",
+"en": "C1Strongest"
+},
+{
+"id": "058694",
+"src": "de49cf2f9a60",
+"en": "C1EN upgrade"
+},
+{
+"id": "0586A0",
+"src": "1ff1dbbb65d4",
+"en": "C1HP upgrade"
+},
+{
+"id": "0586AC",
+"src": "09eac0129fa7",
+"en": "C1Weapon upgrade"
+},
+{
+"id": "0586B8",
+"src": "f036d7e9f07a",
+"en": "C1EN"
+},
+{
+"id": "0586C0",
+"src": "b80aae55c72f",
+"en": "C1HP"
+},
+{
+"id": "0586C8",
+"src": "c725650558af",
+"en": "C1%sR0"
+},
+{
+"id": "0586D0",
+"src": "73e5a5b1f489",
+"en": "C1%dR0"
+},
+{
+"id": "0586D8",
+"src": "f8c229f1db9c",
+"en": "C1%05dR0"
+},
+{
+"id": "0586E4",
+"src": "26a0e956602c",
+"en": "C1/ %dR0"
+},
+{
+"id": "0586F0",
+"src": "51f9a43380d2",
+"en": "C1%03dR0"
+},
+{
+"id": "0586FC",
+"src": "44652ad3f987",
+"en": "C4*"
+},
+{
+"id": "058704",
+"src": "b6f09cff089c",
+"en": "%sR0 targets %sR1"
+},
+{
+"id": "058714",
+"src": "735324da78bd",
+"en": "and moves to attack."
+},
+{
+"id": "058724",
+"src": "ec9bbe15c016",
+"en": "%sR0 heads to %sR1"
+},
+{
+"id": "058734",
+"src": "3ac6ea846d28",
+"en": "to protect it."
+},
+{
+"id": "058750",
+"src": "5efc342835af",
+"en": "%sR0 has set out"
+},
+{
+"id": "058764",
+"src": "85087fde12fb",
+"en": "for a new destination."
+},
+{
+"id": "058770",
+"src": "2e6d850975aa",
+"en": "%sR0"
+},
+{
+"id": "058778",
+"src": "e393bf0522f4",
+"en": "C2File 4"
+},
+{
+"id": "058784",
+"src": "12c2e47d8a87",
+"en": "C2File 3"
+},
+{
+"id": "058790",
+"src": "11f5b68f813d",
+"en": "C2File 2"
+},
+{
+"id": "05879C",
+"src": "89bad4e4b9f6",
+"en": "C2File 1"
+},
+{
+"id": "0587A8",
+"src": "851730b5e28d",
+"en": "C2Yes"
+},
+{
+"id": "0587B0",
+"src": "75a6f2ef8086",
+"en": "C2No"
+},
+{
+"id": "0587BC",
+"src": "05c068672686",
+"en": "Save"
+},
+{
+"id": "0587C4",
+"src": "c83820992b47",
+"en": "Load"
+},
+{
+"id": "0587CC",
+"src": "4ace28aa5e83",
+"en": "%sR0: choose a file."
+},
+{
+"id": "0587F0",
+"src": "4e1051602788",
+"en": "%sR0 this file?"
+},
+{
+"id": "058800",
+"src": "c52b9274ee6a",
+"en": "%sR0 in progress…"
+},
+{
+"id": "05880C",
+"src": "df8031401d1b",
+"en": "Overwrite this file?"
+},
+{
+"id": "05882C",
+"src": "bd3d8db86a78",
+"en": "%sR0 complete."
+},
+{
+"id": "058840",
+"src": "8251d43c3f36",
+"en": "Return to the title screen?"
+},
+{
+"id": "058868",
+"src": "8caa7e9462b7",
+"en": "There is no data."
+},
+{
+"id": "05887C",
+"src": "176f656223c5",
+"en": "Budget"
+},
+{
+"id": "058884",
+"src": "2071be60b5f9",
+"en": "Cleared: %sR0"
+},
+{
+"id": "058898",
+"src": "754e167a797b",
+"en": "MAT"
+},
+{
+"id": "0588A0",
+"src": "8c58fd41e0b7",
+"en": "Ultra Guard"
+},
+{
+"id": "0588B0",
+"src": "880fd1d1cda2",
+"en": "Science Patrol"
+},
+{
+"id": "0588BC",
+"src": "c34a63603b41",
+"en": "Civilian losses"
+},
+{
+"id": "0588C8",
+"src": "ac4cb37acb49",
+"en": "Team losses"
+},
+{
+"id": "0588D4",
+"src": "3bbde940392e",
+"en": "¥%dR0%02dR1M"
+},
+{
+"id": "0588E8",
+"src": "64df86ad3d8a",
+"en": "¥%dR000M"
+},
+{
+"id": "0588F4",
+"src": "0b411ed4876d",
+"en": "¥%dR1M"
+},
+{
+"id": "058904",
+"src": "f90c99408391",
+"en": "¥0"
+},
+{
+"id": "05890C",
+"src": "a5ca03bcebf6",
+"en": "Support %dR0％→%dR1％"
+},
+{
+"id": "058924",
+"src": "112a196ff3be",
+"en": "Funding"
+},
+{
+"id": "05892C",
+"src": "e4d3025a43fa",
+"en": "Damage"
+},
+{
+"id": "058934",
+"src": "7f44b8084c59",
+"en": "Total"
+},
+{
+"id": "058940",
+"src": "8ec6ce495049",
+"en": "Total"
+},
+{
+"id": "05894C",
+"src": "6b50d7eb671b",
+"en": "C2Don't call"
+},
+{
+"id": "058958",
+"src": "21063c4d8945",
+"en": "C2Agira"
+},
+{
+"id": "058964",
+"src": "36f79c5b166f",
+"en": "C2Miclas"
+},
+{
+"id": "058970",
+"src": "c9137377fc49",
+"en": "C2Windom"
+},
+{
+"id": "058980",
+"src": "f95703122fe3",
+"en": "C8"
+},
+{
+"id": "058984",
+"src": "d5d120ca05eb",
+"en": "%sR0%sR1"
+},
+{
+"id": "058990",
+"src": "aa73de4a2b1a",
+"en": "C2%sR0"
+},
+{
+"id": "058998",
+"src": "96717a089760",
+"en": "C2Ready to launch"
+},
+{
+"id": "0589A8",
+"src": "2dd62c746e1b",
+"en": "Don't board a craft"
+},
+{
+"id": "0589BC",
+"src": "30dc6b4140b7",
+"en": "%dR0"
+},
+{
+"id": "0589C4",
+"src": "604e12d2ab91",
+"en": "/ %dR0"
+},
+{
+"id": "0589CC",
+"src": "e82ab3fda523",
+"en": "Not enough funds!"
+},
+{
+"id": "0589E4",
+"src": "68db66fc471d",
+"en": "Upgrade this?"
+},
+{
+"id": "0589F4",
+"src": "25de7774345e",
+"en": "→ %dR0"
+},
+{
+"id": "058A00",
+"src": "b69e0a533afc",
+"en": "None"
+},
+{
+"id": "058A08",
+"src": "60d9b0638dfe",
+"en": "Attack"
+},
+{
+"id": "058A10",
+"src": "e30c2bad1a39",
+"en": "%dR0 "
+},
+{
+"id": "058A18",
+"src": "a9ef3e6efac1",
+"en": "Cost"
+},
+{
+"id": "058A20",
+"src": "037b0f62d5bf",
+"en": "Speed"
+},
+{
+"id": "058A28",
+"src": "2557c1078773",
+"en": "Defense"
+},
+{
+"id": "058A30",
+"src": "028448f9baf5",
+"en": "Fuel"
+},
+{
+"id": "058A38",
+"src": "77893f2e9f5c",
+"en": "HP"
+},
+{
+"id": "058A40",
+"src": "0601ef9c9d92",
+"en": "C2Never mind"
+},
+{
+"id": "058A4C",
+"src": "a4def2329822",
+"en": "C2Go over there!"
+},
+{
+"id": "058A64",
+"src": "0490cab5924e",
+"en": "C2Protect that facility!"
+},
+{
+"id": "058A80",
+"src": "fd68dc8efde8",
+"en": "C2Take down that enemy!"
+},
+{
+"id": "058A98",
+"src": "e0e61bf8b5c2",
+"en": "C2Ultraman"
+},
+{
+"id": "058AA8",
+"src": "7c92924f621f",
+"en": "C2Ultraseven"
+},
+{
+"id": "058ABC",
+"src": "e2ad8d1d9593",
+"en": "C2Ultraman Jack"
+},
+{
+"id": "058AD4",
+"src": "d864b647e238",
+"en": "Demo"
+},
+{
+"id": "058ADC",
+"src": "2029e612c90d",
+"en": "Defend"
+},
+{
+"id": "058AE4",
+"src": "9c711c9d06c0",
+"en": "Counter"
+},
+{
+"id": "058AEC",
+"src": "efd950dc9635",
+"en": "Evade"
+},
+{
+"id": "058AF4",
+"src": "ac62ee805cf6",
+"en": "Can't counter"
+},
+{
+"id": "058B00",
+"src": "82935a0b05f1",
+"en": "Hit rate %3dR0％"
+},
+{
+"id": "058B10",
+"src": "8f72cfcc9086",
+"en": "Crew"
+},
+{
+"id": "058B18",
+"src": "c317455a1041",
+"en": "HP"
+},
+{
+"id": "058B20",
+"src": "d499c2738486",
+"en": "EN"
+},
+{
+"id": "058B28",
+"src": "8f9becd6475e",
+"en": "C2L/R: Terrain info"
+},
+{
+"id": "058B3C",
+"src": "4da4bff3d03b",
+"en": "C2Defense"
+},
+{
+"id": "058B48",
+"src": "451e2104ed7c",
+"en": "---"
+},
+{
+"id": "058B50",
+"src": "08ae1b68dbef",
+"en": "+"
+},
+{
+"id": "058B54",
+"src": "4c2077d1d835",
+"en": "±"
+},
+{
+"id": "058B58",
+"src": "90767f246268",
+"en": "%sR1%dR0％"
+},
+{
+"id": "058B64",
+"src": "a940de3e6754",
+"en": "C2Hit rate"
+},
+{
+"id": "058B70",
+"src": "feca8e359233",
+"en": "-"
+},
+{
+"id": "058B74",
+"src": "e92610979562",
+"en": "Load saved data."
+},
+{
+"id": "058B8C",
+"src": "5dbe65188ade",
+"en": "Save your data."
+},
+{
+"id": "058BA4",
+"src": "85acafe7f646",
+"en": "View the database."
+},
+{
+"id": "058BB8",
+"src": "a748f229e01c",
+"en": "Change the system settings."
+},
+{
+"id": "058BD4",
+"src": "ffe12c441242",
+"en": "Upgrade the power of weapons."
+},
+{
+"id": "058BEC",
+"src": "4649003746b5",
+"en": "Upgrade the performance of craft."
+},
+{
+"id": "058C04",
+"src": "5eaec48ae094",
+"en": "View data on team members."
+},
+{
+"id": "058C20",
+"src": "289f6e06d473",
+"en": "View data on craft."
+},
+{
+"id": "058C3C",
+"src": "da90de78dd10",
+"en": "%dR0％"
+},
+{
+"id": "058C44",
+"src": "538b9e06c4b6",
+"en": "　　　　　"
+},
+{
+"id": "058C50",
+"src": "af906778d2bb",
+"en": "C2Healing"
+},
+{
+"id": "058C5C",
+"src": "d96195abe73b",
+"en": "C2Repair"
+},
+{
+"id": "058C68",
+"src": "84b9e5067e76",
+"en": "C2Size"
+},
+{
+"id": "058C74",
+"src": "af7eaa2c8bff",
+"en": "C2Move"
+},
+{
+"id": "058C80",
+"src": "6a00facafc39",
+"en": "C2Speed"
+},
+{
+"id": "058C8C",
+"src": "0cf96f255282",
+"en": "C2Defense"
+},
+{
+"id": "058C98",
+"src": "8177c4bb3f9c",
+"en": "C2EN"
+},
+{
+"id": "058CA0",
+"src": "2db0addabfa3",
+"en": "C2HP"
+},
+{
+"id": "058CA8",
+"src": "d0f7affb1ba6",
+"en": "C2Type"
+},
+{
+"id": "058CB0",
+"src": "1a2e920ba7c6",
+"en": "None"
+},
+{
+"id": "058CB8",
+"src": "8320d16c28b2",
+"en": "%RI024%dR0"
+},
+{
+"id": "058CC4",
+"src": "7b257b2955e6",
+"en": "%RI016%sR0"
+},
+{
+"id": "058CD0",
+"src": "0f8e5b4de960",
+"en": "OK"
+},
+{
+"id": "058CD8",
+"src": "5e5efe805116",
+"en": "Wait"
+},
+{
+"id": "058CE0",
+"src": "eb9d53ce7f4f",
+"en": "Status"
+},
+{
+"id": "058CE8",
+"src": "9d6402401ede",
+"en": "Board"
+},
+{
+"id": "058CF0",
+"src": "a702ddbe037f",
+"en": "Exit"
+},
+{
+"id": "058CF8",
+"src": "a37ce9e2bb77",
+"en": "Supply"
+},
+{
+"id": "058D00",
+"src": "6f5fef414304",
+"en": "Fly"
+},
+{
+"id": "058D08",
+"src": "2cbd3e4785f3",
+"en": "Land"
+},
+{
+"id": "058D10",
+"src": "194a9ed1a27c",
+"en": "Split"
+},
+{
+"id": "058D18",
+"src": "5c49f7a3df3a",
+"en": "Merge"
+},
+{
+"id": "058D20",
+"src": "a88d531f329e",
+"en": "Face"
+},
+{
+"id": "058D28",
+"src": "9a97fc3ae6bd",
+"en": "Move"
+},
+{
+"id": "058D30",
+"src": "aaa025b38265",
+"en": "C4"
+},
+{
+"id": "058D34",
+"src": "cb7d29f43f4a",
+"en": "C2"
+},
+{
+"id": "058D38",
+"src": "0371438f82b0",
+"en": "C3"
+},
+{
+"id": "058D3C",
+"src": "c23a40508ff5",
+"en": "C3ON  C2OFF"
+},
+{
+"id": "058D50",
+"src": "87117fb2aca8",
+"en": "C2ON  C3OFF"
+},
+{
+"id": "058D64",
+"src": "6deca0e0c1a6",
+"en": "C3Slow  C3Normal  C2Fast"
+},
+{
+"id": "058D7C",
+"src": "3fd6f47ee553",
+"en": "C3Slow  C2Normal  C3Fast"
+},
+{
+"id": "058D94",
+"src": "81370b7c567c",
+"en": "C2Slow  C3Normal  C3Fast"
+},
+{
+"id": "058DAC",
+"src": "a897e25cba7f",
+"en": "Set how fast messages are displayed."
+},
+{
+"id": "058DD0",
+"src": "8fb62dc0d1fc",
+"en": "Show or hide battle demos."
+},
+{
+"id": "058DF4",
+"src": "16ac485fc351",
+"en": "Show or hide the grid."
+},
+{
+"id": "058E18",
+"src": "e73b68568442",
+"en": "C2Show grid"
+},
+{
+"id": "058E28",
+"src": "7701c501e2d6",
+"en": "C2Battle demo"
+},
+{
+"id": "058E34",
+"src": "85701cd4edf4",
+"en": "C2Message speed"
+},
+{
+"id": "058E48",
+"src": "c4e236040dfb",
+"en": "Objective"
+},
+{
+"id": "058E54",
+"src": "6c5434751a39",
+"en": "Defeat conditions"
+},
+{
+"id": "058E60",
+"src": "42b815a83811",
+"en": "%dR0."
+},
+{
+"id": "058E68",
+"src": "ceaf7dfb7ce9",
+"en": "C5%sR0"
+},
+{
+"id": "058E70",
+"src": "f6f2521955d7",
+"en": "%RI040C1%dR0"
+},
+{
+"id": "058E80",
+"src": "cb465504db40",
+"en": "%RI032C1%dR0"
+},
+{
+"id": "058E90",
+"src": "62c39f4147b2",
+"en": "End your turn?"
+},
+{
+"id": "058EA8",
+"src": "9c24e85ee2f3",
+"en": "Members still able to act: %dR0"
+},
+{
+"id": "058EC8",
+"src": "5d3c44c305b9",
+"en": "End your turn?"
+},
+{
+"id": "058ED8",
+"src": "47d8a02c5081",
+"en": "Database"
+},
+{
+"id": "058EE4",
+"src": "213702600dc0",
+"en": "Call Out"
+},
+{
+"id": "058EF4",
+"src": "8ae381440d00",
+"en": "Save"
+},
+{
+"id": "058F00",
+"src": "60dfb471bddc",
+"en": "System"
+},
+{
+"id": "058F10",
+"src": "45180fc0c9b6",
+"en": "Our Forces"
+},
+{
+"id": "058F1C",
+"src": "f2f9cf587849",
+"en": "End Turn"
+},
+{
+"id": "058F28",
+"src": "6bb61b46dddd",
+"en": "Turn %3dR0"
+},
+{
+"id": "058F34",
+"src": "a42c5ef1f64e",
+"en": "Equipment"
+},
+{
+"id": "058F3C",
+"src": "575ff335b884",
+"en": "Crater"
+},
+{
+"id": "058F48",
+"src": "96549d1f8a06",
+"en": "Strange Object"
+},
+{
+"id": "058F54",
+"src": "9e892d33d5c7",
+"en": "Green Space"
+},
+{
+"id": "058F5C",
+"src": "99b5c7aee3fa",
+"en": "Rough Road"
+},
+{
+"id": "058F68",
+"src": "b887b80dd8de",
+"en": "Rocks"
+},
+{
+"id": "058F70",
+"src": "0c317ed1c323",
+"en": "Coast"
+},
+{
+"id": "058F78",
+"src": "9c04854d2eec",
+"en": "Abandoned Bldg."
+},
+{
+"id": "058F80",
+"src": "9594231b7be2",
+"en": "Harbor"
+},
+{
+"id": "058F84",
+"src": "7ab9f24814bc",
+"en": "Space Radio Lab"
+},
+{
+"id": "058F94",
+"src": "f6cd7e570304",
+"en": "House"
+},
+{
+"id": "058F9C",
+"src": "cce9ccff90ae",
+"en": "Sea Floor"
+},
+{
+"id": "058FA4",
+"src": "2fa7089a598a",
+"en": "High Ground"
+},
+{
+"id": "058FAC",
+"src": "283b8e3fc82b",
+"en": "Space Base"
+},
+{
+"id": "058FB8",
+"src": "c6ad63b90263",
+"en": "Space Bureau"
+},
+{
+"id": "058FC0",
+"src": "fa439fa901d1",
+"en": "Undersea Center"
+},
+{
+"id": "058FD0",
+"src": "878f3f4debe5",
+"en": "Cloud Gap"
+},
+{
+"id": "058FD8",
+"src": "a5c0790365cb",
+"en": "Cloud"
+},
+{
+"id": "058FDC",
+"src": "ca933c5591d4",
+"en": "Trash Heap"
+},
+{
+"id": "058FE8",
+"src": "2b1c1684034a",
+"en": "Trash"
+},
+{
+"id": "058FF0",
+"src": "df73be27997e",
+"en": "Twin Tail Egg"
+},
+{
+"id": "059000",
+"src": "a2373c712191",
+"en": "Gas Tank"
+},
+{
+"id": "05900C",
+"src": "04faff8adc51",
+"en": "Stone"
+},
+{
+"id": "059010",
+"src": "800cebf45f14",
+"en": "Fence"
+},
+{
+"id": "059014",
+"src": "b9a1264762a9",
+"en": "Stadium"
+},
+{
+"id": "059020",
+"src": "0513a0e7f2dc",
+"en": "Hospital"
+},
+{
+"id": "059028",
+"src": "327cdf816423",
+"en": "Elementary School"
+},
+{
+"id": "059030",
+"src": "410cbef3e768",
+"en": "Apartments"
+},
+{
+"id": "05903C",
+"src": "8cf3f61f8506",
+"en": "Rocky Hill"
+},
+{
+"id": "059044",
+"src": "5f18d08908e8",
+"en": "Oil Drum"
+},
+{
+"id": "059050",
+"src": "ab754cee08e6",
+"en": "Display Shelf"
+},
+{
+"id": "059058",
+"src": "502f6d506442",
+"en": "Wreckage"
+},
+{
+"id": "059060",
+"src": "110b7309e3dc",
+"en": "Vacant Lot"
+},
+{
+"id": "059068",
+"src": "2b664cc5c064",
+"en": "Tugboat"
+},
+{
+"id": "059074",
+"src": "0ba56a6cb76f",
+"en": "Tanker"
+},
+{
+"id": "059080",
+"src": "3c434aebd7f2",
+"en": "Crane"
+},
+{
+"id": "05908C",
+"src": "5ccf405dc850",
+"en": "Container"
+},
+{
+"id": "059098",
+"src": "6c1ac919929f",
+"en": "Factory"
+},
+{
+"id": "0590A0",
+"src": "db8a5a29ab51",
+"en": "Warehouse"
+},
+{
+"id": "0590A8",
+"src": "aa59d008692f",
+"en": "Paved Ground"
+},
+{
+"id": "0590B4",
+"src": "5b7a4ca4a714",
+"en": "Conference Hall"
+},
+{
+"id": "0590BC",
+"src": "15f5604771d1",
+"en": "Defense Center"
+},
+{
+"id": "0590CC",
+"src": "f61e0d138eb1",
+"en": "Slope"
+},
+{
+"id": "0590D4",
+"src": "6aebf5fe76f3",
+"en": "Spaceship"
+},
+{
+"id": "0590DC",
+"src": "039413af64ef",
+"en": "Cave"
+},
+{
+"id": "0590E4",
+"src": "64c695eb9043",
+"en": "Doorway"
+},
+{
+"id": "0590F0",
+"src": "713ea93e35db",
+"en": "Wall"
+},
+{
+"id": "0590F4",
+"src": "a30d8f6da605",
+"en": "Floor"
+},
+{
+"id": "0590F8",
+"src": "222bcfa07604",
+"en": "Stone Bridge"
+},
+{
+"id": "059100",
+"src": "2e824838874a",
+"en": "Bridge"
+},
+{
+"id": "059104",
+"src": "2705fd3bc937",
+"en": "Wasteland"
+},
+{
+"id": "05910C",
+"src": "c07d564bb430",
+"en": "Science Center"
+},
+{
+"id": "05911C",
+"src": "61a456904ee5",
+"en": "Moat"
+},
+{
+"id": "059120",
+"src": "84af53978421",
+"en": "Osaka Castle"
+},
+{
+"id": "059128",
+"src": "226e4a28f985",
+"en": "Shallows"
+},
+{
+"id": "059130",
+"src": "a9f9bc9cd8af",
+"en": "Rock Face"
+},
+{
+"id": "059138",
+"src": "57f8e185e906",
+"en": "Lake Bed"
+},
+{
+"id": "059140",
+"src": "5102ec62822b",
+"en": "Science Patrol HQ"
+},
+{
+"id": "059150",
+"src": "3b00368557cf",
+"en": "House"
+},
+{
+"id": "059158",
+"src": "203b1c40f154",
+"en": "Building"
+},
+{
+"id": "059160",
+"src": "35cacc257ae8",
+"en": "Road"
+},
+{
+"id": "059168",
+"src": "0f6a7e280c00",
+"en": "River"
+},
+{
+"id": "05916C",
+"src": "58c2d9447ca6",
+"en": "Lake"
+},
+{
+"id": "059170",
+"src": "b188c5e30da5",
+"en": "Sea"
+},
+{
+"id": "059174",
+"src": "0e248e5603d3",
+"en": "Mountain"
+},
+{
+"id": "059178",
+"src": "d92836b0d9bf",
+"en": "Forest"
+},
+{
+"id": "05917C",
+"src": "403444459252",
+"en": "Grassland"
+},
+{
+"id": "059184",
+"src": "f82ca8ee270f",
+"en": "Rubble"
+},
+{
+"id": "05918C",
+"src": "6f0f16e0c098",
+"en": "Weapon"
+},
+{
+"id": "059194",
+"src": "33653488c06b",
+"en": "Facility"
+},
+{
+"id": "05919C",
+"src": "10f3e14d0162",
+"en": "Robot"
+},
+{
+"id": "0591A8",
+"src": "04764f38e23b",
+"en": "Alien"
+},
+{
+"id": "0591B0",
+"src": "e5b630cace1b",
+"en": "Monster"
+},
+{
+"id": "0591B8",
+"src": "a285630ffa0f",
+"en": "Capsule Monster"
+},
+{
+"id": "0591C8",
+"src": "39853c0e69d1",
+"en": "Ultraman"
+},
+{
+"id": "0591D8",
+"src": "084f82878507",
+"en": "JSDF Craft"
+},
+{
+"id": "0591E4",
+"src": "ace5829ad509",
+"en": "JSDF Soldier"
+},
+{
+"id": "0591EC",
+"src": "1633557104cc",
+"en": "MAT Craft"
+},
+{
+"id": "0591F8",
+"src": "83e1c7209d34",
+"en": "MAT Crew"
+},
+{
+"id": "059204",
+"src": "34f4532fe157",
+"en": "Ultra Guard Craft"
+},
+{
+"id": "059210",
+"src": "7fa95e9f535b",
+"en": "Ultra Guard Crew"
+},
+{
+"id": "05921C",
+"src": "d62c768efebd",
+"en": "Sci. Patrol Craft"
+},
+{
+"id": "059228",
+"src": "e655cdf7a566",
+"en": "Sci. Patrol Crew"
+},
+{
+"id": "059234",
+"src": "b31a269fd46f",
+"en": "LL"
+},
+{
+"id": "05923C",
+"src": "1db692f5eb99",
+"en": "L"
+},
+{
+"id": "059240",
+"src": "ad4ea9ee55ba",
+"en": "M"
+},
+{
+"id": "059244",
+"src": "bb5cfc64b5fe",
+"en": "S"
+},
+{
+"id": "059248",
+"src": "198aae428ccb",
+"en": "Shoot down every spaceship"
+},
+{
+"id": "059260",
+"src": "e3830a715f5b",
+"en": "Recover the strange object"
+},
+{
+"id": "059284",
+"src": "10edf3f4fcce",
+"en": "Reach the escape area"
+},
+{
+"id": "05929C",
+"src": "906527569b92",
+"en": "Defeat Yapool"
+},
+{
+"id": "0592AC",
+"src": "5e9bb7273ec9",
+"en": "Defeat Alien Baltan Jr."
+},
+{
+"id": "0592C4",
+"src": "76b561f92c58",
+"en": "Defeat Yametaranse"
+},
+{
+"id": "0592D8",
+"src": "1b9a431f6a60",
+"en": "Defeat Dinosaur Tank"
+},
+{
+"id": "0592E8",
+"src": "b556ee9dac76",
+"en": "Defeat Takkong"
+},
+{
+"id": "0592FC",
+"src": "aa8e1dc53770",
+"en": "Defeat every Takkong"
+},
+{
+"id": "059314",
+"src": "8ee3155903a6",
+"en": "S-1 (Fuji) reaches the escape area"
+},
+{
+"id": "05933C",
+"src": "ef1c26aa66f8",
+"en": "S-1 (Fuji) is next to Undersea Center"
+},
+{
+"id": "059368",
+"src": "eed130a75535",
+"en": "Defeat Alien Zarab"
+},
+{
+"id": "05937C",
+"src": "bf6fb4f6e1de",
+"en": "Defeat Fake Ultraman"
+},
+{
+"id": "059394",
+"src": "63ec2cbc3560",
+"en": "Defeat Fake Ultraseven"
+},
+{
+"id": "0593B0",
+"src": "50c0e560c108",
+"en": "Defeat Alien Bat"
+},
+{
+"id": "0593C4",
+"src": "5ee70eda288a",
+"en": "Defeat Zetton"
+},
+{
+"id": "0593D4",
+"src": "eb2e3229307b",
+"en": "Defeat Black King"
+},
+{
+"id": "0593EC",
+"src": "781b9f5a2393",
+"en": "Defeat Twin Tail"
+},
+{
+"id": "059400",
+"src": "57baecc094c9",
+"en": "Defeat Barricane"
+},
+{
+"id": "059414",
+"src": "e0bc8174eff4",
+"en": "Defeat Bemstar"
+},
+{
+"id": "059428",
+"src": "e4a3b291ace2",
+"en": "Defeat Seamons"
+},
+{
+"id": "05943C",
+"src": "ba480a34e782",
+"en": "Defeat every Twin Tail"
+},
+{
+"id": "059458",
+"src": "578c0a55c32d",
+"en": "Defeat every Pandon"
+},
+{
+"id": "059470",
+"src": "b4e55889d60a",
+"en": "Defeat Pandon"
+},
+{
+"id": "059480",
+"src": "a9cb10076e61",
+"en": "Move the Magma Riser next to Seven"
+},
+{
+"id": "0594A4",
+"src": "05224fa5f0d3",
+"en": "Protect Seven"
+},
+{
+"id": "0594B4",
+"src": "7791f91eab5e",
+"en": "Get Anne off the map"
+},
+{
+"id": "0594D4",
+"src": "cc63af7ec62c",
+"en": "Defeat Alien Guts"
+},
+{
+"id": "0594E8",
+"src": "815a67843606",
+"en": "Defeat every King Joe"
+},
+{
+"id": "059504",
+"src": "2ccd66a4f5ed",
+"en": "Defeat King Joe"
+},
+{
+"id": "059518",
+"src": "cac7d8c02876",
+"en": "Rescue Furuhashi and Amagi"
+},
+{
+"id": "059534",
+"src": "caa96931703c",
+"en": "Defeat every Alien Iyros"
+},
+{
+"id": "059550",
+"src": "a0c0985330c7",
+"en": "Defeat Fake Furuhashi & Fake Amagi"
+},
+{
+"id": "059570",
+"src": "edaf0c35e152",
+"en": "Defeat every Alien Icarus"
+},
+{
+"id": "05958C",
+"src": "8620c338b038",
+"en": "Ultra Guard reaches the abandoned bldg."
+},
+{
+"id": "0595B0",
+"src": "067f65616210",
+"en": "Any member reaches the exit"
+},
+{
+"id": "0595D0",
+"src": "08707e0d7d41",
+"en": "Defeat all enemies"
+},
+{
+"id": "0595E0",
+"src": "ab6d7af4507c",
+"en": "Dan boards the Pointer"
+},
+{
+"id": "0595FC",
+"src": "53c7cb1190fc",
+"en": "Defeat Alien Mefilas"
+},
+{
+"id": "059614",
+"src": "5c3b5c0ed5c3",
+"en": "Keep Gomora in capture area for 3 turns"
+},
+{
+"id": "05963C",
+"src": "a7b87a8b1466",
+"en": "Defeat Jamila"
+},
+{
+"id": "05964C",
+"src": "788def23521b",
+"en": "Defeat Telesdon"
+},
+{
+"id": "059660",
+"src": "faf7a2318866",
+"en": "Shoot down the spacecraft"
+},
+{
+"id": "059674",
+"src": "7b95872c739c",
+"en": "Defeat every Alien Baltan"
+},
+{
+"id": "059690",
+"src": "d4d10dc94396",
+"en": "Hayata and Ide reach the exit"
+},
+{
+"id": "0596B0",
+"src": "317aff0f4505",
+"en": "Defeat every monster"
+},
+{
+"id": "0596C4",
+"src": "6cc52b02c413",
+"en": "Defeat Bemular"
+},
+{
+"id": "0596D4",
+"src": "9e2de2582b0b",
+"en": "Lure Bemular to the shallows"
+},
+{
+"id": "0596F0",
+"src": "feca8e359233",
+"en": "-"
+},
+{
+"id": "0596F4",
+"src": "e8387f983f13",
+"en": "Ultraman Jack withdraws"
+},
+{
+"id": "059714",
+"src": "3cd671e99130",
+"en": "The Space Bureau is destroyed"
+},
+{
+"id": "059728",
+"src": "8db425284f44",
+"en": "All allies fall (except Hayata/Dan/Go)"
+},
+{
+"id": "059754",
+"src": "374acb6bcb84",
+"en": "All allies fall"
+},
+{
+"id": "059764",
+"src": "ddc78bf55b4c",
+"en": "All allies fall (except Go)"
+},
+{
+"id": "059784",
+"src": "8192f01b3149",
+"en": "All allies fall (except Dan and Go)"
+},
+{
+"id": "0597C4",
+"src": "cec3724ec070",
+"en": "All allies fall (except Dan)"
+},
+{
+"id": "0597E4",
+"src": "5b319b9feea1",
+"en": "All allies fall (except Hayata)"
+},
+{
+"id": "059804",
+"src": "14ebc5700cfa",
+"en": "Turn 10 is reached"
+},
+{
+"id": "059818",
+"src": "10da05bce8f0",
+"en": "The Undersea Center is destroyed"
+},
+{
+"id": "059834",
+"src": "18cc7a8f1057",
+"en": "S-1 (Fuji) has 0 HP or 0 EN"
+},
+{
+"id": "05985C",
+"src": "1fb2fb6b80bc",
+"en": "All allies fall (except Hayata and Dan)"
+},
+{
+"id": "059884",
+"src": "35e7864d946b",
+"en": "Hayata is knocked out"
+},
+{
+"id": "0598A8",
+"src": "52c0d992f5f7",
+"en": "Science Patrol & Ultra Guard fall"
+},
+{
+"id": "0598C8",
+"src": "26847126b99e",
+"en": "The stadium is destroyed"
+},
+{
+"id": "0598E0",
+"src": "c9368ea97248",
+"en": "Go is knocked out"
+},
+{
+"id": "0598F8",
+"src": "2f9d38708e13",
+"en": "The hospital is destroyed"
+},
+{
+"id": "05990C",
+"src": "b58104d52173",
+"en": "The elementary school is destroyed"
+},
+{
+"id": "059920",
+"src": "b29309a58fb7",
+"en": "All of MAT falls"
+},
+{
+"id": "059934",
+"src": "f26daa375332",
+"en": "All of MAT falls (except Go)"
+},
+{
+"id": "059954",
+"src": "d5b9edaad4f1",
+"en": "Ultraseven has 0 HP or 0 EN"
+},
+{
+"id": "05997C",
+"src": "eb54a65ca996",
+"en": "The Magma Riser is destroyed"
+},
+{
+"id": "059998",
+"src": "cb2274e7a654",
+"en": "Furuhashi is knocked out"
+},
+{
+"id": "0599B4",
+"src": "3f3f2d2955b8",
+"en": "Seven has 0 HP"
+},
+{
+"id": "0599CC",
+"src": "e3bbd9a16880",
+"en": "Dan or Anne is knocked out"
+},
+{
+"id": "0599EC",
+"src": "ab7ef316e7a0",
+"en": "The Defense Center is destroyed"
+},
+{
+"id": "059A08",
+"src": "e51b497489da",
+"en": "Furuhashi or Amagi is knocked out"
+},
+{
+"id": "059A2C",
+"src": "c26fc8d6572a",
+"en": "Any fake member reaches the exit"
+},
+{
+"id": "059A50",
+"src": "c466d8b6b523",
+"en": "Any Ultra Guard member is knocked out"
+},
+{
+"id": "059A74",
+"src": "515ea89794a6",
+"en": "Dan is knocked out"
+},
+{
+"id": "059A8C",
+"src": "fc3b68ff47e6",
+"en": "The abandoned bldg. is destroyed"
+},
+{
+"id": "059AA0",
+"src": "ceaf34dc6a12",
+"en": "All of the Ultra Guard falls"
+},
+{
+"id": "059ABC",
+"src": "5d44540247ba",
+"en": "All of Ultra Guard falls (except Dan)"
+},
+{
+"id": "059AE4",
+"src": "298e52de37d0",
+"en": "All Science Patrol fall (except Hayata)"
+},
+{
+"id": "059B0C",
+"src": "0b53db5e69d0",
+"en": "Gomora is defeated"
+},
+{
+"id": "059B1C",
+"src": "964de0d1b26f",
+"en": "The conference hall is destroyed"
+},
+{
+"id": "059B30",
+"src": "d19352e9238b",
+"en": "A monster reaches the cave"
+},
+{
+"id": "059B48",
+"src": "7cff849936f1",
+"en": "Hayata or Muramatsu is knocked out"
+},
+{
+"id": "059B6C",
+"src": "e631015df5e4",
+"en": "Hayata or Ide is knocked out"
+},
+{
+"id": "059B8C",
+"src": "21b12316156a",
+"en": "Ultraman withdraws before Red King falls"
+},
+{
+"id": "059BBC",
+"src": "540a016baf62",
+"en": "Red King falls to anyone but Ultraman"
+},
+{
+"id": "059BE4",
+"src": "4e83b5baeb37",
+"en": "All of the Science Patrol falls"
+},
+{
+"id": "059BFC",
+"src": "0b479d6e39ed",
+"en": "S-1 runs out of EN or ammo"
+},
+{
+"id": "059C1C",
+"src": "7978f24fea21",
+"en": "S-1 is sunk"
+},
+{
+"id": "059C30",
+"src": "73b27736a4d2",
+"en": "For Mankind's Freedom and Joy"
+},
+{
+"id": "059C4C",
+"src": "2a8417b2c144",
+"en": "Revenge of Alien Baltan Jr."
+},
+{
+"id": "059C64",
+"src": "300cb0e99dc0",
+"en": "We'll Take the Earth!"
+},
+{
+"id": "059C74",
+"src": "e483539ad566",
+"en": "Ambassador of the Nonmalt"
+},
+{
+"id": "059C88",
+"src": "d1e305e77db6",
+"en": "Underground Go! Go! Go!"
+},
+{
+"id": "059CA0",
+"src": "22b25d6196cc",
+"en": "Brothers from Another Planet"
+},
+{
+"id": "059CB4",
+"src": "77c41fac075e",
+"en": "The Five Ultra Oaths"
+},
+{
+"id": "059CC8",
+"src": "13088e4e40d7",
+"en": "Ultraman Dies at Sunset"
+},
+{
+"id": "059CE0",
+"src": "15ff021e102a",
+"en": "Between Devil and Angel…"
+},
+{
+"id": "059CF4",
+"src": "bce0da8ec9c8",
+"en": "The Great Ultra Suicide Mission"
+},
+{
+"id": "059D08",
+"src": "092b9e8e8306",
+"en": "Enter Ultraseven!"
+},
+{
+"id": "059D20",
+"src": "8b2f86256ca0",
+"en": "Tsunami Monsters: Tokyo Peril!"
+},
+{
+"id": "059D40",
+"src": "b47ebaf42a6a",
+"en": "Two Giant Monsters Attack Tokyo"
+},
+{
+"id": "059D54",
+"src": "690ae5ecc8a8",
+"en": "All Monsters Attack"
+},
+{
+"id": "059D60",
+"src": "7c5a98fea62f",
+"en": "The Greatest Invasion Ever"
+},
+{
+"id": "059D70",
+"src": "15f6adae9151",
+"en": "The Seven Assassination Plan"
+},
+{
+"id": "059D80",
+"src": "98a07c62322a",
+"en": "Westward, Ultra Guard"
+},
+{
+"id": "059D94",
+"src": "8f5706e4b2ac",
+"en": "The Man Who Came from V3"
+},
+{
+"id": "059DA4",
+"src": "d6813673564e",
+"en": "The Suspicious Neighbor"
+},
+{
+"id": "059DB0",
+"src": "982017f425b9",
+"en": "Android Zero Directive"
+},
+{
+"id": "059DC4",
+"src": "d1421e1ffe73",
+"en": "The Targeted Town"
+},
+{
+"id": "059DD0",
+"src": "32acd2a43d14",
+"en": "The Invisible Challenger"
+},
+{
+"id": "059DE0",
+"src": "24a467111e40",
+"en": "Farewell, Ultraman"
+},
+{
+"id": "059DF4",
+"src": "8181446b5103",
+"en": "The Little Hero"
+},
+{
+"id": "059E00",
+"src": "7852c510b789",
+"en": "The Forbidden Words"
+},
+{
+"id": "059E10",
+"src": "c70b8e75ebff",
+"en": "The Prince of Monsters"
+},
+{
+"id": "059E1C",
+"src": "5a355f36e7af",
+"en": "My Home Is Earth"
+},
+{
+"id": "059E28",
+"src": "53189d26e669",
+"en": "The Lawless Monster Zone"
+},
+{
+"id": "059E38",
+"src": "1a78f07ab607",
+"en": "Shoot the Invaders"
+},
+{
+"id": "059E48",
+"src": "1e3ac14586c2",
+"en": "Ultra Operation No. 1"
+},
+{
+"id": "059E5C",
+"src": "b6e0e4f7e334",
+"en": "Soga"
+},
+{
+"id": "059E64",
+"src": "53a5c7c1eeec",
+"en": "Amagi"
+},
+{
+"id": "059E6C",
+"src": "e8c69a961483",
+"en": "Minami"
+},
+{
+"id": "059E74",
+"src": "464211fd588b",
+"en": "Kishida"
+},
+{
+"id": "059E7C",
+"src": "c92b4cda8bdf",
+"en": "Yes"
+},
+{
+"id": "059E84",
+"src": "f901585367d6",
+"en": "No"
+},
+{
+"id": "059E8C",
+"src": "aa73de4a2b1a",
+"en": "C2%sR0"
+},
+{
+"id": "059E94",
+"src": "afd8723ee811",
+"en": "C2%sR1"
+},
+{
+"id": "059E9C",
+"src": "c725650558af",
+"en": "C1%sR0"
+},
+{
+"id": "059EA4",
+"src": "b12d07c4786a",
+"en": "     "
+},
+{
+"id": "059EAC",
+"src": "9935dfb5a4d3",
+"en": "PAUSE"
+},
+{
+"id": "059EB4",
+"src": "03d4a5a682bf",
+"en": "Initializing the save data…"
+},
+{
+"id": "059ED4",
+"src": "3ebc431cb0a1",
+"en": "Initialize the save data?"
+},
+{
+"id": "059EFC",
+"src": "c92b4cda8bdf",
+"en": "Yes"
+},
+{
+"id": "059F04",
+"src": "f901585367d6",
+"en": "No"
+},
+{
+"id": "059F0C",
+"src": "6671dac652a8",
+"en": "Tsuburaya Productions"
+},
+{
+"id": "059F20",
+"src": "c4241feca929",
+"en": "Supervision"
+},
+{
+"id": "059F28",
+"src": "2be800c98c5f",
+"en": "Hikaru Horiuchi"
+},
+{
+"id": "059F34",
+"src": "575cf0850c92",
+"en": "Producer"
+},
+{
+"id": "059F44",
+"src": "bb7bd4cfdef8",
+"en": "Hideyuki Ishizeki"
+},
+{
+"id": "059F58",
+"src": "7fbccbeb8a83",
+"en": "Script"
+},
+{
+"id": "059F60",
+"src": "cb16579c5473",
+"en": "Satomi Hoshino"
+},
+{
+"id": "059F70",
+"src": "9d0057b4472b",
+"en": "Yutaka Saito"
+},
+{
+"id": "059F7C",
+"src": "1a054b3135ae",
+"en": "Special Thanks"
+},
+{
+"id": "059F84",
+"src": "a905d222f667",
+"en": "Haruhiko Kuroiwa"
+},
+{
+"id": "059F90",
+"src": "1f24ef377ede",
+"en": "Osamu Aoki"
+},
+{
+"id": "059F9C",
+"src": "6376c974631e",
+"en": "Music"
+},
+{
+"id": "059FA4",
+"src": "1b5b49029511",
+"en": "Hideo Yamamoto"
+},
+{
+"id": "059FB0",
+"src": "f2aa988244ec",
+"en": "Hyakukuju Kitamichi"
+},
+{
+"id": "059FC0",
+"src": "289787292a95",
+"en": "Yuzo Fujiwara"
+},
+{
+"id": "059FCC",
+"src": "793ffb8674d5",
+"en": "Visual Art"
+},
+{
+"id": "059FD8",
+"src": "1d9462d5ff14",
+"en": "Hiroyuki Nishimura"
+},
+{
+"id": "059FE4",
+"src": "f13d9d764ba6",
+"en": "Taro Suzuki"
+},
+{
+"id": "059FF0",
+"src": "458b18f397ab",
+"en": "Kota Noguchi"
+},
+{
+"id": "059FFC",
+"src": "7d0d433e795f",
+"en": "Program"
+},
+{
+"id": "05A008",
+"src": "3afa9dec8e6b",
+"en": "Takeshi Sakuragi"
+},
+{
+"id": "05A014",
+"src": "34d285b9bcdb",
+"en": "Game Design"
+},
+{
+"id": "05A024",
+"src": "2b1c7346a352",
+"en": "Koichi Kobayashi"
+},
+{
+"id": "05A030",
+"src": "074ca740ff77",
+"en": "Director"
+},
+{
+"id": "05A040",
+"src": "c10cb7c958ea",
+"en": "Rocket Company"
+},
+{
+"id": "05A054",
+"src": "7d394484ec43",
+"en": "Produced by"
+},
+{
+"id": "05A05C",
+"src": "455db52e38db",
+"en": "teams fought to the bitter end."
+},
+{
+"id": "05A074",
+"src": "a1aff62be9e1",
+"en": "the fierce battles these three"
+},
+{
+"id": "05A090",
+"src": "01bf418c6a23",
+"en": "the Ultra Guard and MAT, and"
+},
+{
+"id": "05A0A4",
+"src": "4a78664838dc",
+"en": "the Science Patrol,"
+},
+{
+"id": "05A0B4",
+"src": "545703d483f9",
+"en": "This is a record of"
+},
+{
+"id": "05A0D0",
+"src": "7a5378d7cf1a",
+"en": "to keep our planet safe."
+},
+{
+"id": "05A0EC",
+"src": "5e2e6e7c5793",
+"en": "formed three organizations"
+},
+{
+"id": "05A108",
+"src": "10cf89a028c5",
+"en": "The Terrestrial Defense Force"
+},
+{
+"id": "05A128",
+"src": "f84f3c722799",
+"en": "invaders."
+},
+{
+"id": "05A138",
+"src": "af4602f99aa1",
+"en": "is targeted by many"
+},
+{
+"id": "05A158",
+"src": "3fe970108424",
+"en": "This beautiful planet, Earth,"
+},
+{
+"id": "05A168",
+"src": "37a97d160a1f",
+"en": "[Official Debug Menu]"
+},
+{
+"id": "05A184",
+"src": "9574fe331591",
+"en": "Go to the debug menu"
+},
+{
+"id": "05A19C",
+"src": "2a2ff730523e",
+"en": "Set funds, for example = %d"
+},
+{
+"id": "05A1B8",
+"src": "aa5438f2bf16",
+"en": "Item 3"
+},
+{
+"id": "05A1C0",
+"src": "423c97608b37",
+"en": "Item 4"
+},
+{
+"id": "05A1C8",
+"src": "a892c532e079",
+"en": "Item 5"
+},
+{
+"id": "05A1D0",
+"src": "07d0bdda7595",
+"en": "Item 6"
+},
+{
+"id": "05A1D8",
+"src": "6a6fb39d5d20",
+"en": "Item 7"
+},
+{
+"id": "05A1E0",
+"src": "af5e63ec62a9",
+"en": "Item 8"
+},
+{
+"id": "05A1E8",
+"src": "6003476d8ee7",
+"en": "Item 9"
+},
+{
+"id": "05A1F0",
+"src": "43ca686a7823",
+"en": "★"
+},
+{
+"id": "05A1F4",
+"src": "638f054e7ac4",
+"en": "A skilled pilot and martial artist."
+},
+{
+"id": "05A214",
+"src": "6fde9abb15f3",
+"en": "The only woman in MAT."
+},
+{
+"id": "05A224",
+"src": "6ac92b8f10ce",
+"en": "Has staked everything on MAT."
+},
+{
+"id": "05A23C",
+"src": "edb09a0dd9b8",
+"en": "The life and soul of MAT."
+},
+{
+"id": "05A254",
+"src": "126c39ecb961",
+"en": "Intelligent and level-headed."
+},
+{
+"id": "05A260",
+"src": "13ef0f7416f3",
+"en": "Knows all about monster data."
+},
+{
+"id": "05A27C",
+"src": "d807d793380e",
+"en": "Expert marksman and martial artist."
+},
+{
+"id": "05A290",
+"src": "a5255a4b60ab",
+"en": "The one who holds the team together."
+},
+{
+"id": "05A2A4",
+"src": "d519bfcfd567",
+"en": "Strict, but also understanding."
+},
+{
+"id": "05A2C4",
+"src": "7075d2d8aa41",
+"en": "The new captain of MAT."
+},
+{
+"id": "05A2D4",
+"src": "bf54146a460f",
+"en": "Deeply trusted by the team."
+},
+{
+"id": "05A2EC",
+"src": "641a7a261493",
+"en": "The captain of MAT."
+},
+{
+"id": "05A2FC",
+"src": "ac60f310e864",
+"en": "merged with Jack and came back to life."
+},
+{
+"id": "05A320",
+"src": "8f9d583787f1",
+"en": "Died saving a child, but"
+},
+{
+"id": "05A33C",
+"src": "175bc67fb261",
+"en": "Came to Earth chasing Alien Iyros."
+},
+{
+"id": "05A35C",
+"src": "9dcd6cedddee",
+"en": "Captain of Space Station V3."
+},
+{
+"id": "05A378",
+"src": "b88524301c04",
+"en": "Sometimes acts without orders."
+},
+{
+"id": "05A398",
+"src": "08fef64ec285",
+"en": "The only woman in the Ultra Guard."
+},
+{
+"id": "05A3B0",
+"src": "88e1fb9b9af6",
+"en": "Age 20"
+},
+{
+"id": "05A3B8",
+"src": "99c6b655dd75",
+"en": "Not good at actual combat."
+},
+{
+"id": "05A3C4",
+"src": "18336daf1651",
+"en": "An expert at analyzing all kinds of data."
+},
+{
+"id": "05A3E8",
+"src": "7ecc8cf30f4b",
+"en": "Cares deeply about friends."
+},
+{
+"id": "05A3F4",
+"src": "64597116566b",
+"en": "A hot-blooded crack shot."
+},
+{
+"id": "05A408",
+"src": "3682fa78fd1d",
+"en": "Has a comical side."
+},
+{
+"id": "05A420",
+"src": "0d0d64c09c22",
+"en": "The strongest arm in the TDF."
+},
+{
+"id": "05A434",
+"src": "983dec05660b",
+"en": "Age 29"
+},
+{
+"id": "05A43C",
+"src": "ba44c99f8192",
+"en": "Strict about everything but well liked."
+},
+{
+"id": "05A458",
+"src": "e69522b55d5f",
+"en": "The captain of the Ultra Guard."
+},
+{
+"id": "05A470",
+"src": "6a1805ee1d7e",
+"en": "Age 38"
+},
+{
+"id": "05A478",
+"src": "d93837d4d877",
+"en": "His true identity is Ultraseven."
+},
+{
+"id": "05A494",
+"src": "c493ce71d1e0",
+"en": "Was scouted to join the Ultra Guard."
+},
+{
+"id": "05A4B8",
+"src": "c6389cad691e",
+"en": "Age 23"
+},
+{
+"id": "05A4C0",
+"src": "04b2a50a67ba",
+"en": "An expert in communications."
+},
+{
+"id": "05A4D4",
+"src": "12a26f1103c1",
+"en": "The only woman in the Science Patrol."
+},
+{
+"id": "05A4E8",
+"src": "51952dcd31d6",
+"en": "Age 21"
+},
+{
+"id": "05A4F0",
+"src": "1e25c9a28896",
+"en": "Has a bit of a silly streak."
+},
+{
+"id": "05A50C",
+"src": "7d7a9dae39cb",
+"en": "An inventor who develops many weapons."
+},
+{
+"id": "05A52C",
+"src": "a2ac5e60991c",
+"en": "Age 24"
+},
+{
+"id": "05A534",
+"src": "d3534e0ebfdd",
+"en": "Weapon of choice: the Spider Shot."
+},
+{
+"id": "05A558",
+"src": "a4fd1772704f",
+"en": "A crack shot."
+},
+{
+"id": "05A564",
+"src": "5c3c256e6417",
+"en": "Age 26"
+},
+{
+"id": "05A56C",
+"src": "a7108d7ac37d",
+"en": "Gives sound orders at any time."
+},
+{
+"id": "05A58C",
+"src": "53cad24342ff",
+"en": "The captain of the Science Patrol."
+},
+{
+"id": "05A5A4",
+"src": "a255e8dd4f7c",
+"en": "Age 36"
+},
+{
+"id": "05A5AC",
+"src": "0c97527a8d73",
+"en": "Transforms into Ultraman to fight."
+},
+{
+"id": "05A5CC",
+"src": "7f5c59a40612",
+"en": "Graduated top of the training school."
+},
+{
+"id": "05A5E8",
+"src": "ad05943466e9",
+"en": "Age 25"
+},
+{
+"id": "05A5F0",
+"src": "2aa9f0031fc4",
+"en": "and boasts great stability."
+},
+{
+"id": "05A608",
+"src": "f1975d2271b8",
+"en": "This fighter has circular main wings"
+},
+{
+"id": "05A61C",
+"src": "350721b47a8b",
+"en": "Mach 3.8"
+},
+{
+"id": "05A62C",
+"src": "f6f56c551582",
+"en": "13 t"
+},
+{
+"id": "05A634",
+"src": "29586e6266d9",
+"en": "14 m"
+},
+{
+"id": "05A63C",
+"src": "bea05c00a28d",
+"en": "it is MAT's main fighter."
+},
+{
+"id": "05A650",
+"src": "46faa4a30ccd",
+"en": "Boasting high speed and firepower,"
+},
+{
+"id": "05A66C",
+"src": "7776fef7343e",
+"en": "15 t"
+},
+{
+"id": "05A674",
+"src": "e46dc9b4be13",
+"en": "15 m"
+},
+{
+"id": "05A67C",
+"src": "9e250b4f2a76",
+"en": "variable rotors on its left and right."
+},
+{
+"id": "05A694",
+"src": "d1fc46a9db64",
+"en": "A special helicopter with large"
+},
+{
+"id": "05A6B0",
+"src": "dbf4991cff92",
+"en": "Mach 1"
+},
+{
+"id": "05A6BC",
+"src": "f7c94b1d36cc",
+"en": "3 t"
+},
+{
+"id": "05A6C4",
+"src": "5364f0ac568b",
+"en": "13 m"
+},
+{
+"id": "05A6CC",
+"src": "4a30bdfde380",
+"en": "at Space Station V3."
+},
+{
+"id": "05A6E8",
+"src": "7b48dc47513b",
+"en": "A space fighter stationed"
+},
+{
+"id": "05A700",
+"src": "59f39d1209c5",
+"en": "100,000 times harder than steel."
+},
+{
+"id": "05A714",
+"src": "b25d15aa1c2f",
+"en": "A tank with a drill"
+},
+{
+"id": "05A72C",
+"src": "9c6df0611f46",
+"en": "25 km/h"
+},
+{
+"id": "05A73C",
+"src": "1bb25e24fa07",
+"en": "180 t"
+},
+{
+"id": "05A748",
+"src": "c5e4cb2c19d8",
+"en": "24 m"
+},
+{
+"id": "05A750",
+"src": "6311a9ced3bd",
+"en": "a special amphibious vehicle."
+},
+{
+"id": "05A764",
+"src": "a40f22d0aaa3",
+"en": "Armed with many weapons, this is"
+},
+{
+"id": "05A77C",
+"src": "8866598d0581",
+"en": "365 km/h"
+},
+{
+"id": "05A78C",
+"src": "f1b1b7a94c3c",
+"en": "1.8 t"
+},
+{
+"id": "05A798",
+"src": "ea64419041bc",
+"en": "5.3 m"
+},
+{
+"id": "05A7A4",
+"src": "93a0ea741640",
+"en": "built for combat on the sea floor."
+},
+{
+"id": "05A7B8",
+"src": "c72dfb0e83b2",
+"en": "A submersible"
+},
+{
+"id": "05A7D0",
+"src": "4d94e4a4f658",
+"en": "27 knots"
+},
+{
+"id": "05A7DC",
+"src": "6254e50aefeb",
+"en": "1200 t"
+},
+{
+"id": "05A7E8",
+"src": "c3c6f728e674",
+"en": "48 m"
+},
+{
+"id": "05A7F0",
+"src": "adc961c0e55c",
+"en": "Mainly used for reconnaissance."
+},
+{
+"id": "05A80C",
+"src": "0f5e965bc296",
+"en": "A highly maneuverable fighter."
+},
+{
+"id": "05A824",
+"src": "c500d107f9b4",
+"en": "Mach 3.5"
+},
+{
+"id": "05A834",
+"src": "ae8ee3bdc41f",
+"en": "25.5 t"
+},
+{
+"id": "05A840",
+"src": "289aa4607756",
+"en": "19.5 m"
+},
+{
+"id": "05A84C",
+"src": "eaf26228f44d",
+"en": "for missions in space."
+},
+{
+"id": "05A864",
+"src": "91a556387f0a",
+"en": "A large rocket built"
+},
+{
+"id": "05A880",
+"src": "d8ae178fd370",
+"en": "Mach 5"
+},
+{
+"id": "05A88C",
+"src": "7538dcec0545",
+"en": "62 t"
+},
+{
+"id": "05A894",
+"src": "1194f4fcda56",
+"en": "64 m"
+},
+{
+"id": "05A89C",
+"src": "25536674da47",
+"en": "One of its three craft."
+},
+{
+"id": "05A8B0",
+"src": "a10ac8a23e7e",
+"en": "Combines to form Ultra Hawk 1."
+},
+{
+"id": "05A8D4",
+"src": "c6c362d25dad",
+"en": "Unmeasured"
+},
+{
+"id": "05A8DC",
+"src": "f79533594f67",
+"en": "Alpha, Beta and Gamma craft combined."
+},
+{
+"id": "05A8F0",
+"src": "1e1d4b684ee8",
+"en": "A large main fighter formed from the"
+},
+{
+"id": "05A908",
+"src": "d9a479b39820",
+"en": "Mach 4"
+},
+{
+"id": "05A914",
+"src": "6bcddbb5b56b",
+"en": "74 t"
+},
+{
+"id": "05A91C",
+"src": "f6662ff714d9",
+"en": "42 m"
+},
+{
+"id": "05A924",
+"src": "89b40ae26bc9",
+"en": "for exploring underground."
+},
+{
+"id": "05A938",
+"src": "5ed2ed5de229",
+"en": "A subterranean tank first developed"
+},
+{
+"id": "05A94C",
+"src": "cd6e4c4511cd",
+"en": "20 km/h"
+},
+{
+"id": "05A95C",
+"src": "0054971ef9a6",
+"en": "37 t"
+},
+{
+"id": "05A964",
+"src": "d93a120638f3",
+"en": "7 m"
+},
+{
+"id": "05A96C",
+"src": "d9a2f307da9b",
+"en": "Carried to its site by VTOL."
+},
+{
+"id": "05A98C",
+"src": "719c74bd35f0",
+"en": "A submersible mainly for sea surveys."
+},
+{
+"id": "05A9AC",
+"src": "53886966a11f",
+"en": "20 knots"
+},
+{
+"id": "05A9B8",
+"src": "9348979e3b01",
+"en": "40 t"
+},
+{
+"id": "05A9C0",
+"src": "3ab6c292a43c",
+"en": "9 m"
+},
+{
+"id": "05A9C8",
+"src": "633d011d498f",
+"en": "Used for scouting and surveys."
+},
+{
+"id": "05A9E0",
+"src": "53acf8b42c96",
+"en": "A small, nimble fighter."
+},
+{
+"id": "05A9FC",
+"src": "1ad20ea9e93b",
+"en": "Mach 1.5"
+},
+{
+"id": "05AA0C",
+"src": "6ae7b6b7aaf5",
+"en": "17 t"
+},
+{
+"id": "05AA14",
+"src": "e290f5f254b9",
+"en": "15.5 m"
+},
+{
+"id": "05AA20",
+"src": "1ae72a50cfe2",
+"en": "that can take off and land anywhere."
+},
+{
+"id": "05AA3C",
+"src": "ccae5c8087b3",
+"en": "The Science Patrol's pride, a fighter"
+},
+{
+"id": "05AA54",
+"src": "0edfabf939f3",
+"en": "Mach 2.2"
+},
+{
+"id": "05AA64",
+"src": "8bfecca4947d",
+"en": "25 t"
+},
+{
+"id": "05AA6C",
+"src": "ce86163cae2e",
+"en": "18.5 m"
+},
+{
+"id": "05AA78",
+"src": "d04aac68b943",
+"en": "The collective mind of the Yapool."
+},
+{
+"id": "05AA98",
+"src": "3dae92866fe6",
+"en": "Invades from another dimension."
+},
+{
+"id": "05AAB0",
+"src": "8cad7e8d7155",
+"en": "Another dimension"
+},
+{
+"id": "05AAB8",
+"src": "3b79313d6c4b",
+"en": "82000 t"
+},
+{
+"id": "05AAC8",
+"src": "10cde59fbb70",
+"en": "Dimensional Being"
+},
+{
+"id": "05AAD4",
+"src": "d59503a7d41a",
+"en": "that once came to the Earth."
+},
+{
+"id": "05AAE8",
+"src": "0fe1a34f8917",
+"en": "Blood kin of the Alien Baltan"
+},
+{
+"id": "05AB00",
+"src": "08ad2724b682",
+"en": "kill the Ultra Brothers."
+},
+{
+"id": "05AB20",
+"src": "a16000199d52",
+"en": "Alien Bat sent this Zetton to"
+},
+{
+"id": "05AB3C",
+"src": "5d81bd1ca6e8",
+"en": "Space"
+},
+{
+"id": "05AB44",
+"src": "3eead4a06c08",
+"en": "this is a vicious alien."
+},
+{
+"id": "05AB54",
+"src": "8364b5e5d8d2",
+"en": "Out to kill the Ultra Brothers,"
+},
+{
+"id": "05AB70",
+"src": "646ff2f2e6f5",
+"en": "Planet Bat"
+},
+{
+"id": "05AB7C",
+"src": "9f4b294c6916",
+"en": "28000 t"
+},
+{
+"id": "05AB8C",
+"src": "290545f086bf",
+"en": "Antenna Alien"
+},
+{
+"id": "05AB98",
+"src": "2d8095a26c9b",
+"en": "and makes everyone lose their will."
+},
+{
+"id": "05ABB0",
+"src": "9588cb7c11eb",
+"en": "Spreads Laziness Radiation around it"
+},
+{
+"id": "05ABCC",
+"src": "b6b313c04227",
+"en": "Planet Yametaranse"
+},
+{
+"id": "05ABE0",
+"src": "b8fce9b469b1",
+"en": "Laziness Monster"
+},
+{
+"id": "05ABEC",
+"src": "45fdd4aa9ef6",
+"en": "the tactics to defeat Jack."
+},
+{
+"id": "05AC04",
+"src": "3aa56297ad49",
+"en": "A monster taught by Alien Nackle"
+},
+{
+"id": "05AC28",
+"src": "7b0430d1477b",
+"en": "Planet Nackle"
+},
+{
+"id": "05AC34",
+"src": "5389bb889f90",
+"en": "60000 t"
+},
+{
+"id": "05AC44",
+"src": "f9e392647ea6",
+"en": "65 m"
+},
+{
+"id": "05AC4C",
+"src": "f649cb7e4bb3",
+"en": "Bodyguard Beast"
+},
+{
+"id": "05AC58",
+"src": "c25788331852",
+"en": "to whip up violent storms."
+},
+{
+"id": "05AC70",
+"src": "e583dc84c308",
+"en": "Spins its head"
+},
+{
+"id": "05AC84",
+"src": "72f8ace84908",
+"en": "Micronesian seas"
+},
+{
+"id": "05AC98",
+"src": "9514e789ce11",
+"en": "Typhoon Monster"
+},
+{
+"id": "05ACA4",
+"src": "a2363d07de8b",
+"en": "Absorbs energy with its belly mouth."
+},
+{
+"id": "05ACC8",
+"src": "f6ae7979bf55",
+"en": "A space monster from the Crab Nebula."
+},
+{
+"id": "05ACE4",
+"src": "43bef06a2c4c",
+"en": "Crab Nebula"
+},
+{
+"id": "05ACF0",
+"src": "8cb73a68a028",
+"en": "61000 t"
+},
+{
+"id": "05AD00",
+"src": "590d0374d974",
+"en": "46 m"
+},
+{
+"id": "05AD08",
+"src": "d49514f13d88",
+"en": "Space Behemoth"
+},
+{
+"id": "05AD14",
+"src": "0cf9c88e3a66",
+"en": "It creates tornadoes."
+},
+{
+"id": "05AD28",
+"src": "59fa0535b6fa",
+"en": "52000 t"
+},
+{
+"id": "05AD38",
+"src": "c2c428e8cfd3",
+"en": "62 m"
+},
+{
+"id": "05AD40",
+"src": "44dd17a4f10f",
+"en": "Tornado Monster"
+},
+{
+"id": "05AD4C",
+"src": "92931a233052",
+"en": "It creates tsunamis."
+},
+{
+"id": "05AD60",
+"src": "783db7d2e856",
+"en": "A monster from the West Irian islands."
+},
+{
+"id": "05AD80",
+"src": "e6000ff09d2a",
+"en": "Off West Irian"
+},
+{
+"id": "05AD94",
+"src": "0fe51b18506f",
+"en": "43 m"
+},
+{
+"id": "05AD9C",
+"src": "6812ab8d6b5e",
+"en": "Tsunami Monster"
+},
+{
+"id": "05ADA8",
+"src": "c9c8d0adb594",
+"en": "Gudon's favorite food."
+},
+{
+"id": "05ADB8",
+"src": "fc571e4a9452",
+"en": "Hatched from an egg found in the city."
+},
+{
+"id": "05ADD8",
+"src": "94a3570f2d9c",
+"en": "Under Shinjuku"
+},
+{
+"id": "05ADE4",
+"src": "a45ba1b23f94",
+"en": "Both of its arms are whips."
+},
+{
+"id": "05ADFC",
+"src": "329a0a44721c",
+"en": "A monster that feeds on Twin Tails."
+},
+{
+"id": "05AE1C",
+"src": "c14a2a52f3e4",
+"en": "Okutama quarry"
+},
+{
+"id": "05AE2C",
+"src": "a85470b95962",
+"en": "in search of oil."
+},
+{
+"id": "05AE40",
+"src": "4e75cc80f074",
+"en": "Came ashore from the sea floor"
+},
+{
+"id": "05AE58",
+"src": "1bf8ef3ee49e",
+"en": "Tokyo Bay"
+},
+{
+"id": "05AE60",
+"src": "f8f9004f780a",
+"en": "Oil Monster"
+},
+{
+"id": "05AE6C",
+"src": "bd987fdbf33a",
+"en": "Its best move is the tackle."
+},
+{
+"id": "05AE84",
+"src": "3a42264a6b83",
+"en": "Planet Animal"
+},
+{
+"id": "05AE90",
+"src": "1b2f326c1598",
+"en": "12000 t"
+},
+{
+"id": "05AEA0",
+"src": "5063dd243753",
+"en": "It stands up well to cold."
+},
+{
+"id": "05AEAC",
+"src": "2922e1abbf3a",
+"en": "Planet Buffalo"
+},
+{
+"id": "05AEBC",
+"src": "022d87f02d8a",
+"en": "It fires beams."
+},
+{
+"id": "05AECC",
+"src": "efbc334c442f",
+"en": "A monster Dan calls from a capsule."
+},
+{
+"id": "05AEEC",
+"src": "30e14e77154f",
+"en": "Planet Metal"
+},
+{
+"id": "05AEF8",
+"src": "8e8b88e9d5f5",
+"en": "23000 t"
+},
+{
+"id": "05AF08",
+"src": "a285630ffa0f",
+"en": "Capsule Monster"
+},
+{
+"id": "05AF18",
+"src": "ce50fbb1f55a",
+"en": "left arm and right leg Seven cut off."
+},
+{
+"id": "05AF38",
+"src": "a3bd2e423f13",
+"en": "Pandon with machines in place of the"
+},
+{
+"id": "05AF58",
+"src": "ca5b540a0d4c",
+"en": "Breathes fire from its two mouths."
+},
+{
+"id": "05AF70",
+"src": "62cb44f7c136",
+"en": "A monster brought by the Ghose."
+},
+{
+"id": "05AF8C",
+"src": "8485d7300aed",
+"en": "Planet Ghose"
+},
+{
+"id": "05AF98",
+"src": "3cce647c3d5d",
+"en": "Two-Head Monster"
+},
+{
+"id": "05AFA4",
+"src": "fe493e432cf2",
+"en": "it is a giant robot."
+},
+{
+"id": "05AFB4",
+"src": "8b41a127a37c",
+"en": "Built to look like Seven,"
+},
+{
+"id": "05AFD0",
+"src": "91e4667061e2",
+"en": "Underground Irago"
+},
+{
+"id": "05AFE0",
+"src": "9cb2f9bfb309",
+"en": "Robot Superman"
+},
+{
+"id": "05AFF0",
+"src": "a55ff1d1b52b",
+"en": "and planned how to defeat him."
+},
+{
+"id": "05B00C",
+"src": "8720164ba02a",
+"en": "These aliens studied Seven beforehand"
+},
+{
+"id": "05B02C",
+"src": "7484ae2e9d0c",
+"en": "Planet Guts"
+},
+{
+"id": "05B038",
+"src": "7fd75a56b7b3",
+"en": "Clone Alien"
+},
+{
+"id": "05B044",
+"src": "d3f037ed3e4d",
+"en": "it is a living weapon."
+},
+{
+"id": "05B050",
+"src": "351e5d150037",
+"en": "Part tank and part dinosaur,"
+},
+{
+"id": "05B06C",
+"src": "83971ed603cc",
+"en": "Planet Kill"
+},
+{
+"id": "05B074",
+"src": "96097e9c8513",
+"en": "70000 t"
+},
+{
+"id": "05B084",
+"src": "2550f8b147a8",
+"en": "Tank Monster"
+},
+{
+"id": "05B090",
+"src": "f1d9472297eb",
+"en": "It is armed with a gun and a hammer."
+},
+{
+"id": "05B0AC",
+"src": "dfa26977d6c3",
+"en": "A man-sized robot that guards the city."
+},
+{
+"id": "05B0CC",
+"src": "2a7f847a682c",
+"en": "Underground city"
+},
+{
+"id": "05B0D8",
+"src": "3accd70ffa79",
+"en": "2 t"
+},
+{
+"id": "05B0E0",
+"src": "383b515cd1e8",
+"en": "2.8 m"
+},
+{
+"id": "05B0EC",
+"src": "56350c9541c3",
+"en": "Underground Robot"
+},
+{
+"id": "05B0FC",
+"src": "0c70af564214",
+"en": "It can separate and recombine."
+},
+{
+"id": "05B114",
+"src": "7863fba51273",
+"en": "A robot built by the Pedans."
+},
+{
+"id": "05B12C",
+"src": "20d98c18046c",
+"en": "Planet Pedan"
+},
+{
+"id": "05B138",
+"src": "c3c515733b37",
+"en": "48000 t"
+},
+{
+"id": "05B148",
+"src": "036b87821772",
+"en": "55 m"
+},
+{
+"id": "05B150",
+"src": "1cd24648aaeb",
+"en": "Space Robot"
+},
+{
+"id": "05B160",
+"src": "0f8b1fef34e2",
+"en": "to try to seize solid fuel."
+},
+{
+"id": "05B174",
+"src": "43443d02b8ee",
+"en": "These aliens took hostages"
+},
+{
+"id": "05B18C",
+"src": "1a64b9de868e",
+"en": "Planet Iyros"
+},
+{
+"id": "05B198",
+"src": "a3d3134fbc7a",
+"en": "13000 t"
+},
+{
+"id": "05B1A8",
+"src": "6b7f55345afe",
+"en": "30 m"
+},
+{
+"id": "05B1B0",
+"src": "33053d45f449",
+"en": "Space Birdman"
+},
+{
+"id": "05B1BC",
+"src": "93e536c16e24",
+"en": "and attacked from there."
+},
+{
+"id": "05B1D8",
+"src": "c92705776626",
+"en": "Built a base in another dimension"
+},
+{
+"id": "05B1F4",
+"src": "d9900b30359f",
+"en": "17th Planet, Icarus"
+},
+{
+"id": "05B20C",
+"src": "991f9703bd76",
+"en": "Dimensional Alien"
+},
+{
+"id": "05B21C",
+"src": "02f1f547014b",
+"en": "to destroy the trust between humans."
+},
+{
+"id": "05B23C",
+"src": "e1a3b6a03540",
+"en": "Laced cigarettes with space poppy seeds"
+},
+{
+"id": "05B258",
+"src": "26a2bab74e7f",
+"en": "Planet Metron"
+},
+{
+"id": "05B264",
+"src": "abfe405c9474",
+"en": "18000 t"
+},
+{
+"id": "05B274",
+"src": "9874718d4377",
+"en": "Illusion Alien"
+},
+{
+"id": "05B280",
+"src": "59ff28afd113",
+"en": "and attacks with electric shocks."
+},
+{
+"id": "05B29C",
+"src": "9c1b9430551c",
+"en": "Wraps its long tail around its foe"
+},
+{
+"id": "05B2B8",
+"src": "4a694a9d7847",
+"en": "Planet Pitt"
+},
+{
+"id": "05B2C4",
+"src": "247b79c98467",
+"en": "53 m"
+},
+{
+"id": "05B2CC",
+"src": "16b06f54c395",
+"en": "A monster strong enough to beat Ultraman."
+},
+{
+"id": "05B2EC",
+"src": "2d74983efce1",
+"en": "Spits trillion-degree fireballs."
+},
+{
+"id": "05B304",
+"src": "34ba82edb74f",
+"en": "Somewhere in space"
+},
+{
+"id": "05B314",
+"src": "d6af69e077c1",
+"en": "Space Dinosaur"
+},
+{
+"id": "05B320",
+"src": "5f093fdca965",
+"en": "bring dead monsters back to life."
+},
+{
+"id": "05B338",
+"src": "d146b658dd63",
+"en": "It has the power to"
+},
+{
+"id": "05B348",
+"src": "9ee119f39522",
+"en": "Mt. Oiwa"
+},
+{
+"id": "05B350",
+"src": "1082489c91d5",
+"en": "30000 t"
+},
+{
+"id": "05B360",
+"src": "d152444f261f",
+"en": "Monster Chieftain"
+},
+{
+"id": "05B36C",
+"src": "f8c2781387ce",
+"en": "it is a cunning alien."
+},
+{
+"id": "05B37C",
+"src": "033282e26e62",
+"en": "Challenging the hearts of Earthlings,"
+},
+{
+"id": "05B398",
+"src": "2c45a3cbd763",
+"en": "Planet Mefilas"
+},
+{
+"id": "05B3A8",
+"src": "30b73c8792b9",
+"en": "Wicked Alien"
+},
+{
+"id": "05B3B4",
+"src": "5de7b1f72ed6",
+"en": "A dinosaur that lived long ago."
+},
+{
+"id": "05B3CC",
+"src": "4436843aac11",
+"en": "Found on Johnson Island."
+},
+{
+"id": "05B3E8",
+"src": "1bb3ff18c9de",
+"en": "Johnson Island"
+},
+{
+"id": "05B3F8",
+"src": "5efe0bf99718",
+"en": "Ancient Monster"
+},
+{
+"id": "05B404",
+"src": "7defa7331fac",
+"en": "an astronaut was changed into this."
+},
+{
+"id": "05B420",
+"src": "b0945c24af7c",
+"en": "Left adrift in space by an accident,"
+},
+{
+"id": "05B43C",
+"src": "f5e6cc2437e8",
+"en": "An unknown planet"
+},
+{
+"id": "05B44C",
+"src": "9c5467e80a53",
+"en": "10000 t"
+},
+{
+"id": "05B45C",
+"src": "6508376572cd",
+"en": "Planet Monster"
+},
+{
+"id": "05B468",
+"src": "0deae60723e4",
+"en": "Its body is extremely tough."
+},
+{
+"id": "05B478",
+"src": "925158869f31",
+"en": "Even napalm bombs can't faze it."
+},
+{
+"id": "05B498",
+"src": "7aafac896464",
+"en": "40 km underground"
+},
+{
+"id": "05B4A8",
+"src": "3e894e98649f",
+"en": "120000 t"
+},
+{
+"id": "05B4B8",
+"src": "4968e8c7be92",
+"en": "60 m"
+},
+{
+"id": "05B4C0",
+"src": "4ecb05d08597",
+"en": "Burrowing Monster"
+},
+{
+"id": "05B4CC",
+"src": "b65420fe1c20",
+"en": "An impostor of Ultraman."
+},
+{
+"id": "05B4E0",
+"src": "57719df04ca2",
+"en": "It is Alien Zarab in disguise."
+},
+{
+"id": "05B4F8",
+"src": "1b4ba6af0f73",
+"en": "Downtown Tokyo"
+},
+{
+"id": "05B504",
+"src": "13bf14e3c00f",
+"en": "He disguised himself as Ultraman."
+},
+{
+"id": "05B524",
+"src": "ec5ca190e236",
+"en": "A cunning and vicious alien."
+},
+{
+"id": "05B53C",
+"src": "99d0acd85c8b",
+"en": "8th Galaxy: Zarab"
+},
+{
+"id": "05B550",
+"src": "91d4c6f053bc",
+"en": "Vicious Alien"
+},
+{
+"id": "05B55C",
+"src": "03d131722962",
+"en": "It attacks by hurling rocks."
+},
+{
+"id": "05B578",
+"src": "b9d810616f0d",
+"en": "Strong-armed and quick to fight."
+},
+{
+"id": "05B590",
+"src": "905a2247cf5e",
+"en": "Tatara Island"
+},
+{
+"id": "05B59C",
+"src": "3f9657023beb",
+"en": "20000 t"
+},
+{
+"id": "05B5AC",
+"src": "73cf8dcce927",
+"en": "Skull Monster"
+},
+{
+"id": "05B5B8",
+"src": "dd18ee666f4e",
+"en": "and the art of making clones."
+},
+{
+"id": "05B5D0",
+"src": "c989eeda6139",
+"en": "Known for a ray that freezes humans"
+},
+{
+"id": "05B5E8",
+"src": "bd924b389637",
+"en": "Planet Baltan"
+},
+{
+"id": "05B5F4",
+"src": "336a8ea47755",
+"en": "15000 t"
+},
+{
+"id": "05B604",
+"src": "054db47ea386",
+"en": "Space Ninja"
+},
+{
+"id": "05B610",
+"src": "051a19f84cf0",
+"en": "It spits a heat ray from its mouth."
+},
+{
+"id": "05B624",
+"src": "423eee745180",
+"en": "Came from space as a blue sphere."
+},
+{
+"id": "05B648",
+"src": "5ae9088c8ca1",
+"en": "Planet M35"
+},
+{
+"id": "05B654",
+"src": "d794dc73bbb4",
+"en": "25000 t"
+},
+{
+"id": "05B664",
+"src": "7c91830e8387",
+"en": "50 m"
+},
+{
+"id": "05B66C",
+"src": "0071dbb4e646",
+"en": "Space Monster"
+},
+{
+"id": "05B678",
+"src": "83131e3ab912",
+"en": "His finishing move is the M87 Ray."
+},
+{
+"id": "05B68C",
+"src": "3baf4c946d00",
+"en": "Captain of the Space Garrison."
+},
+{
+"id": "05B6A0",
+"src": "01589ad2171c",
+"en": "45000 t"
+},
+{
+"id": "05B6B0",
+"src": "ad04b9abc8dc",
+"en": "45 m"
+},
+{
+"id": "05B6B8",
+"src": "34a018581225",
+"en": "and became more powerful."
+},
+{
+"id": "05B6D4",
+"src": "8ff62c45c26f",
+"en": "Got the Ultra Bracelet from Seven"
+},
+{
+"id": "05B6F8",
+"src": "a326c6964988",
+"en": "he joined with him to fight for peace."
+},
+{
+"id": "05B714",
+"src": "44c97c65e58c",
+"en": "Moved by Go, who died to save a child,"
+},
+{
+"id": "05B734",
+"src": "62ccc9cc827b",
+"en": "now fights invaders from space."
+},
+{
+"id": "05B750",
+"src": "574a7fdcd8d9",
+"en": "Came as a stellar observer, but"
+},
+{
+"id": "05B770",
+"src": "342479a9a8bc",
+"en": "and fights monsters."
+},
+{
+"id": "05B78C",
+"src": "0dcb2eceb397",
+"en": "Merged with Hayata, who died in a crash,"
+},
+{
+"id": "05B7B0",
+"src": "e2c25bb5fce4",
+"en": "Nebula M78"
+},
+{
+"id": "05B7BC",
+"src": "cf16706a592c",
+"en": "35000 t"
+},
+{
+"id": "05B7CC",
+"src": "de429134cd87",
+"en": "40 m"
+},
+{
+"id": "05B7D4",
+"src": "63ff9c21dd45",
+"en": "Its main mission is to defeat monsters."
+},
+{
+"id": "05B7F4",
+"src": "485756db293a",
+"en": "the UN's Earth defense organization."
+},
+{
+"id": "05B814",
+"src": "fe04ee489722",
+"en": "The Monster Attack Team, part of"
+},
+{
+"id": "05B838",
+"src": "754e167a797b",
+"en": "MAT"
+},
+{
+"id": "05B840",
+"src": "a57d4057c445",
+"en": "to counter invasions by aliens."
+},
+{
+"id": "05B858",
+"src": "a3938c7c818e",
+"en": "An elite organization whose mission is"
+},
+{
+"id": "05B878",
+"src": "5939d247d615",
+"en": "Based at the TDF's Far East base."
+},
+{
+"id": "05B898",
+"src": "8c58fd41e0b7",
+"en": "Ultra Guard"
+},
+{
+"id": "05B8A8",
+"src": "12f99c355476",
+"en": "strange incidents all over the Earth."
+},
+{
+"id": "05B8C4",
+"src": "6f0599727bae",
+"en": "unit that investigates and solves"
+},
+{
+"id": "05B8E4",
+"src": "1048b27e3f4b",
+"en": "An International Science Police"
+},
+{
+"id": "05B900",
+"src": "880fd1d1cda2",
+"en": "Science Patrol"
+},
+{
+"id": "05B90C",
+"src": "e21bea600072",
+"en": "No."
+},
+{
+"id": "05B914",
+"src": "37dc60e06b92",
+"en": "%03dR0"
+},
+{
+"id": "05B91C",
+"src": "aa73de4a2b1a",
+"en": "C2%sR0"
+},
+{
+"id": "05B924",
+"src": "49246ea72bb5",
+"en": "????"
+},
+{
+"id": "05B930",
+"src": "ae1ab59d13ab",
+"en": "C6Length"
+},
+{
+"id": "05B938",
+"src": "b67d7d22e394",
+"en": "C6Weight"
+},
+{
+"id": "05B940",
+"src": "b5d2655182fc",
+"en": "C6Speed"
+},
+{
+"id": "05B948",
+"src": "a2aa6b407f15",
+"en": "C4Height"
+},
+{
+"id": "05B950",
+"src": "5c9a4f46d3cd",
+"en": "C4Weight"
+},
+{
+"id": "05B958",
+"src": "fcfb2e0a6fa0",
+"en": "C4Origin"
+},
+{
+"id": "05B964",
+"src": "0cb6460a205f",
+"en": "C2?"
+},
+{
+"id": "05B96C",
+"src": "2e6d850975aa",
+"en": "%sR0"
+},
+{
+"id": "05B974",
+"src": "7c4307da5ac1",
+"en": "??????"
+},
+{
+"id": "05B984",
+"src": "6a42b8e41900",
+"en": "Encountered %dR0％"
+},
+{
+"id": "05B994",
+"src": "348f07a720c7",
+"en": "Completed %dR0％"
+},
+{
+"id": "05B9A4",
+"src": "3413828c101c",
+"en": "Completed"
+},
+{
+"id": "05B9AC",
+"src": "da90de78dd10",
+"en": "%dR0％"
+},
+{
+"id": "05B9B4",
+"src": "d6c37eef6500",
+"en": "Tsuburaya Productions"
+},
+{
+"id": "05B9CC",
+"src": "c4241feca929",
+"en": "Supervision"
+},
+{
+"id": "05B9D4",
+"src": "c3ef20daeee1",
+"en": "Rocket Company"
+},
+{
+"id": "05B9EC",
+"src": "7d394484ec43",
+"en": "Produced by"
+},
+{
+"id": "05B9F4",
+"src": "cba06fdccb8e",
+"en": "Hikaru Horiuchi"
+},
+{
+"id": "05BA00",
+"src": "575cf0850c92",
+"en": "Producer"
+},
+{
+"id": "05BA10",
+"src": "2d5bb4a5cd07",
+"en": "Satomi Hoshino"
+},
+{
+"id": "05BA20",
+"src": "b251e237bd61",
+"en": "Yutaka Saito"
+},
+{
+"id": "05BA2C",
+"src": "1a054b3135ae",
+"en": "Special Thanks"
+},
+{
+"id": "05BA34",
+"src": "a2f3c19bf653",
+"en": "Hideyuki Ishizeki"
+},
+{
+"id": "05BA48",
+"src": "7fbccbeb8a83",
+"en": "Script"
+},
+{
+"id": "05BA50",
+"src": "9c463da14c7c",
+"en": "Atsuya Matsuo"
+},
+{
+"id": "05BA60",
+"src": "79931be70626",
+"en": "Sound Direction"
+},
+{
+"id": "05BA78",
+"src": "111cd21a9476",
+"en": "Ryo Kasai"
+},
+{
+"id": "05BA84",
+"src": "bb491e949af1",
+"en": "Sound Data"
+},
+{
+"id": "05BA94",
+"src": "7615310b10ac",
+"en": "Haruhiko Kuroiwa"
+},
+{
+"id": "05BAA4",
+"src": "912b79e6aa22",
+"en": "Osamu Aoki"
+},
+{
+"id": "05BAB0",
+"src": "80d74556c156",
+"en": "Music and Arrangement"
+},
+{
+"id": "05BABC",
+"src": "24d4fedc0cb4",
+"en": "Manami Kataoka"
+},
+{
+"id": "05BACC",
+"src": "3a8b6f422940",
+"en": "Katsuyuki Kaneyoshi"
+},
+{
+"id": "05BADC",
+"src": "8540e0a6428d",
+"en": "Ryo Miyaguchi"
+},
+{
+"id": "05BAE8",
+"src": "c8c819701169",
+"en": "Hideo Yamamoto"
+},
+{
+"id": "05BAF8",
+"src": "f405fa98921a",
+"en": "Hyakukuju Kitamichi"
+},
+{
+"id": "05BB08",
+"src": "d04b5b49595b",
+"en": "Yuzo Fujiwara"
+},
+{
+"id": "05BB18",
+"src": "793ffb8674d5",
+"en": "Visual Art"
+},
+{
+"id": "05BB24",
+"src": "6a30c361d051",
+"en": "Hiroyuki Nishimura"
+},
+{
+"id": "05BB34",
+"src": "dbfb23501dc8",
+"en": "Taro Suzuki"
+},
+{
+"id": "05BB44",
+"src": "79a7c30f1843",
+"en": "Kota Noguchi"
+},
+{
+"id": "05BB54",
+"src": "7d0d433e795f",
+"en": "Program"
+},
+{
+"id": "05BB60",
+"src": "938abd3872b0",
+"en": "Takeshi Sakuragi"
+},
+{
+"id": "05BB70",
+"src": "34d285b9bcdb",
+"en": "Game Design"
+},
+{
+"id": "05BB80",
+"src": "f54af5c42f5e",
+"en": "Koichi Kobayashi"
+},
+{
+"id": "05BB90",
+"src": "074ca740ff77",
+"en": "Director"
+},
+{
+"id": "05BBA0",
+"src": "3ec1136d47b2",
+"en": "Staff"
+},
+{
+"id": "05BBAC",
+"src": "75b281a461a0",
+"en": "Ultra Guard: MONSTER ATTACK"
+},
+{
+"id": "05BBDC",
+"src": "72555bd426ac",
+"en": "%03d"
+}
+]

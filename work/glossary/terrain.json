@@ -1,0 +1,404 @@
+[
+ {
+  "jp": "機材",
+  "en": "Equipment",
+  "row": "058F34",
+  "note": ""
+ },
+ {
+  "jp": "クレーター",
+  "en": "Crater",
+  "row": "058F3C",
+  "note": ""
+ },
+ {
+  "jp": "謎の物体",
+  "en": "Strange Object",
+  "row": "058F48",
+  "note": ""
+ },
+ {
+  "jp": "緑地",
+  "en": "Green Space",
+  "row": "058F54",
+  "note": ""
+ },
+ {
+  "jp": "荒地道路",
+  "en": "Rough Road",
+  "row": "058F5C",
+  "note": ""
+ },
+ {
+  "jp": "岩場",
+  "en": "Rocks",
+  "row": "058F68",
+  "note": ""
+ },
+ {
+  "jp": "海岸",
+  "en": "Coast",
+  "row": "058F70",
+  "note": ""
+ },
+ {
+  "jp": "廃ビル",
+  "en": "Abandoned Bldg.",
+  "row": "058F78",
+  "note": ""
+ },
+ {
+  "jp": "港",
+  "en": "Harbor",
+  "row": "058F80",
+  "note": ""
+ },
+ {
+  "jp": "宇宙電波研究所",
+  "en": "Space Radio Lab",
+  "row": "058F84",
+  "note": ""
+ },
+ {
+  "jp": "住宅",
+  "en": "House",
+  "row": "058F94",
+  "note": ""
+ },
+ {
+  "jp": "海底",
+  "en": "Sea Floor",
+  "row": "058F9C",
+  "note": ""
+ },
+ {
+  "jp": "高台",
+  "en": "High Ground",
+  "row": "058FA4",
+  "note": ""
+ },
+ {
+  "jp": "宇宙基地",
+  "en": "Space Base",
+  "row": "058FAC",
+  "note": ""
+ },
+ {
+  "jp": "宇宙局",
+  "en": "Space Bureau",
+  "row": "058FB8",
+  "note": ""
+ },
+ {
+  "jp": "海底センター",
+  "en": "Undersea Center",
+  "row": "058FC0",
+  "note": ""
+ },
+ {
+  "jp": "雲間",
+  "en": "Cloud Gap",
+  "row": "058FD0",
+  "note": ""
+ },
+ {
+  "jp": "雲",
+  "en": "Cloud",
+  "row": "058FD8",
+  "note": ""
+ },
+ {
+  "jp": "ゴミの山",
+  "en": "Trash Heap",
+  "row": "058FDC",
+  "note": ""
+ },
+ {
+  "jp": "ゴミ",
+  "en": "Trash",
+  "row": "058FE8",
+  "note": ""
+ },
+ {
+  "jp": "ツインテール卵",
+  "en": "Twin Tail Egg",
+  "row": "058FF0",
+  "note": ""
+ },
+ {
+  "jp": "ガスタンク",
+  "en": "Gas Tank",
+  "row": "059000",
+  "note": ""
+ },
+ {
+  "jp": "石",
+  "en": "Stone",
+  "row": "05900C",
+  "note": ""
+ },
+ {
+  "jp": "塀",
+  "en": "Fence",
+  "row": "059010",
+  "note": ""
+ },
+ {
+  "jp": "スタジアム",
+  "en": "Stadium",
+  "row": "059014",
+  "note": ""
+ },
+ {
+  "jp": "病院",
+  "en": "Hospital",
+  "row": "059020",
+  "note": ""
+ },
+ {
+  "jp": "小学校",
+  "en": "Elementary School",
+  "row": "059028",
+  "note": ""
+ },
+ {
+  "jp": "アパート",
+  "en": "Apartments",
+  "row": "059030",
+  "note": ""
+ },
+ {
+  "jp": "岩山",
+  "en": "Rocky Hill",
+  "row": "05903C",
+  "note": ""
+ },
+ {
+  "jp": "ドラム缶",
+  "en": "Oil Drum",
+  "row": "059044",
+  "note": ""
+ },
+ {
+  "jp": "陳列棚",
+  "en": "Display Shelf",
+  "row": "059050",
+  "note": ""
+ },
+ {
+  "jp": "残骸",
+  "en": "Wreckage",
+  "row": "059058",
+  "note": ""
+ },
+ {
+  "jp": "空き地",
+  "en": "Vacant Lot",
+  "row": "059060",
+  "note": ""
+ },
+ {
+  "jp": "タグボート",
+  "en": "Tugboat",
+  "row": "059068",
+  "note": ""
+ },
+ {
+  "jp": "タンカー",
+  "en": "Tanker",
+  "row": "059074",
+  "note": ""
+ },
+ {
+  "jp": "クレーン",
+  "en": "Crane",
+  "row": "059080",
+  "note": ""
+ },
+ {
+  "jp": "コンテナ",
+  "en": "Container",
+  "row": "05908C",
+  "note": ""
+ },
+ {
+  "jp": "工場",
+  "en": "Factory",
+  "row": "059098",
+  "note": ""
+ },
+ {
+  "jp": "倉庫",
+  "en": "Warehouse",
+  "row": "0590A0",
+  "note": ""
+ },
+ {
+  "jp": "舗装地面",
+  "en": "Paved Ground",
+  "row": "0590A8",
+  "note": ""
+ },
+ {
+  "jp": "会議場",
+  "en": "Conference Hall",
+  "row": "0590B4",
+  "note": ""
+ },
+ {
+  "jp": "防衛センター",
+  "en": "Defense Center",
+  "row": "0590BC",
+  "note": ""
+ },
+ {
+  "jp": "斜面",
+  "en": "Slope",
+  "row": "0590CC",
+  "note": ""
+ },
+ {
+  "jp": "宇宙船",
+  "en": "Spaceship",
+  "row": "0590D4",
+  "note": ""
+ },
+ {
+  "jp": "洞窟",
+  "en": "Cave",
+  "row": "0590DC",
+  "note": ""
+ },
+ {
+  "jp": "出入り口",
+  "en": "Doorway",
+  "row": "0590E4",
+  "note": ""
+ },
+ {
+  "jp": "壁",
+  "en": "Wall",
+  "row": "0590F0",
+  "note": ""
+ },
+ {
+  "jp": "床",
+  "en": "Floor",
+  "row": "0590F4",
+  "note": ""
+ },
+ {
+  "jp": "石橋",
+  "en": "Stone Bridge",
+  "row": "0590F8",
+  "note": ""
+ },
+ {
+  "jp": "橋",
+  "en": "Bridge",
+  "row": "059100",
+  "note": ""
+ },
+ {
+  "jp": "荒地",
+  "en": "Wasteland",
+  "row": "059104",
+  "note": ""
+ },
+ {
+  "jp": "科学センター",
+  "en": "Science Center",
+  "row": "05910C",
+  "note": ""
+ },
+ {
+  "jp": "堀",
+  "en": "Moat",
+  "row": "05911C",
+  "note": ""
+ },
+ {
+  "jp": "大阪城",
+  "en": "Osaka Castle",
+  "row": "059120",
+  "note": ""
+ },
+ {
+  "jp": "浅瀬",
+  "en": "Shallows",
+  "row": "059128",
+  "note": ""
+ },
+ {
+  "jp": "岩壁",
+  "en": "Rock Face",
+  "row": "059130",
+  "note": ""
+ },
+ {
+  "jp": "湖底",
+  "en": "Lake Bed",
+  "row": "059138",
+  "note": ""
+ },
+ {
+  "jp": "科学特捜隊本部",
+  "en": "Science Patrol HQ",
+  "row": "059140",
+  "note": ""
+ },
+ {
+  "jp": "民家",
+  "en": "House",
+  "row": "059150",
+  "note": ""
+ },
+ {
+  "jp": "ビル",
+  "en": "Building",
+  "row": "059158",
+  "note": ""
+ },
+ {
+  "jp": "道路",
+  "en": "Road",
+  "row": "059160",
+  "note": ""
+ },
+ {
+  "jp": "川",
+  "en": "River",
+  "row": "059168",
+  "note": ""
+ },
+ {
+  "jp": "湖",
+  "en": "Lake",
+  "row": "05916C",
+  "note": ""
+ },
+ {
+  "jp": "海",
+  "en": "Sea",
+  "row": "059170",
+  "note": ""
+ },
+ {
+  "jp": "山",
+  "en": "Mountain",
+  "row": "059174",
+  "note": ""
+ },
+ {
+  "jp": "森",
+  "en": "Forest",
+  "row": "059178",
+  "note": ""
+ },
+ {
+  "jp": "草原",
+  "en": "Grassland",
+  "row": "05917C",
+  "note": ""
+ }
+]

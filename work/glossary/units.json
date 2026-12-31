@@ -1,0 +1,656 @@
+[
+ {
+  "jp": "巨大ヤプール",
+  "en": "Giant Yapool",
+  "row": "0579B0",
+  "note": ""
+ },
+ {
+  "jp": "補給車",
+  "en": "Supply Truck",
+  "row": "0579C0",
+  "note": ""
+ },
+ {
+  "jp": "補給機",
+  "en": "Supply Plane",
+  "row": "0579C8",
+  "note": ""
+ },
+ {
+  "jp": "？？？宇宙船",
+  "en": "??? Spaceship",
+  "row": "0579D0",
+  "note": ""
+ },
+ {
+  "jp": "ゼラン宇宙船",
+  "en": "Zelan Spaceship",
+  "row": "0579E0",
+  "note": ""
+ },
+ {
+  "jp": "バット宇宙船",
+  "en": "Bat Spaceship",
+  "row": "0579F0",
+  "note": ""
+ },
+ {
+  "jp": "ナックル宇宙船",
+  "en": "Nackle Spaceship",
+  "row": "057A00",
+  "note": ""
+ },
+ {
+  "jp": "ウルトラブレスレット",
+  "en": "Ultra Bracelet",
+  "row": "057A10",
+  "note": ""
+ },
+ {
+  "jp": "加藤隊長",
+  "en": "Kato",
+  "row": "057A28",
+  "note": ""
+ },
+ {
+  "jp": "郷隊員",
+  "en": "Go",
+  "row": "057A34",
+  "note": ""
+ },
+ {
+  "jp": "バルタン星人Ｊｒ",
+  "en": "Alien Baltan Jr.",
+  "row": "057A3C",
+  "note": ""
+ },
+ {
+  "jp": "バット星人",
+  "en": "Alien Bat",
+  "row": "057A50",
+  "note": ""
+ },
+ {
+  "jp": "ヤメタランス",
+  "en": "Yametaranse",
+  "row": "057A5C",
+  "note": "spelling not confirmed on the wiki"
+ },
+ {
+  "jp": "ブラックキング",
+  "en": "Black King",
+  "row": "057A6C",
+  "note": ""
+ },
+ {
+  "jp": "バリケーン",
+  "en": "Barricane",
+  "row": "057A7C",
+  "note": "spelling not confirmed on the wiki"
+ },
+ {
+  "jp": "ベムスター",
+  "en": "Bemstar",
+  "row": "057A88",
+  "note": ""
+ },
+ {
+  "jp": "シーゴラス",
+  "en": "Seagorath",
+  "row": "057A94",
+  "note": ""
+ },
+ {
+  "jp": "シーモンス",
+  "en": "Seamons",
+  "row": "057AA0",
+  "note": "spelling not confirmed on the wiki"
+ },
+ {
+  "jp": "ツインテール",
+  "en": "Twin Tail",
+  "row": "057AAC",
+  "note": ""
+ },
+ {
+  "jp": "グドン",
+  "en": "Gudon",
+  "row": "057ABC",
+  "note": ""
+ },
+ {
+  "jp": "タッコング",
+  "en": "Takkong",
+  "row": "057AC4",
+  "note": ""
+ },
+ {
+  "jp": "マットアロー２号",
+  "en": "MAT Arrow 2",
+  "row": "057AD0",
+  "note": ""
+ },
+ {
+  "jp": "マットアロー１号",
+  "en": "MAT Arrow 1",
+  "row": "057AE4",
+  "note": ""
+ },
+ {
+  "jp": "マットジャイロ",
+  "en": "MAT Gyro",
+  "row": "057AF8",
+  "note": "spelling not confirmed on the wiki"
+ },
+ {
+  "jp": "オカ隊員",
+  "en": "Oka",
+  "row": "057B08",
+  "note": ""
+ },
+ {
+  "jp": "ウエノ隊員",
+  "en": "Ueno",
+  "row": "057B14",
+  "note": ""
+ },
+ {
+  "jp": "キシダ隊員",
+  "en": "Kishida",
+  "row": "057B20",
+  "note": ""
+ },
+ {
+  "jp": "ミナミ隊員",
+  "en": "Minami",
+  "row": "057B2C",
+  "note": ""
+ },
+ {
+  "jp": "イブキ隊長",
+  "en": "Ibuki",
+  "row": "057B38",
+  "note": ""
+ },
+ {
+  "jp": "カトウ隊長",
+  "en": "Kato",
+  "row": "057B44",
+  "note": ""
+ },
+ {
+  "jp": "ゴウ隊員",
+  "en": "Go",
+  "row": "057B50",
+  "note": ""
+ },
+ {
+  "jp": "ウルトラマンジャック",
+  "en": "Ultraman Jack",
+  "row": "057B5C",
+  "note": ""
+ },
+ {
+  "jp": "ゴース宇宙船",
+  "en": "Ghose Spaceship",
+  "row": "057B74",
+  "note": ""
+ },
+ {
+  "jp": "ペダン宇宙船",
+  "en": "Pedan Spaceship",
+  "row": "057B84",
+  "note": ""
+ },
+ {
+  "jp": "アイロス宇宙船",
+  "en": "Iyros Spaceship",
+  "row": "057B94",
+  "note": "spelling not confirmed on the wiki"
+ },
+ {
+  "jp": "ピット宇宙船",
+  "en": "Pitt Spaceship",
+  "row": "057BA4",
+  "note": ""
+ },
+ {
+  "jp": "クール宇宙船",
+  "en": "Cool Spaceship",
+  "row": "057BB4",
+  "note": ""
+ },
+ {
+  "jp": "キングジョーDパーツ",
+  "en": "King Joe Part D",
+  "row": "057BC4",
+  "note": ""
+ },
+ {
+  "jp": "キングジョーCパーツ",
+  "en": "King Joe Part C",
+  "row": "057BD8",
+  "note": ""
+ },
+ {
+  "jp": "キングジョーBパーツ",
+  "en": "King Joe Part B",
+  "row": "057BEC",
+  "note": ""
+ },
+ {
+  "jp": "キングジョーAパーツ",
+  "en": "King Joe Part A",
+  "row": "057C00",
+  "note": ""
+ },
+ {
+  "jp": "ニセアマギ",
+  "en": "Fake Amagi",
+  "row": "057C14",
+  "note": ""
+ },
+ {
+  "jp": "ニセフルハシ",
+  "en": "Fake Furuhashi",
+  "row": "057C20",
+  "note": ""
+ },
+ {
+  "jp": "玩具の戦闘機",
+  "en": "Toy Fighter",
+  "row": "057C30",
+  "note": ""
+ },
+ {
+  "jp": "玩具の戦車",
+  "en": "Toy Tank",
+  "row": "057C40",
+  "note": ""
+ },
+ {
+  "jp": "アギラ",
+  "en": "Agira",
+  "row": "057C4C",
+  "note": ""
+ },
+ {
+  "jp": "ミクラス",
+  "en": "Miclas",
+  "row": "057C54",
+  "note": ""
+ },
+ {
+  "jp": "ウインダム",
+  "en": "Windom",
+  "row": "057C60",
+  "note": ""
+ },
+ {
+  "jp": "パンドン",
+  "en": "Pandon",
+  "row": "057C6C",
+  "note": ""
+ },
+ {
+  "jp": "ニセ・ウルトラセブン",
+  "en": "Fake Ultraseven",
+  "row": "057C78",
+  "note": ""
+ },
+ {
+  "jp": "ガッツ宇宙船",
+  "en": "Guts Spaceship",
+  "row": "057C90",
+  "note": ""
+ },
+ {
+  "jp": "ガッツ星人",
+  "en": "Alien Guts",
+  "row": "057CA0",
+  "note": ""
+ },
+ {
+  "jp": "恐竜戦車",
+  "en": "Dinosaur Tank",
+  "row": "057CAC",
+  "note": ""
+ },
+ {
+  "jp": "ユートム",
+  "en": "Yu-Tom",
+  "row": "057CB8",
+  "note": ""
+ },
+ {
+  "jp": "キングジョー",
+  "en": "King Joe",
+  "row": "057CC4",
+  "note": ""
+ },
+ {
+  "jp": "アイロス星人",
+  "en": "Alien Iyros",
+  "row": "057CD4",
+  "note": "spelling not confirmed on the wiki"
+ },
+ {
+  "jp": "イカルス宇宙船",
+  "en": "Icarus Spaceship",
+  "row": "057CE4",
+  "note": ""
+ },
+ {
+  "jp": "イカルス星人",
+  "en": "Alien Icarus",
+  "row": "057CF4",
+  "note": ""
+ },
+ {
+  "jp": "メトロン宇宙船",
+  "en": "Metron Spaceship",
+  "row": "057D04",
+  "note": ""
+ },
+ {
+  "jp": "メトロン星人",
+  "en": "Alien Metron",
+  "row": "057D14",
+  "note": ""
+ },
+ {
+  "jp": "エレキング",
+  "en": "Eleking",
+  "row": "057D24",
+  "note": ""
+ },
+ {
+  "jp": "ステーションホーク２号",
+  "en": "Station Hawk 2",
+  "row": "057D30",
+  "note": ""
+ },
+ {
+  "jp": "ステーションホーク１号",
+  "en": "Station Hawk 1",
+  "row": "057D48",
+  "note": ""
+ },
+ {
+  "jp": "マグマライザー",
+  "en": "Magma Riser",
+  "row": "057D60",
+  "note": "spelling not confirmed on the wiki"
+ },
+ {
+  "jp": "ポインター",
+  "en": "Pointer",
+  "row": "057D70",
+  "note": ""
+ },
+ {
+  "jp": "ハイドランジャー",
+  "en": "Hydranger",
+  "row": "057D7C",
+  "note": ""
+ },
+ {
+  "jp": "ウルトラホーク３号",
+  "en": "Ultra Hawk 3",
+  "row": "057D90",
+  "note": ""
+ },
+ {
+  "jp": "ウルトラホーク２号",
+  "en": "Ultra Hawk 2",
+  "row": "057DA4",
+  "note": ""
+ },
+ {
+  "jp": "ウルトラホーク１号γ号",
+  "en": "Ultra Hawk 1 Gamma",
+  "row": "057DB8",
+  "note": ""
+ },
+ {
+  "jp": "ウルトラホーク１号β号",
+  "en": "Ultra Hawk 1 Beta",
+  "row": "057DD0",
+  "note": ""
+ },
+ {
+  "jp": "ウルトラホーク１号α号",
+  "en": "Ultra Hawk 1 Alpha",
+  "row": "057DE8",
+  "note": ""
+ },
+ {
+  "jp": "ウルトラホーク１号",
+  "en": "Ultra Hawk 1",
+  "row": "057E00",
+  "note": ""
+ },
+ {
+  "jp": "クラタ隊長",
+  "en": "Kurata",
+  "row": "057E14",
+  "note": ""
+ },
+ {
+  "jp": "アンヌ隊員",
+  "en": "Anne",
+  "row": "057E20",
+  "note": ""
+ },
+ {
+  "jp": "アマギ隊員",
+  "en": "Amagi",
+  "row": "057E2C",
+  "note": ""
+ },
+ {
+  "jp": "ソガ隊員",
+  "en": "Soga",
+  "row": "057E38",
+  "note": ""
+ },
+ {
+  "jp": "フルハシ隊員",
+  "en": "Furuhashi",
+  "row": "057E44",
+  "note": ""
+ },
+ {
+  "jp": "キリヤマ隊長",
+  "en": "Kiriyama",
+  "row": "057E54",
+  "note": ""
+ },
+ {
+  "jp": "ダン隊員",
+  "en": "Dan",
+  "row": "057E64",
+  "note": ""
+ },
+ {
+  "jp": "ウルトラセブン",
+  "en": "Ultraseven",
+  "row": "057E70",
+  "note": ""
+ },
+ {
+  "jp": "ザラブ宇宙船",
+  "en": "Zarab Spaceship",
+  "row": "057E80",
+  "note": ""
+ },
+ {
+  "jp": "ピグモン",
+  "en": "Pigmon",
+  "row": "057E90",
+  "note": ""
+ },
+ {
+  "jp": "ジャミラ",
+  "en": "Jamila",
+  "row": "057E9C",
+  "note": ""
+ },
+ {
+  "jp": "ゼットン",
+  "en": "Zetton",
+  "row": "057EA8",
+  "note": ""
+ },
+ {
+  "jp": "ジェロニモン",
+  "en": "Geronimon",
+  "row": "057EB4",
+  "note": ""
+ },
+ {
+  "jp": "メフィラス宇宙船",
+  "en": "Mefilas Spaceship",
+  "row": "057EC4",
+  "note": ""
+ },
+ {
+  "jp": "メフィラス星人",
+  "en": "Alien Mefilas",
+  "row": "057ED8",
+  "note": ""
+ },
+ {
+  "jp": "ゴモラ",
+  "en": "Gomora",
+  "row": "057EE8",
+  "note": ""
+ },
+ {
+  "jp": "テレスドン",
+  "en": "Telesdon",
+  "row": "057EF0",
+  "note": ""
+ },
+ {
+  "jp": "ニセ・ウルトラマン",
+  "en": "Fake Ultraman",
+  "row": "057EFC",
+  "note": ""
+ },
+ {
+  "jp": "ザラブ星人",
+  "en": "Alien Zarab",
+  "row": "057F10",
+  "note": ""
+ },
+ {
+  "jp": "レッドキング",
+  "en": "Red King",
+  "row": "057F1C",
+  "note": ""
+ },
+ {
+  "jp": "バルタン宇宙船",
+  "en": "Baltan Spaceship",
+  "row": "057F2C",
+  "note": ""
+ },
+ {
+  "jp": "バルタン星人",
+  "en": "Alien Baltan",
+  "row": "057F3C",
+  "note": ""
+ },
+ {
+  "jp": "ベムラー",
+  "en": "Bemular",
+  "row": "057F4C",
+  "note": ""
+ },
+ {
+  "jp": "Ｆ４ＥＪファントムⅡ",
+  "en": "F-4EJ Phantom II",
+  "row": "057F58",
+  "note": ""
+ },
+ {
+  "jp": "シャーマン",
+  "en": "Sherman",
+  "row": "057F70",
+  "note": ""
+ },
+ {
+  "jp": "自衛官",
+  "en": "JSDF Soldier",
+  "row": "057F7C",
+  "note": ""
+ },
+ {
+  "jp": "地底戦車ペルシダー",
+  "en": "Pellucidar",
+  "row": "057F84",
+  "note": "spelling not confirmed on the wiki"
+ },
+ {
+  "jp": "特殊潜航艇Ｓ号",
+  "en": "S-1 Submersible",
+  "row": "057F98",
+  "note": ""
+ },
+ {
+  "jp": "小型ビートル",
+  "en": "Small VTOL",
+  "row": "057FA8",
+  "note": ""
+ },
+ {
+  "jp": "ジェットビートル",
+  "en": "Jet VTOL",
+  "row": "057FB8",
+  "note": ""
+ },
+ {
+  "jp": "フジ隊員",
+  "en": "Fuji",
+  "row": "057FCC",
+  "note": ""
+ },
+ {
+  "jp": "イデ隊員",
+  "en": "Ide",
+  "row": "057FD8",
+  "note": ""
+ },
+ {
+  "jp": "アラシ隊員",
+  "en": "Arashi",
+  "row": "057FE4",
+  "note": ""
+ },
+ {
+  "jp": "ムラマツキャップ",
+  "en": "Muramatsu",
+  "row": "057FF0",
+  "note": ""
+ },
+ {
+  "jp": "ハヤタ隊員",
+  "en": "Hayata",
+  "row": "058004",
+  "note": ""
+ },
+ {
+  "jp": "ゾフィー",
+  "en": "Zoffy",
+  "row": "058010",
+  "note": ""
+ },
+ {
+  "jp": "ウルトラマン",
+  "en": "Ultraman",
+  "row": "05801C",
+  "note": ""
+ }
+]

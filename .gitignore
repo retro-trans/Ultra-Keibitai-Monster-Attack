@@ -1,0 +1,15 @@
+# Game data, Japanese script text, saves and local builds stay on your machine
+*.gba
+*.sav
+*.st
+/incoming/
+/work/source/
+/work/translation/**/*.txt
+/work/output/
+/work/playtests/
+/work/shots/
+/work/states/
+/work/emulator/
+/tools/gbacore/*.dll
+__pycache__/
+*.log

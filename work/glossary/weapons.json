@@ -1,0 +1,518 @@
+[
+ {
+  "jp": "火炎攻撃",
+  "en": "Flame Attack",
+  "row": "05802C",
+  "note": ""
+ },
+ {
+  "jp": "３３ミリカノン砲",
+  "en": "33mm Cannon",
+  "row": "058038",
+  "note": ""
+ },
+ {
+  "jp": "ウルトラスパーク",
+  "en": "Ultra Spark",
+  "row": "05804C",
+  "note": ""
+ },
+ {
+  "jp": "対地ロケット砲",
+  "en": "Ground Rockets",
+  "row": "058060",
+  "note": ""
+ },
+ {
+  "jp": "なまけ放射能",
+  "en": "Laziness Radiation",
+  "row": "058070",
+  "note": ""
+ },
+ {
+  "jp": "暴風雨",
+  "en": "Storm",
+  "row": "058080",
+  "note": ""
+ },
+ {
+  "jp": "竜巻",
+  "en": "Tornado",
+  "row": "058088",
+  "note": ""
+ },
+ {
+  "jp": "のしかかり",
+  "en": "Body Press",
+  "row": "058090",
+  "note": ""
+ },
+ {
+  "jp": "ムチ攻撃",
+  "en": "Whip Attack",
+  "row": "05809C",
+  "note": ""
+ },
+ {
+  "jp": "対地４連ミサイル弾",
+  "en": "Quad Ground Missiles",
+  "row": "0580A8",
+  "note": ""
+ },
+ {
+  "jp": "３０ミリ機関砲",
+  "en": "30mm Autocannon",
+  "row": "0580BC",
+  "note": ""
+ },
+ {
+  "jp": "特殊レーザー砲",
+  "en": "Special Laser",
+  "row": "0580CC",
+  "note": ""
+ },
+ {
+  "jp": "ロケット砲",
+  "en": "Rocket Gun",
+  "row": "0580DC",
+  "note": ""
+ },
+ {
+  "jp": "レーザーガンＳＰ７０",
+  "en": "Laser Gun SP-70",
+  "row": "0580E8",
+  "note": ""
+ },
+ {
+  "jp": "マットガン",
+  "en": "MAT Gun",
+  "row": "058100",
+  "note": ""
+ },
+ {
+  "jp": "マットバズーカ",
+  "en": "MAT Bazooka",
+  "row": "05810C",
+  "note": ""
+ },
+ {
+  "jp": "マットシュート",
+  "en": "MAT Shoot",
+  "row": "05811C",
+  "note": ""
+ },
+ {
+  "jp": "流星キック",
+  "en": "Meteor Kick",
+  "row": "05812C",
+  "note": ""
+ },
+ {
+  "jp": "機関銃",
+  "en": "Machine Gun",
+  "row": "058138",
+  "note": ""
+ },
+ {
+  "jp": "カノン砲",
+  "en": "Cannon",
+  "row": "058140",
+  "note": ""
+ },
+ {
+  "jp": "レーザーショット",
+  "en": "Laser Shot",
+  "row": "05814C",
+  "note": ""
+ },
+ {
+  "jp": "分身攻撃",
+  "en": "Clone Attack",
+  "row": "058160",
+  "note": ""
+ },
+ {
+  "jp": "捕獲光線",
+  "en": "Capture Ray",
+  "row": "05816C",
+  "note": ""
+ },
+ {
+  "jp": "主砲",
+  "en": "Main Gun",
+  "row": "058178",
+  "note": ""
+ },
+ {
+  "jp": "突進",
+  "en": "Charge",
+  "row": "058180",
+  "note": ""
+ },
+ {
+  "jp": "パンチングハンマー",
+  "en": "Punching Hammer",
+  "row": "058188",
+  "note": ""
+ },
+ {
+  "jp": "光線銃",
+  "en": "Ray Gun",
+  "row": "05819C",
+  "note": ""
+ },
+ {
+  "jp": "破壊光線",
+  "en": "Destruction Ray",
+  "row": "0581A4",
+  "note": ""
+ },
+ {
+  "jp": "リング光線",
+  "en": "Ring Ray",
+  "row": "0581B0",
+  "note": ""
+ },
+ {
+  "jp": "拡散ビーム砲",
+  "en": "Scatter Beam Gun",
+  "row": "0581BC",
+  "note": ""
+ },
+ {
+  "jp": "テレポート攻撃",
+  "en": "Teleport Attack",
+  "row": "0581CC",
+  "note": ""
+ },
+ {
+  "jp": "拡散ビーム",
+  "en": "Scatter Beam",
+  "row": "0581DC",
+  "note": ""
+ },
+ {
+  "jp": "怪光線",
+  "en": "Strange Ray",
+  "row": "0581E8",
+  "note": ""
+ },
+ {
+  "jp": "ドリル",
+  "en": "Drill",
+  "row": "0581F0",
+  "note": ""
+ },
+ {
+  "jp": "機銃",
+  "en": "Machine Gun",
+  "row": "0581F8",
+  "note": ""
+ },
+ {
+  "jp": "ミサイル魚雷",
+  "en": "Missile Torpedo",
+  "row": "058200",
+  "note": ""
+ },
+ {
+  "jp": "ミサイルポッド",
+  "en": "Missile Pod",
+  "row": "058210",
+  "note": ""
+ },
+ {
+  "jp": "ミサイル",
+  "en": "Missile",
+  "row": "058220",
+  "note": ""
+ },
+ {
+  "jp": "強力レーザー砲",
+  "en": "Heavy Laser",
+  "row": "05822C",
+  "note": ""
+ },
+ {
+  "jp": "スパイダー",
+  "en": "Spider",
+  "row": "05823C",
+  "note": ""
+ },
+ {
+  "jp": "エレクトロ－Ｈ－ガン",
+  "en": "Electro-H-Gun",
+  "row": "058248",
+  "note": ""
+ },
+ {
+  "jp": "ウルトラガン",
+  "en": "Ultra Gun",
+  "row": "058260",
+  "note": ""
+ },
+ {
+  "jp": "ワイドショット",
+  "en": "Wide Shot",
+  "row": "058270",
+  "note": ""
+ },
+ {
+  "jp": "アイスラッガー",
+  "en": "Eye Slugger",
+  "row": "058280",
+  "note": ""
+ },
+ {
+  "jp": "エメリウム光線",
+  "en": "Emerium Ray",
+  "row": "058290",
+  "note": ""
+ },
+ {
+  "jp": "ダミー",
+  "en": "Dummy",
+  "row": "0582A0",
+  "note": ""
+ },
+ {
+  "jp": "マシンガン",
+  "en": "Machine Gun",
+  "row": "0582A8",
+  "note": ""
+ },
+ {
+  "jp": "火の玉",
+  "en": "Fireball",
+  "row": "0582B4",
+  "note": ""
+ },
+ {
+  "jp": "毒の羽根",
+  "en": "Poison Feathers",
+  "row": "0582BC",
+  "note": ""
+ },
+ {
+  "jp": "無重力光線",
+  "en": "Zero Gravity Ray",
+  "row": "0582C8",
+  "note": ""
+ },
+ {
+  "jp": "ショック光線",
+  "en": "Shock Ray",
+  "row": "0582D4",
+  "note": ""
+ },
+ {
+  "jp": "頭突き",
+  "en": "Headbutt",
+  "row": "0582E4",
+  "note": ""
+ },
+ {
+  "jp": "火炎放射",
+  "en": "Flamethrower",
+  "row": "0582EC",
+  "note": ""
+ },
+ {
+  "jp": "尻尾",
+  "en": "Tail",
+  "row": "0582F8",
+  "note": ""
+ },
+ {
+  "jp": "指バルカン",
+  "en": "Finger Vulcan",
+  "row": "058300",
+  "note": ""
+ },
+ {
+  "jp": "超音波",
+  "en": "Ultrasonic Waves",
+  "row": "05830C",
+  "note": ""
+ },
+ {
+  "jp": "ひざ蹴り",
+  "en": "Knee Kick",
+  "row": "058314",
+  "note": ""
+ },
+ {
+  "jp": "パンチ",
+  "en": "Punch",
+  "row": "058320",
+  "note": ""
+ },
+ {
+  "jp": "岩石投げ",
+  "en": "Rock Throw",
+  "row": "058328",
+  "note": ""
+ },
+ {
+  "jp": "ビーム砲",
+  "en": "Beam Cannon",
+  "row": "058334",
+  "note": ""
+ },
+ {
+  "jp": "白色破壊光線",
+  "en": "White Destruction Ray",
+  "row": "058340",
+  "note": ""
+ },
+ {
+  "jp": "赤色凍結光線",
+  "en": "Red Freeze Ray",
+  "row": "058350",
+  "note": ""
+ },
+ {
+  "jp": "噛み付き",
+  "en": "Bite",
+  "row": "058360",
+  "note": ""
+ },
+ {
+  "jp": "熱線",
+  "en": "Heat Ray",
+  "row": "05836C",
+  "note": ""
+ },
+ {
+  "jp": "スパローミサイル",
+  "en": "Sparrow Missile",
+  "row": "058374",
+  "note": ""
+ },
+ {
+  "jp": "２１ミリ機関銃",
+  "en": "21mm Machine Gun",
+  "row": "058388",
+  "note": ""
+ },
+ {
+  "jp": "１２．８ミリ機関銃",
+  "en": "12.8mm Machine Gun",
+  "row": "058398",
+  "note": ""
+ },
+ {
+  "jp": "７７ミリカノン砲",
+  "en": "77mm Cannon",
+  "row": "0583AC",
+  "note": ""
+ },
+ {
+  "jp": "バズーカ砲",
+  "en": "Bazooka",
+  "row": "0583C0",
+  "note": ""
+ },
+ {
+  "jp": "地底魚雷",
+  "en": "Burrowing Torpedo",
+  "row": "0583CC",
+  "note": ""
+ },
+ {
+  "jp": "削岩ドリル",
+  "en": "Rock Drill",
+  "row": "0583D8",
+  "note": ""
+ },
+ {
+  "jp": "水中ミサイル",
+  "en": "Underwater Missile",
+  "row": "0583E4",
+  "note": ""
+ },
+ {
+  "jp": "フラッシュ弾",
+  "en": "Flash Round",
+  "row": "0583F4",
+  "note": ""
+ },
+ {
+  "jp": "ナパーム弾",
+  "en": "Napalm Bomb",
+  "row": "058404",
+  "note": ""
+ },
+ {
+  "jp": "レーザー砲",
+  "en": "Laser Cannon",
+  "row": "058410",
+  "note": ""
+ },
+ {
+  "jp": "対怪獣攻撃用ミサイル",
+  "en": "Anti-Monster Missile",
+  "row": "05841C",
+  "note": ""
+ },
+ {
+  "jp": "スパーク８",
+  "en": "Spark 8",
+  "row": "058434",
+  "note": ""
+ },
+ {
+  "jp": "スパイダーショット",
+  "en": "Spider Shot",
+  "row": "058440",
+  "note": ""
+ },
+ {
+  "jp": "マルス１３３",
+  "en": "Mars 133",
+  "row": "058454",
+  "note": "spelling not confirmed on the wiki"
+ },
+ {
+  "jp": "スーパーガン",
+  "en": "Super Gun",
+  "row": "058464",
+  "note": ""
+ },
+ {
+  "jp": "Ｍ８７光線",
+  "en": "M87 Ray",
+  "row": "058474",
+  "note": ""
+ },
+ {
+  "jp": "体当たり",
+  "en": "Tackle",
+  "row": "058480",
+  "note": ""
+ },
+ {
+  "jp": "ウルトラスラッシュ",
+  "en": "Ultra Slash",
+  "row": "05848C",
+  "note": ""
+ },
+ {
+  "jp": "スペシウム光線",
+  "en": "Spacium Beam",
+  "row": "0584A0",
+  "note": ""
+ },
+ {
+  "jp": "キック",
+  "en": "Kick",
+  "row": "0584B0",
+  "note": ""
+ },
+ {
+  "jp": "チョップ",
+  "en": "Chop",
+  "row": "0584B8",
+  "note": ""
+ }
+]

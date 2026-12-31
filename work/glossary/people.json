@@ -1,0 +1,191 @@
+[
+ {
+  "jp": "ムラマツ",
+  "en": "Muramatsu",
+  "team": "Science Patrol",
+  "role": "captain, 36",
+  "called": "\"Cap\"",
+  "voice": "calm, exact orders",
+  "source": "game profile; https://www.tvtropes.org/pmwiki/pmwiki.php/Characters/UltraSeriesSSSP"
+ },
+ {
+  "jp": "ハヤタ",
+  "en": "Hayata",
+  "team": "Science Patrol",
+  "role": "deputy, 25; becomes Ultraman",
+  "called": "Hayata",
+  "voice": "steady, polite, brave",
+  "source": "game profile; https://www.tvtropes.org/pmwiki/pmwiki.php/Characters/UltraSeriesSSSP"
+ },
+ {
+  "jp": "アラシ",
+  "en": "Arashi",
+  "team": "Science Patrol",
+  "role": "marksman, 26; carries the Spider Shot",
+  "called": "Arashi",
+  "voice": "blunt, quick to swear",
+  "source": "game profile; https://www.tvtropes.org/pmwiki/pmwiki.php/Characters/UltraSeriesSSSP"
+ },
+ {
+  "jp": "イデ",
+  "en": "Ide",
+  "team": "Science Patrol",
+  "role": "inventor, 24",
+  "called": "Ide",
+  "voice": "silly, excitable",
+  "source": "game profile; https://www.tvtropes.org/pmwiki/pmwiki.php/Characters/UltraSeriesSSSP"
+ },
+ {
+  "jp": "フジ",
+  "en": "Fuji",
+  "team": "Science Patrol",
+  "role": "communications, 21; she (the only woman in the team)",
+  "called": "Fuji",
+  "voice": "polite, firm",
+  "source": "game profile; https://www.tvtropes.org/pmwiki/pmwiki.php/Characters/UltraSeriesSSSP"
+ },
+ {
+  "jp": "キリヤマ",
+  "en": "Kiriyama",
+  "team": "Ultra Guard",
+  "role": "captain, 38",
+  "called": "\"Captain\"",
+  "voice": "strict, short commands",
+  "source": "game profile; https://www.tvtropes.org/pmwiki/pmwiki.php/Characters/UltraSeriesUltraGarrison"
+ },
+ {
+  "jp": "ダン",
+  "en": "Dan (Moroboshi)",
+  "team": "Ultra Guard",
+  "role": "member, 23; is Ultraseven",
+  "called": "Dan",
+  "voice": "earnest, keeps his secret",
+  "source": "game profile; https://www.tvtropes.org/pmwiki/pmwiki.php/Characters/UltraSeriesUltraGarrison"
+ },
+ {
+  "jp": "フルハシ",
+  "en": "Furuhashi",
+  "team": "Ultra Guard",
+  "role": "strongest arm in the TDF, 29",
+  "called": "Furuhashi",
+  "voice": "rough, loud",
+  "source": "game profile; https://www.tvtropes.org/pmwiki/pmwiki.php/Characters/UltraSeriesUltraGarrison"
+ },
+ {
+  "jp": "ソガ",
+  "en": "Soga",
+  "team": "Ultra Guard",
+  "role": "marksman",
+  "called": "Soga",
+  "voice": "hot-blooded",
+  "source": "game profile; https://ultra.fandom.com/wiki/Soga"
+ },
+ {
+  "jp": "アマギ",
+  "en": "Amagi",
+  "team": "Ultra Guard",
+  "role": "data analyst; dislikes combat",
+  "called": "Amagi",
+  "voice": "careful, technical",
+  "source": "game profile; https://www.tvtropes.org/pmwiki/pmwiki.php/Characters/UltraSeriesUltraGarrison"
+ },
+ {
+  "jp": "アンヌ",
+  "en": "Anne",
+  "team": "Ultra Guard",
+  "role": "member, 20; she (the only woman in the team)",
+  "called": "Anne",
+  "voice": "warm, stubborn",
+  "source": "game profile; https://www.tvtropes.org/pmwiki/pmwiki.php/Characters/UltraSeriesUltraGarrison"
+ },
+ {
+  "jp": "クラタ",
+  "en": "Kurata",
+  "team": "Ultra Guard",
+  "role": "captain of Space Station V3, old friend of Kiriyama",
+  "called": "Kurata",
+  "voice": "cocky veteran",
+  "source": "game profile"
+ },
+ {
+  "jp": "加藤／カトウ",
+  "en": "Kato",
+  "team": "MAT",
+  "role": "first captain of MAT",
+  "called": "\"Captain\"",
+  "voice": "trusted, measured",
+  "source": "game profile; https://ultra.fandom.com/wiki/MAT_(Monster_Attack_Team)"
+ },
+ {
+  "jp": "伊吹／イブキ",
+  "en": "Ibuki",
+  "team": "MAT",
+  "role": "second captain of MAT",
+  "called": "\"Captain\"",
+  "voice": "strict but understanding",
+  "source": "game profile; https://ultra.fandom.com/wiki/MAT_(Monster_Attack_Team)"
+ },
+ {
+  "jp": "郷／ゴウ",
+  "en": "Go (Hideki Go)",
+  "team": "MAT",
+  "role": "member; merged with Ultraman Jack",
+  "called": "Go",
+  "voice": "driven, headstrong",
+  "source": "game profile; https://en.wikipedia.org/wiki/List_of_Return_of_Ultraman_characters"
+ },
+ {
+  "jp": "南／ミナミ",
+  "en": "Minami",
+  "team": "MAT",
+  "role": "holds the team together",
+  "called": "Minami",
+  "voice": "friendly",
+  "source": "game profile; https://ultra.fandom.com/wiki/MAT_(Monster_Attack_Team)"
+ },
+ {
+  "jp": "岸田／キシダ",
+  "en": "Kishida",
+  "team": "MAT",
+  "role": "expert marksman, knows monster data",
+  "called": "Kishida",
+  "voice": "sharp, proud",
+  "source": "game profile; https://ultra.fandom.com/wiki/MAT_(Monster_Attack_Team)"
+ },
+ {
+  "jp": "上野／ウエノ",
+  "en": "Ueno",
+  "team": "MAT",
+  "role": "life and soul of the team",
+  "called": "Ueno",
+  "voice": "eager",
+  "source": "game profile; https://ultra.fandom.com/wiki/MAT_(Monster_Attack_Team)"
+ },
+ {
+  "jp": "丘／オカ",
+  "en": "Oka",
+  "team": "MAT",
+  "role": "pilot and martial artist; she (the only woman in the team)",
+  "called": "Oka",
+  "voice": "polite, brisk",
+  "source": "game profile; https://ultra.fandom.com/wiki/MAT_(Monster_Attack_Team)"
+ },
+ {
+  "jp": "次郎",
+  "en": "Jiro (Sakata)",
+  "team": "civilian",
+  "role": "boy close to Go",
+  "called": "Jiro",
+  "voice": "child",
+  "source": "https://en.wikipedia.org/wiki/List_of_Return_of_Ultraman_characters"
+ },
+ {
+  "jp": "アキ",
+  "en": "Aki (Sakata)",
+  "team": "civilian",
+  "role": "sister of Jiro",
+  "called": "Aki",
+  "voice": "",
+  "source": "https://en.wikipedia.org/wiki/List_of_Return_of_Ultraman_characters"
+ }
+]

@@ -1,0 +1,2287 @@
+[
+{
+"id": "5B64C6",
+"src": "23cdc5e5b80c",
+"en": "Ultraman: Hyah!"
+},
+{
+"id": "5B64DF",
+"src": "ef598a39d322",
+"en": "Ultraman: ……!"
+},
+{
+"id": "5B64FE",
+"src": "120e5e31a8a6",
+"en": "Ultraman: Aagh!"
+},
+{
+"id": "5B6519",
+"src": "5923839cafe4",
+"en": "Ultraman: ……"
+},
+{
+"id": "5B6536",
+"src": "4d8d151baf7e",
+"en": "Ultraman: Shwah!"
+},
+{
+"id": "5B6551",
+"src": "ef598a39d322",
+"en": "Ultraman: ……!"
+},
+{
+"id": "5B6570",
+"src": "ef598a39d322",
+"en": "Ultraman: ……!"
+},
+{
+"id": "5B658F",
+"src": "2c44b1b9872e",
+"en": "Ultraseven: Dwah!"
+},
+{
+"id": "5B65AC",
+"src": "fccca4bebf09",
+"en": "Ultraseven: Uaagh!"
+},
+{
+"id": "5B65C9",
+"src": "fccca4bebf09",
+"en": "Ultraseven: Uaagh!"
+},
+{
+"id": "5B65E6",
+"src": "1c14cd46b44e",
+"en": "Ultraseven: Uagh!"
+},
+{
+"id": "5B6603",
+"src": "351ab332de2e",
+"en": "Ultraseven: ……"
+},
+{
+"id": "5B6622",
+"src": "3ec476b04461",
+"en": "Ultraseven: Hmph!"
+},
+{
+"id": "5B663D",
+"src": "3ec476b04461",
+"en": "Ultraseven: Hmph!"
+},
+{
+"id": "5B6658",
+"src": "d3849d3da374",
+"en": "Ultraseven: ……!"
+},
+{
+"id": "5B6679",
+"src": "d3849d3da374",
+"en": "Ultraseven: ……!"
+},
+{
+"id": "5B669A",
+"src": "f1ce13742df3",
+"en": "Ultraman Jack: Hyah!"
+},
+{
+"id": "5B66BB",
+"src": "b63957af2d17",
+"en": "Ultraman Jack: ……!"
+},
+{
+"id": "5B66E2",
+"src": "13875a4483e6",
+"en": "Ultraman Jack: Uagh!"
+},
+{
+"id": "5B6705",
+"src": "39cd2f03f747",
+"en": "Ultraman Jack: ……"
+},
+{
+"id": "5B672A",
+"src": "52680d6dbff2",
+"en": "Ultraman Jack: Shwah!"
+},
+{
+"id": "5B674D",
+"src": "b63957af2d17",
+"en": "Ultraman Jack: ……!"
+},
+{
+"id": "5B6774",
+"src": "b63957af2d17",
+"en": "Ultraman Jack: ……!"
+},
+{
+"id": "5B679B",
+"src": "108a00abd993",
+"en": "Zoffy: Hyah!"
+},
+{
+"id": "5B67B0",
+"src": "2c88727a5796",
+"en": "Zoffy: ……!"
+},
+{
+"id": "5B67CB",
+"src": "9b93320544da",
+"en": "Zoffy: Aagh!"
+},
+{
+"id": "5B67E2",
+"src": "f0c65df675ba",
+"en": "Zoffy: ……"
+},
+{
+"id": "5B67FB",
+"src": "07945770d013",
+"en": "Zoffy: Shwah!"
+},
+{
+"id": "5B6812",
+"src": "2c88727a5796",
+"en": "Zoffy: ……!"
+},
+{
+"id": "5B682D",
+"src": "2c88727a5796",
+"en": "Zoffy: ……!"
+},
+{
+"id": "5B6848",
+"src": "49a974a69e26",
+"en": "Hayata: This is Hayata. Beginning attack!"
+},
+{
+"id": "5B6875",
+"src": "3b276ae40914",
+"en": "Hayata: Oh no! Waaagh!"
+},
+{
+"id": "5B689C",
+"src": "a12c6850b329",
+"en": "Hayata: …Damn… This one's tough."
+},
+{
+"id": "5B68CB",
+"src": "d2c994256b16",
+"en": "Hayata: Ha ha ha! That won't work on me!"
+},
+{
+"id": "5B68F2",
+"src": "a8f13eebaee8",
+"en": "Hayata: …Phew… That was close."
+},
+{
+"id": "5B6923",
+"src": "1033dfb7c636",
+"en": "Hayata: Ah, damn! Out of ammo…"
+},
+{
+"id": "5B6950",
+"src": "55449eafe416",
+"en": "Hayata: It's no good! Too far away…"
+},
+{
+"id": "5B6975",
+"src": "0fea3d83dc33",
+"en": "Muramatsu: All right, let's hit them hard!"
+},
+{
+"id": "5B69A0",
+"src": "92e694214506",
+"en": "Muramatsu: Waaaagh!"
+},
+{
+"id": "5B69C3",
+"src": "bbb85eea9a3f",
+"en": "Muramatsu: …Let's take them out. If we don't, we can't move forward."
+},
+{
+"id": "5B6A03",
+"src": "56d39371b225",
+"en": "Muramatsu: Hmm… That's some opponent…"
+},
+{
+"id": "5B6A36",
+"src": "b6d541dedd91",
+"en": "Muramatsu: All right, we dodged it."
+},
+{
+"id": "5B6A5B",
+"src": "ca5900672ce8",
+"en": "Muramatsu: Hm… Out of ammo, are we?"
+},
+{
+"id": "5B6A84",
+"src": "3969de9dff91",
+"en": "Muramatsu: They're quick to run…"
+},
+{
+"id": "5B6AB1",
+"src": "a63bcc9476d4",
+"en": "Arashi: All right… Let's do this!"
+},
+{
+"id": "5B6ADC",
+"src": "c1e84103978c",
+"en": "Arashi: No way!"
+},
+{
+"id": "5B6AF3",
+"src": "7915007bdc59",
+"en": "Arashi: …Damn it!"
+},
+{
+"id": "5B6B16",
+"src": "c6007535a9c0",
+"en": "Arashi: …Damn!"
+},
+{
+"id": "5B6B33",
+"src": "5d9bed9d31a5",
+"en": "Arashi: How's that?! Dodged it!"
+},
+{
+"id": "5B6B56",
+"src": "0ff01c8f9c2a",
+"en": "Arashi: Damn, out of ammo!"
+},
+{
+"id": "5B6B77",
+"src": "c1b49def1baa",
+"en": "Arashi: Damn, they're quick to run… Where'd they go?"
+},
+{
+"id": "5B6BC3",
+"src": "0c5bcd1d0988",
+"en": "Ide: There!"
+},
+{
+"id": "5B6BD8",
+"src": "ab9f8abaccc8",
+"en": "Ide: Darn it! Just when it was getting good, of all things…!"
+},
+{
+"id": "5B6C18",
+"src": "723975da2406",
+"en": "Ide: Eeek!"
+},
+{
+"id": "5B6C2D",
+"src": "b5d6fa5267b7",
+"en": "Ide: That's funny…"
+},
+{
+"id": "5B6C4C",
+"src": "bddbcf7d11b2",
+"en": "Ide: Ooh! I did it!"
+},
+{
+"id": "5B6C69",
+"src": "180e3456aa66",
+"en": "Ide: Ah… Out of ammo…"
+},
+{
+"id": "5B6C8A",
+"src": "badf3784efb0",
+"en": "Ide: Don't run away! That's not fair!"
+},
+{
+"id": "5B6CAB",
+"src": "f8319ae7975a",
+"en": "Fuji: Beginning attack."
+},
+{
+"id": "5B6CC6",
+"src": "e3da152a5cb7",
+"en": "Fuji: I can't take any more of this…!"
+},
+{
+"id": "5B6CF1",
+"src": "bf530e5f47b7",
+"en": "Fuji: Eeeek!"
+},
+{
+"id": "5B6D08",
+"src": "a312d78588dd",
+"en": "Fuji: Eek!"
+},
+{
+"id": "5B6D1D",
+"src": "296c0583f119",
+"en": "Fuji: Look out!"
+},
+{
+"id": "5B6D32",
+"src": "d990e598154d",
+"en": "Fuji: …Out of ammo, at a time like this…"
+},
+{
+"id": "5B6D61",
+"src": "0dcd22976c6f",
+"en": "Fuji: Are they attacking from where we can't hit them?"
+},
+{
+"id": "5B6D9D",
+"src": "4d4000624cf5",
+"en": "JSDF: Beginning attack!"
+},
+{
+"id": "5B6DBC",
+"src": "b30e1309b474",
+"en": "JSDF: We can't keep fighting… Withdrawing…"
+},
+{
+"id": "5B6DFE",
+"src": "752ae3fe86f3",
+"en": "JSDF: The enemy's attack is too strong! We can't hold out at this rate!"
+},
+{
+"id": "5B6E3A",
+"src": "e4f034872417",
+"en": "JSDF: Damage is minor. No problem!"
+},
+{
+"id": "5B6E68",
+"src": "10ac04ca5292",
+"en": "JSDF: Evaded the enemy's attack!"
+},
+{
+"id": "5B6E8F",
+"src": "e71455800f4f",
+"en": "JSDF: …We're out of ammo!"
+},
+{
+"id": "5B6EBA",
+"src": "40042d448243",
+"en": "JSDF: They're attacking from out of range… We can't return fire!"
+},
+{
+"id": "5B6EF0",
+"src": "5532bbf42d63",
+"en": "Bemular: Gyaaaan!"
+},
+{
+"id": "5B6F0B",
+"src": "1f61358c30ff",
+"en": "Bemular: Gya… aah… ah…"
+},
+{
+"id": "5B6F34",
+"src": "5532bbf42d63",
+"en": "Bemular: Gyaaaan!"
+},
+{
+"id": "5B6F4F",
+"src": "5532bbf42d63",
+"en": "Bemular: Gyaaaan!"
+},
+{
+"id": "5B6F6A",
+"src": "d91898b630e2",
+"en": "Bemular: ……"
+},
+{
+"id": "5B6F83",
+"src": "d91898b630e2",
+"en": "Bemular: ……"
+},
+{
+"id": "5B6F9C",
+"src": "d91898b630e2",
+"en": "Bemular: ……"
+},
+{
+"id": "5B6FB5",
+"src": "17b9aefc64f5",
+"en": "Bemular: Gyaaaan!"
+},
+{
+"id": "5B6FD8",
+"src": "9c3a61f569ec",
+"en": "Bemular: Gya… aah… ah…"
+},
+{
+"id": "5B7009",
+"src": "17b9aefc64f5",
+"en": "Bemular: Gyaaaan!"
+},
+{
+"id": "5B702C",
+"src": "17b9aefc64f5",
+"en": "Bemular: Gyaaaan!"
+},
+{
+"id": "5B704F",
+"src": "27a75154a94f",
+"en": "Bemular: ……"
+},
+{
+"id": "5B7070",
+"src": "27a75154a94f",
+"en": "Bemular: ……"
+},
+{
+"id": "5B7091",
+"src": "27a75154a94f",
+"en": "Bemular: ……"
+},
+{
+"id": "5B70B2",
+"src": "e138fd0a5203",
+"en": "Alien Baltan: Fwoh foh foh foh foh…"
+},
+{
+"id": "5B70DD",
+"src": "43ab3d2a3542",
+"en": "Alien Baltan: ……"
+},
+{
+"id": "5B70FA",
+"src": "478d2f52f87a",
+"en": "Alien Baltan: Fwoh foh… foh…"
+},
+{
+"id": "5B7123",
+"src": "e138fd0a5203",
+"en": "Alien Baltan: Fwoh foh foh foh foh…"
+},
+{
+"id": "5B714E",
+"src": "e138fd0a5203",
+"en": "Alien Baltan: Fwoh foh foh foh foh…"
+},
+{
+"id": "5B7179",
+"src": "43ab3d2a3542",
+"en": "Alien Baltan: ……"
+},
+{
+"id": "5B7196",
+"src": "43ab3d2a3542",
+"en": "Alien Baltan: ……"
+},
+{
+"id": "5B71B3",
+"src": "2c63b7b8f266",
+"en": "Red King: Graaaah!"
+},
+{
+"id": "5B71D2",
+"src": "71386bd764ed",
+"en": "Red King: Gra… aah… ah…"
+},
+{
+"id": "5B71FF",
+"src": "2c63b7b8f266",
+"en": "Red King: Graaaah!"
+},
+{
+"id": "5B721E",
+"src": "2c63b7b8f266",
+"en": "Red King: Graaaah!"
+},
+{
+"id": "5B723D",
+"src": "69ae8c28a1b4",
+"en": "Red King: ……"
+},
+{
+"id": "5B725A",
+"src": "69ae8c28a1b4",
+"en": "Red King: ……"
+},
+{
+"id": "5B7277",
+"src": "69ae8c28a1b4",
+"en": "Red King: ……"
+},
+{
+"id": "5B7294",
+"src": "5219aa28d807",
+"en": "Red King: Graaaah!"
+},
+{
+"id": "5B72BB",
+"src": "ed9f83329000",
+"en": "Red King: Gra… aah… ah…"
+},
+{
+"id": "5B72F0",
+"src": "5219aa28d807",
+"en": "Red King: Graaaah!"
+},
+{
+"id": "5B7317",
+"src": "5219aa28d807",
+"en": "Red King: Graaaah!"
+},
+{
+"id": "5B733E",
+"src": "95255ecfc648",
+"en": "Red King: ……"
+},
+{
+"id": "5B7363",
+"src": "95255ecfc648",
+"en": "Red King: ……"
+},
+{
+"id": "5B7388",
+"src": "95255ecfc648",
+"en": "Red King: ……"
+},
+{
+"id": "5B73AD",
+"src": "15be55d5e7df",
+"en": "Alien Zarab: Take this!"
+},
+{
+"id": "5B73CC",
+"src": "7ff47faa5681",
+"en": "Alien Zarab: Gwaaaagh!"
+},
+{
+"id": "5B73EB",
+"src": "08adff12f25e",
+"en": "Alien Zarab: …Impossible! This cannot be…"
+},
+{
+"id": "5B741C",
+"src": "5b34a7085e4e",
+"en": "Alien Zarab: Such attacks do not work on me!"
+},
+{
+"id": "5B743F",
+"src": "8f77a33222e4",
+"en": "Alien Zarab: Ha ha ha… Where are you aiming?"
+},
+{
+"id": "5B746E",
+"src": "e6eba9bda9f6",
+"en": "Alien Zarab: …Damn, my energy…"
+},
+{
+"id": "5B749F",
+"src": "12c0381f9d99",
+"en": "Alien Zarab: What's wrong? Are you afraid of me?"
+},
+{
+"id": "5B74C6",
+"src": "f0ce172265f3",
+"en": "Alien Zarab: Take this!"
+},
+{
+"id": "5B74ED",
+"src": "db0ccdba2990",
+"en": "Alien Zarab: Gwaaaagh!"
+},
+{
+"id": "5B7514",
+"src": "2ac0ebfb47ae",
+"en": "Alien Zarab: …Impossible! This cannot be…"
+},
+{
+"id": "5B754D",
+"src": "276001bb655e",
+"en": "Alien Zarab: Such attacks do not work on me!"
+},
+{
+"id": "5B7578",
+"src": "f45b043bd934",
+"en": "Alien Zarab: Ha ha ha… Where are you aiming?"
+},
+{
+"id": "5B75AF",
+"src": "97e1447bb132",
+"en": "Alien Zarab: …Damn, my energy…"
+},
+{
+"id": "5B75E8",
+"src": "c47332f9e050",
+"en": "Alien Zarab: What's wrong? Are you afraid of me?"
+},
+{
+"id": "5B7617",
+"src": "0ef7c8ec2e4b",
+"en": "Fake Ultraman: Hyah!"
+},
+{
+"id": "5B7636",
+"src": "bc35f3dafbee",
+"en": "Fake Ultraman: ……!"
+},
+{
+"id": "5B765B",
+"src": "dee78cdaef4c",
+"en": "Fake Ultraman: Aagh!"
+},
+{
+"id": "5B767C",
+"src": "17002edc3de7",
+"en": "Fake Ultraman: ……"
+},
+{
+"id": "5B769F",
+"src": "6caa80565545",
+"en": "Fake Ultraman: Shwah!"
+},
+{
+"id": "5B76C0",
+"src": "bc35f3dafbee",
+"en": "Fake Ultraman: ……!"
+},
+{
+"id": "5B76E5",
+"src": "bc35f3dafbee",
+"en": "Fake Ultraman: ……!"
+},
+{
+"id": "5B770A",
+"src": "8432c6b92b52",
+"en": "Telesdon: Graaaah!"
+},
+{
+"id": "5B7727",
+"src": "39c11ef74476",
+"en": "Telesdon: Gra… aah… ah…"
+},
+{
+"id": "5B7752",
+"src": "8432c6b92b52",
+"en": "Telesdon: Graaaah!"
+},
+{
+"id": "5B776F",
+"src": "8432c6b92b52",
+"en": "Telesdon: Graaaah!"
+},
+{
+"id": "5B778C",
+"src": "8377e78c72e0",
+"en": "Telesdon: ……"
+},
+{
+"id": "5B77A7",
+"src": "8377e78c72e0",
+"en": "Telesdon: ……"
+},
+{
+"id": "5B77C2",
+"src": "8377e78c72e0",
+"en": "Telesdon: ……"
+},
+{
+"id": "5B77DD",
+"src": "8d472d31e4ad",
+"en": "Telesdon: Graaaah!"
+},
+{
+"id": "5B7802",
+"src": "b60319cb2a3d",
+"en": "Telesdon: Gra… aah… ah…"
+},
+{
+"id": "5B7835",
+"src": "8d472d31e4ad",
+"en": "Telesdon: Graaaah!"
+},
+{
+"id": "5B785A",
+"src": "8d472d31e4ad",
+"en": "Telesdon: Graaaah!"
+},
+{
+"id": "5B787F",
+"src": "6e020e2159e2",
+"en": "Telesdon: ……"
+},
+{
+"id": "5B78A2",
+"src": "6e020e2159e2",
+"en": "Telesdon: ……"
+},
+{
+"id": "5B78C5",
+"src": "6e020e2159e2",
+"en": "Telesdon: ……"
+},
+{
+"id": "5B78E8",
+"src": "eca3f36c6a4c",
+"en": "Gomora: Graaaah!"
+},
+{
+"id": "5B7901",
+"src": "8e31631810b4",
+"en": "Gomora: Gra… aah… ah…"
+},
+{
+"id": "5B7928",
+"src": "eca3f36c6a4c",
+"en": "Gomora: Graaaah!"
+},
+{
+"id": "5B7941",
+"src": "eca3f36c6a4c",
+"en": "Gomora: Graaaah!"
+},
+{
+"id": "5B795A",
+"src": "e2ea35e30a5f",
+"en": "Gomora: ……"
+},
+{
+"id": "5B7971",
+"src": "e2ea35e30a5f",
+"en": "Gomora: ……"
+},
+{
+"id": "5B7988",
+"src": "e2ea35e30a5f",
+"en": "Gomora: ……"
+},
+{
+"id": "5B799F",
+"src": "2ed19e41278c",
+"en": "Alien Mefilas: Now, here I come!"
+},
+{
+"id": "5B79C0",
+"src": "ba31e4a511d9",
+"en": "Alien Mefilas: I have not given up. I will be back!"
+},
+{
+"id": "5B79F6",
+"src": "ce905f34da7c",
+"en": "Alien Mefilas: Nngh… What?!"
+},
+{
+"id": "5B7A23",
+"src": "e09a51130245",
+"en": "Alien Mefilas: …Not bad…"
+},
+{
+"id": "5B7A48",
+"src": "a734dc9c4430",
+"en": "Alien Mefilas: Hmph!"
+},
+{
+"id": "5B7A63",
+"src": "d64930b204c5",
+"en": "Alien Mefilas: To think my energy would run out… How can this be…"
+},
+{
+"id": "5B7AA9",
+"src": "f38b9c56ef50",
+"en": "Alien Mefilas: …Keeping your distance? A wise decision."
+},
+{
+"id": "5B7ADD",
+"src": "e32c3bc342ef",
+"en": "Geronimon: Graaaah!"
+},
+{
+"id": "5B7AFC",
+"src": "d37c0d176744",
+"en": "Geronimon: Gra… aah… ah…"
+},
+{
+"id": "5B7B29",
+"src": "e32c3bc342ef",
+"en": "Geronimon: Graaaah!"
+},
+{
+"id": "5B7B48",
+"src": "e32c3bc342ef",
+"en": "Geronimon: Graaaah!"
+},
+{
+"id": "5B7B67",
+"src": "56b2c15d9091",
+"en": "Geronimon: ……"
+},
+{
+"id": "5B7B84",
+"src": "56b2c15d9091",
+"en": "Geronimon: ……"
+},
+{
+"id": "5B7BA1",
+"src": "56b2c15d9091",
+"en": "Geronimon: ……"
+},
+{
+"id": "5B7BBE",
+"src": "daa62e0a5437",
+"en": "Zetton: Zetton…"
+},
+{
+"id": "5B7BD9",
+"src": "f3b031864112",
+"en": "Zetton: ……"
+},
+{
+"id": "5B7BF2",
+"src": "f3b031864112",
+"en": "Zetton: ……"
+},
+{
+"id": "5B7C0B",
+"src": "f3b031864112",
+"en": "Zetton: ……"
+},
+{
+"id": "5B7C24",
+"src": "f3b031864112",
+"en": "Zetton: ……"
+},
+{
+"id": "5B7C3D",
+"src": "f3b031864112",
+"en": "Zetton: ……"
+},
+{
+"id": "5B7C56",
+"src": "f3b031864112",
+"en": "Zetton: ……"
+},
+{
+"id": "5B7C6F",
+"src": "405d19393631",
+"en": "Dan: I won't let you have your way!"
+},
+{
+"id": "5B7C94",
+"src": "79cf7760fdb9",
+"en": "Dan: I can't… go down… in a place like this…"
+},
+{
+"id": "5B7CD2",
+"src": "fded555252d7",
+"en": "Dan: Damn… My eyes are blurring…"
+},
+{
+"id": "5B7D01",
+"src": "4d759fe52c2f",
+"en": "Dan: Just a scratch. I can still fight!"
+},
+{
+"id": "5B7D26",
+"src": "2e3f9059e8ae",
+"en": "Dan: …That was close…"
+},
+{
+"id": "5B7D4D",
+"src": "c7ab4f6c533e",
+"en": "Dan: Oh no! My ammo…"
+},
+{
+"id": "5B7D70",
+"src": "e3fd0fbc266e",
+"en": "Dan: You coward! Show yourself!"
+},
+{
+"id": "5B7D93",
+"src": "89ac40d525b4",
+"en": "Kiriyama: All right! Open fire!"
+},
+{
+"id": "5B7DB4",
+"src": "fd1bc6c7b516",
+"en": "Kiriyama: …How could this happen…!"
+},
+{
+"id": "5B7DE3",
+"src": "c1926485c3a8",
+"en": "Kiriyama: What?!"
+},
+{
+"id": "5B7DFC",
+"src": "a9b7e5576116",
+"en": "Kiriyama: It's nothing! Don't falter!"
+},
+{
+"id": "5B7E2B",
+"src": "b636cbaa24ca",
+"en": "Kiriyama: It's not much of an attack. Evade it!"
+},
+{
+"id": "5B7E5C",
+"src": "18d6772df288",
+"en": "Kiriyama: …Out of ammo…"
+},
+{
+"id": "5B7E85",
+"src": "a770426ebe4c",
+"en": "Kiriyama: The enemy's out of range! Close in and attack!"
+},
+{
+"id": "5B7EBD",
+"src": "042da90111d2",
+"en": "Furuhashi: Why, you!"
+},
+{
+"id": "5B7EDC",
+"src": "945756fe5fec",
+"en": "Furuhashi: Ugh!"
+},
+{
+"id": "5B7EF5",
+"src": "a33bcd7cb152",
+"en": "Furuhashi: Damn it!"
+},
+{
+"id": "5B7F12",
+"src": "e522e6f7efcc",
+"en": "Furuhashi: What, is that all you've got?"
+},
+{
+"id": "5B7F3F",
+"src": "8bf2aa3166a5",
+"en": "Furuhashi: Ha ha ha! Where are you aiming?!"
+},
+{
+"id": "5B7F70",
+"src": "2e1ff8bd7165",
+"en": "Furuhashi: Ah, out of ammo. Damn…"
+},
+{
+"id": "5B7FA1",
+"src": "8c60e9925f98",
+"en": "Furuhashi: Damn, I can't reach them from here…"
+},
+{
+"id": "5B7FD8",
+"src": "4984b1c8a8b3",
+"en": "Soga: How's this?!"
+},
+{
+"id": "5B7FF3",
+"src": "d13ef81cf20c",
+"en": "Soga: Uaaaagh…!"
+},
+{
+"id": "5B8012",
+"src": "8c57ef296871",
+"en": "Soga: Whoa!"
+},
+{
+"id": "5B8029",
+"src": "408b1d5b1045",
+"en": "Soga: I wouldn't even call that a hit."
+},
+{
+"id": "5B8054",
+"src": "08f8bbf405c0",
+"en": "Soga: All right, managed to dodge it…"
+},
+{
+"id": "5B807F",
+"src": "a3dcfdd5715c",
+"en": "Soga: This is bad… Out of ammo…"
+},
+{
+"id": "5B80AA",
+"src": "199fd23e09c5",
+"en": "Soga: I can't reach them from here…"
+},
+{
+"id": "5B80D3",
+"src": "b4ee7a6765a6",
+"en": "Amagi: Damn it! I'll fight you to the end!"
+},
+{
+"id": "5B8106",
+"src": "728836f2eb9b",
+"en": "Amagi: Waaaaagh!"
+},
+{
+"id": "5B8127",
+"src": "90cc6b3025af",
+"en": "Amagi: This is bad. At this rate…"
+},
+{
+"id": "5B8150",
+"src": "3636bc72a5a0",
+"en": "Amagi: If that's all it is…"
+},
+{
+"id": "5B8171",
+"src": "22c5849d3ad0",
+"en": "Amagi: Whoops…!"
+},
+{
+"id": "5B818E",
+"src": "fc3df1387e67",
+"en": "Amagi: This is bad. I'm out of ammo…"
+},
+{
+"id": "5B81B7",
+"src": "e7482309c123",
+"en": "Amagi: They're too far away…"
+},
+{
+"id": "5B81EC",
+"src": "2898eb3d661f",
+"en": "Anne: I'm a pretty good shot too, you know! Don't underestimate me!"
+},
+{
+"id": "5B822A",
+"src": "3cbe6bfdbd44",
+"en": "Anne: Eeeeek!"
+},
+{
+"id": "5B8249",
+"src": "d8eb59b4f0d0",
+"en": "Anne: No, no! Absolutely not! I'm not running away!"
+},
+{
+"id": "5B8281",
+"src": "adbe4b5f64cc",
+"en": "Anne: No, no, no, I have to pull myself together… All right!"
+},
+{
+"id": "5B82BE",
+"src": "ce5be19cfd45",
+"en": "Anne: See? I can do it when I try!"
+},
+{
+"id": "5B82E7",
+"src": "bcbb8cf7996d",
+"en": "Anne: Ah, my ammo…"
+},
+{
+"id": "5B8306",
+"src": "e93dc87a343d",
+"en": "Anne: They're too far away… What do I do…?"
+},
+{
+"id": "5B8335",
+"src": "6054982d0436",
+"en": "Kurata: It's been a while since I had a decent fight."
+},
+{
+"id": "5B8362",
+"src": "a66d51d40194",
+"en": "Kurata: Damn, I must be losing my touch…"
+},
+{
+"id": "5B8391",
+"src": "cae0c356c7d7",
+"en": "Kurata: …Damn! You're pretty good."
+},
+{
+"id": "5B83C4",
+"src": "abd9c0da58b7",
+"en": "Kurata: What a sorry excuse for an attack."
+},
+{
+"id": "5B83E7",
+"src": "fe063380e131",
+"en": "Kurata: …Good."
+},
+{
+"id": "5B8400",
+"src": "ba417e0837da",
+"en": "Kurata: Tch, out of ammo."
+},
+{
+"id": "5B841D",
+"src": "527f499ea03d",
+"en": "Kurata: Bunch of cowards…"
+},
+{
+"id": "5B8440",
+"src": "0592e95a4419",
+"en": "Eleking: Skreeee!"
+},
+{
+"id": "5B8459",
+"src": "140002736b7e",
+"en": "Eleking: Skreee……"
+},
+{
+"id": "5B847A",
+"src": "0592e95a4419",
+"en": "Eleking: Skreeee!"
+},
+{
+"id": "5B8493",
+"src": "0592e95a4419",
+"en": "Eleking: Skreeee!"
+},
+{
+"id": "5B84AC",
+"src": "20b68c876d4a",
+"en": "Eleking: ……"
+},
+{
+"id": "5B84C7",
+"src": "20b68c876d4a",
+"en": "Eleking: ……"
+},
+{
+"id": "5B84E2",
+"src": "20b68c876d4a",
+"en": "Eleking: ……"
+},
+{
+"id": "5B84FD",
+"src": "a2861794afad",
+"en": "Eleking: Skreeee!"
+},
+{
+"id": "5B851E",
+"src": "a60932d15cb4",
+"en": "Eleking: Skreee……"
+},
+{
+"id": "5B8547",
+"src": "a2861794afad",
+"en": "Eleking: Skreeee!"
+},
+{
+"id": "5B8568",
+"src": "a2861794afad",
+"en": "Eleking: Skreeee!"
+},
+{
+"id": "5B8589",
+"src": "0a4e036e6df5",
+"en": "Eleking: ……"
+},
+{
+"id": "5B85AC",
+"src": "0a4e036e6df5",
+"en": "Eleking: ……"
+},
+{
+"id": "5B85CF",
+"src": "0a4e036e6df5",
+"en": "Eleking: ……"
+},
+{
+"id": "5B85F2",
+"src": "83fe5a1ae2f4",
+"en": "Alien Metron: ……"
+},
+{
+"id": "5B860F",
+"src": "83fe5a1ae2f4",
+"en": "Alien Metron: ……"
+},
+{
+"id": "5B862C",
+"src": "83fe5a1ae2f4",
+"en": "Alien Metron: ……"
+},
+{
+"id": "5B8649",
+"src": "83fe5a1ae2f4",
+"en": "Alien Metron: ……"
+},
+{
+"id": "5B8666",
+"src": "83fe5a1ae2f4",
+"en": "Alien Metron: ……"
+},
+{
+"id": "5B8683",
+"src": "83fe5a1ae2f4",
+"en": "Alien Metron: ……"
+},
+{
+"id": "5B86A0",
+"src": "83fe5a1ae2f4",
+"en": "Alien Metron: ……"
+},
+{
+"id": "5B86BD",
+"src": "57a801ea9824",
+"en": "Alien Icarus: ……"
+},
+{
+"id": "5B86DA",
+"src": "57a801ea9824",
+"en": "Alien Icarus: ……"
+},
+{
+"id": "5B86F7",
+"src": "57a801ea9824",
+"en": "Alien Icarus: ……"
+},
+{
+"id": "5B8714",
+"src": "57a801ea9824",
+"en": "Alien Icarus: ……"
+},
+{
+"id": "5B8731",
+"src": "57a801ea9824",
+"en": "Alien Icarus: ……"
+},
+{
+"id": "5B874E",
+"src": "57a801ea9824",
+"en": "Alien Icarus: ……"
+},
+{
+"id": "5B876B",
+"src": "57a801ea9824",
+"en": "Alien Icarus: ……"
+},
+{
+"id": "5B8788",
+"src": "9b11f4108e83",
+"en": "Alien Iyros: Gyaaah!"
+},
+{
+"id": "5B87A3",
+"src": "409533b13029",
+"en": "Alien Iyros: Gyaah…"
+},
+{
+"id": "5B87C0",
+"src": "9b11f4108e83",
+"en": "Alien Iyros: Gyaaah!"
+},
+{
+"id": "5B87DB",
+"src": "d47cf080d25d",
+"en": "Alien Iyros: Gyah!"
+},
+{
+"id": "5B87F4",
+"src": "3c016f974c04",
+"en": "Alien Iyros: ……"
+},
+{
+"id": "5B8811",
+"src": "3c016f974c04",
+"en": "Alien Iyros: ……"
+},
+{
+"id": "5B882E",
+"src": "3c016f974c04",
+"en": "Alien Iyros: ……"
+},
+{
+"id": "5B884B",
+"src": "1ec7d169f220",
+"en": "King Joe: ……"
+},
+{
+"id": "5B8868",
+"src": "1ec7d169f220",
+"en": "King Joe: ……"
+},
+{
+"id": "5B8885",
+"src": "1ec7d169f220",
+"en": "King Joe: ……"
+},
+{
+"id": "5B88A2",
+"src": "1ec7d169f220",
+"en": "King Joe: ……"
+},
+{
+"id": "5B88BF",
+"src": "1ec7d169f220",
+"en": "King Joe: ……"
+},
+{
+"id": "5B88DC",
+"src": "1ec7d169f220",
+"en": "King Joe: ……"
+},
+{
+"id": "5B88F9",
+"src": "1ec7d169f220",
+"en": "King Joe: ……"
+},
+{
+"id": "5B8916",
+"src": "c033f342dce6",
+"en": "Yu-Tom: ……"
+},
+{
+"id": "5B892F",
+"src": "c033f342dce6",
+"en": "Yu-Tom: ……"
+},
+{
+"id": "5B8948",
+"src": "c033f342dce6",
+"en": "Yu-Tom: ……"
+},
+{
+"id": "5B8961",
+"src": "c033f342dce6",
+"en": "Yu-Tom: ……"
+},
+{
+"id": "5B897A",
+"src": "c033f342dce6",
+"en": "Yu-Tom: ……"
+},
+{
+"id": "5B8993",
+"src": "c033f342dce6",
+"en": "Yu-Tom: ……"
+},
+{
+"id": "5B89AC",
+"src": "c033f342dce6",
+"en": "Yu-Tom: ……"
+},
+{
+"id": "5B89C5",
+"src": "cd77265f579f",
+"en": "Dinosaur Tank: ……"
+},
+{
+"id": "5B89DE",
+"src": "cd77265f579f",
+"en": "Dinosaur Tank: ……"
+},
+{
+"id": "5B89F7",
+"src": "cd77265f579f",
+"en": "Dinosaur Tank: ……"
+},
+{
+"id": "5B8A10",
+"src": "cd77265f579f",
+"en": "Dinosaur Tank: ……"
+},
+{
+"id": "5B8A29",
+"src": "cd77265f579f",
+"en": "Dinosaur Tank: ……"
+},
+{
+"id": "5B8A42",
+"src": "cd77265f579f",
+"en": "Dinosaur Tank: ……"
+},
+{
+"id": "5B8A5B",
+"src": "cd77265f579f",
+"en": "Dinosaur Tank: ……"
+},
+{
+"id": "5B8A74",
+"src": "94bdd824e291",
+"en": "Alien Guts: Before long, Seven's energy will run out…"
+},
+{
+"id": "5B8AAF",
+"src": "0979c9285923",
+"en": "Alien Guts: Gwoooh……"
+},
+{
+"id": "5B8AD4",
+"src": "220a0c66a23e",
+"en": "Alien Guts: Gwoh…"
+},
+{
+"id": "5B8AEF",
+"src": "540274f7bca8",
+"en": "Alien Guts: Ngh…"
+},
+{
+"id": "5B8B08",
+"src": "74e21c3088f5",
+"en": "Alien Guts: Ha ha ha…"
+},
+{
+"id": "5B8B27",
+"src": "0f2d240eda08",
+"en": "Alien Guts: ……"
+},
+{
+"id": "5B8B42",
+"src": "0f2d240eda08",
+"en": "Alien Guts: ……"
+},
+{
+"id": "5B8B5D",
+"src": "a5dfab7a6b8b",
+"en": "Fake Ultraseven: Dwah!"
+},
+{
+"id": "5B8B80",
+"src": "d69e09bc8e53",
+"en": "Fake Ultraseven: Uaagh!"
+},
+{
+"id": "5B8BA3",
+"src": "ccf6c2251972",
+"en": "Fake Ultraseven: Uagh!"
+},
+{
+"id": "5B8BC6",
+"src": "3cf4a239ad3b",
+"en": "Fake Ultraseven: ……"
+},
+{
+"id": "5B8BEB",
+"src": "ac33f2373cdb",
+"en": "Fake Ultraseven: Hmph!"
+},
+{
+"id": "5B8C0C",
+"src": "e781b5678354",
+"en": "Fake Ultraseven: ……!"
+},
+{
+"id": "5B8C33",
+"src": "e781b5678354",
+"en": "Fake Ultraseven: ……!"
+},
+{
+"id": "5B8C5A",
+"src": "65ba812efdd6",
+"en": "Pandon: ……"
+},
+{
+"id": "5B8C73",
+"src": "65ba812efdd6",
+"en": "Pandon: ……"
+},
+{
+"id": "5B8C8C",
+"src": "65ba812efdd6",
+"en": "Pandon: ……"
+},
+{
+"id": "5B8CA5",
+"src": "65ba812efdd6",
+"en": "Pandon: ……"
+},
+{
+"id": "5B8CBE",
+"src": "65ba812efdd6",
+"en": "Pandon: ……"
+},
+{
+"id": "5B8CD7",
+"src": "65ba812efdd6",
+"en": "Pandon: ……"
+},
+{
+"id": "5B8CF0",
+"src": "65ba812efdd6",
+"en": "Pandon: ……"
+},
+{
+"id": "5B8D09",
+"src": "6eeab181a689",
+"en": "Go: Here I go!"
+},
+{
+"id": "5B8D1C",
+"src": "15d9abbad96e",
+"en": "Go: I can't afford to go down in a place like this…!"
+},
+{
+"id": "5B8D5C",
+"src": "dde638725a30",
+"en": "Go: …Damn it!"
+},
+{
+"id": "5B8D77",
+"src": "bc33615d39e1",
+"en": "Go: It'll take more than that to beat me!"
+},
+{
+"id": "5B8D9E",
+"src": "07b45c18a8b7",
+"en": "Go: Like I'd let an attack like that hit me!"
+},
+{
+"id": "5B8DC7",
+"src": "5bbbf065df48",
+"en": "Go: I'm out of ammo…?! Damn!"
+},
+{
+"id": "5B8DF0",
+"src": "24123b6b16da",
+"en": "Go: It's no good! Too far away…"
+},
+{
+"id": "5B8E11",
+"src": "070d2c14cde4",
+"en": "Kato: Begin combat!"
+},
+{
+"id": "5B8E28",
+"src": "3238b9560143",
+"en": "Kato: …Is this as far as we go…?!"
+},
+{
+"id": "5B8E4D",
+"src": "d58b188c53ab",
+"en": "Kato: What?!"
+},
+{
+"id": "5B8E62",
+"src": "201ac3cdaf4e",
+"en": "Kato: Hm…"
+},
+{
+"id": "5B8E77",
+"src": "9888d5e55d81",
+"en": "Kato: Take cover!"
+},
+{
+"id": "5B8E8E",
+"src": "8954d993888e",
+"en": "Kato: Out of ammo…"
+},
+{
+"id": "5B8EA9",
+"src": "fe7ef1ac3246",
+"en": "Kato: Out of range…"
+},
+{
+"id": "5B8EC4",
+"src": "3bb1ba038887",
+"en": "Ibuki: Let's go!"
+},
+{
+"id": "5B8ED9",
+"src": "214592f5c2cc",
+"en": "Ibuki: How could this happen?!"
+},
+{
+"id": "5B8EF8",
+"src": "7598ad57f675",
+"en": "Ibuki: This is bad! At this rate…"
+},
+{
+"id": "5B8F1F",
+"src": "6bc77c659064",
+"en": "Ibuki: Not bad at all…"
+},
+{
+"id": "5B8F40",
+"src": "3675f7d765ba",
+"en": "Ibuki: An attack like that won't hit me!"
+},
+{
+"id": "5B8F63",
+"src": "27170088c73b",
+"en": "Ibuki: Out of ammo?!"
+},
+{
+"id": "5B8F7E",
+"src": "5474dc1fb84d",
+"en": "Ibuki: They're attacking from all the way over there…!"
+},
+{
+"id": "5B8FAB",
+"src": "119fc75e78a6",
+"en": "Minami: …Fire!"
+},
+{
+"id": "5B8FC2",
+"src": "d108eb069229",
+"en": "Minami: Uaaaagh!"
+},
+{
+"id": "5B8FDB",
+"src": "dbed8b3ea56c",
+"en": "Minami: Whoa!"
+},
+{
+"id": "5B8FEE",
+"src": "2888ba251243",
+"en": "Minami: Damn…!"
+},
+{
+"id": "5B9007",
+"src": "b8c5f5e0cb87",
+"en": "Minami: …Ngh."
+},
+{
+"id": "5B901C",
+"src": "cc94ea2d73e8",
+"en": "Minami: Damn… I'm out of ammo…!"
+},
+{
+"id": "5B9049",
+"src": "dfd24a2c0ebc",
+"en": "Minami: Look how far away they're attacking from…!"
+},
+{
+"id": "5B9078",
+"src": "5601ef98caf5",
+"en": "Kishida: Fire!"
+},
+{
+"id": "5B908B",
+"src": "8599fa505ecb",
+"en": "Kishida: Gwaaagh!"
+},
+{
+"id": "5B90A4",
+"src": "747a6669e2cf",
+"en": "Kishida: This is bad…"
+},
+{
+"id": "5B90BF",
+"src": "c11b84211422",
+"en": "Kishida: Tch…"
+},
+{
+"id": "5B90D6",
+"src": "6d1ff43aa049",
+"en": "Kishida: Whoops!"
+},
+{
+"id": "5B90EB",
+"src": "9aa6feab82cf",
+"en": "Kishida: Out of ammo…!"
+},
+{
+"id": "5B9108",
+"src": "e0e554512987",
+"en": "Kishida: They're attacking from way over there…?"
+},
+{
+"id": "5B9140",
+"src": "a29d4e376459",
+"en": "Ueno: All right, let's go!"
+},
+{
+"id": "5B9159",
+"src": "bb78c238915d",
+"en": "Ueno: …Damn it!"
+},
+{
+"id": "5B9178",
+"src": "e25c6de2f96c",
+"en": "Ueno: Waagh!"
+},
+{
+"id": "5B918F",
+"src": "2e97c2dc95d9",
+"en": "Ueno: Ngh…"
+},
+{
+"id": "5B91A6",
+"src": "27004fc21785",
+"en": "Ueno: All right!"
+},
+{
+"id": "5B91BB",
+"src": "6792e97fc59f",
+"en": "Ueno: Oh no! I'm out of ammo…"
+},
+{
+"id": "5B91E0",
+"src": "6103530b15a9",
+"en": "Ueno: That's dirty! Come over here and fight!"
+},
+{
+"id": "5B9207",
+"src": "7356b045d8bd",
+"en": "Oka: Attacking!"
+},
+{
+"id": "5B921E",
+"src": "2951a5590b32",
+"en": "Oka: Ngh… I can't take any more…"
+},
+{
+"id": "5B9247",
+"src": "194cc13c6f02",
+"en": "Oka: Eeeeek!"
+},
+{
+"id": "5B9260",
+"src": "b1b35895ebd3",
+"en": "Oka: I'm still all right…"
+},
+{
+"id": "5B9281",
+"src": "5c1c9d72717b",
+"en": "Oka: Look out!"
+},
+{
+"id": "5B9294",
+"src": "1c1b2f4f6d45",
+"en": "Oka: I'm out of ammo…!"
+},
+{
+"id": "5B92B7",
+"src": "1bd06920079e",
+"en": "Oka: I can't fight back at this distance…"
+},
+{
+"id": "5B92E2",
+"src": "cc594e27a58f",
+"en": "Takkong: Graaaah!"
+},
+{
+"id": "5B9309",
+"src": "fb9ce873b11b",
+"en": "Takkong: Gra… aah… ah…"
+},
+{
+"id": "5B933E",
+"src": "cc594e27a58f",
+"en": "Takkong: Graaaah!"
+},
+{
+"id": "5B9365",
+"src": "cc594e27a58f",
+"en": "Takkong: Graaaah!"
+},
+{
+"id": "5B938C",
+"src": "07b9a2f8566f",
+"en": "Takkong: ……"
+},
+{
+"id": "5B93B1",
+"src": "07b9a2f8566f",
+"en": "Takkong: ……"
+},
+{
+"id": "5B93D6",
+"src": "07b9a2f8566f",
+"en": "Takkong: ……"
+},
+{
+"id": "5B93FB",
+"src": "6dd9dd41aca5",
+"en": "Gudon: Graaaah!"
+},
+{
+"id": "5B9414",
+"src": "ed88826b2e14",
+"en": "Gudon: Gra… aah… ah…"
+},
+{
+"id": "5B943B",
+"src": "6dd9dd41aca5",
+"en": "Gudon: Graaaah!"
+},
+{
+"id": "5B9454",
+"src": "6dd9dd41aca5",
+"en": "Gudon: Graaaah!"
+},
+{
+"id": "5B946D",
+"src": "fe2090581c40",
+"en": "Gudon: ……"
+},
+{
+"id": "5B9484",
+"src": "fe2090581c40",
+"en": "Gudon: ……"
+},
+{
+"id": "5B949B",
+"src": "fe2090581c40",
+"en": "Gudon: ……"
+},
+{
+"id": "5B94B2",
+"src": "85e6525dfd94",
+"en": "Twin Tail: Gyaaaan!"
+},
+{
+"id": "5B94D1",
+"src": "324a1f82bd34",
+"en": "Twin Tail: Gya… aah… ah…"
+},
+{
+"id": "5B94FE",
+"src": "85e6525dfd94",
+"en": "Twin Tail: Gyaaaan!"
+},
+{
+"id": "5B951D",
+"src": "85e6525dfd94",
+"en": "Twin Tail: Gyaaaan!"
+},
+{
+"id": "5B953C",
+"src": "0498061dd216",
+"en": "Twin Tail: ……"
+},
+{
+"id": "5B9559",
+"src": "0498061dd216",
+"en": "Twin Tail: ……"
+},
+{
+"id": "5B9576",
+"src": "0498061dd216",
+"en": "Twin Tail: ……"
+},
+{
+"id": "5B9593",
+"src": "4efd2edbbe2e",
+"en": "Twin Tail: Gyaaaan!"
+},
+{
+"id": "5B95BA",
+"src": "0aac42a94963",
+"en": "Twin Tail: Gya… aah… ah…"
+},
+{
+"id": "5B95EF",
+"src": "4efd2edbbe2e",
+"en": "Twin Tail: Gyaaaan!"
+},
+{
+"id": "5B9616",
+"src": "4efd2edbbe2e",
+"en": "Twin Tail: Gyaaaan!"
+},
+{
+"id": "5B963D",
+"src": "e972b7f7101a",
+"en": "Twin Tail: ……"
+},
+{
+"id": "5B9662",
+"src": "e972b7f7101a",
+"en": "Twin Tail: ……"
+},
+{
+"id": "5B9687",
+"src": "e972b7f7101a",
+"en": "Twin Tail: ……"
+},
+{
+"id": "5B96AC",
+"src": "cebcdebe71a0",
+"en": "Seamons: Gyaaaan!"
+},
+{
+"id": "5B96C9",
+"src": "6db0ff7e1602",
+"en": "Seamons: Gya… aah… ah…"
+},
+{
+"id": "5B96F4",
+"src": "cebcdebe71a0",
+"en": "Seamons: Gyaaaan!"
+},
+{
+"id": "5B9711",
+"src": "cebcdebe71a0",
+"en": "Seamons: Gyaaaan!"
+},
+{
+"id": "5B972E",
+"src": "65e40329de7c",
+"en": "Seamons: ……"
+},
+{
+"id": "5B9749",
+"src": "65e40329de7c",
+"en": "Seamons: ……"
+},
+{
+"id": "5B9764",
+"src": "65e40329de7c",
+"en": "Seamons: ……"
+},
+{
+"id": "5B977F",
+"src": "b215f7d297f7",
+"en": "Seagorath: Gyaaaan!"
+},
+{
+"id": "5B979C",
+"src": "c487ee3466aa",
+"en": "Seagorath: Gya… aah… ah…"
+},
+{
+"id": "5B97C7",
+"src": "b215f7d297f7",
+"en": "Seagorath: Gyaaaan!"
+},
+{
+"id": "5B97E4",
+"src": "b215f7d297f7",
+"en": "Seagorath: Gyaaaan!"
+},
+{
+"id": "5B9801",
+"src": "82f4db1016a7",
+"en": "Seagorath: ……"
+},
+{
+"id": "5B981C",
+"src": "82f4db1016a7",
+"en": "Seagorath: ……"
+},
+{
+"id": "5B9837",
+"src": "82f4db1016a7",
+"en": "Seagorath: ……"
+},
+{
+"id": "5B9852",
+"src": "8e93d2af7fc2",
+"en": "Bemstar: ……"
+},
+{
+"id": "5B986D",
+"src": "8e93d2af7fc2",
+"en": "Bemstar: ……"
+},
+{
+"id": "5B9888",
+"src": "8e93d2af7fc2",
+"en": "Bemstar: ……"
+},
+{
+"id": "5B98A3",
+"src": "8e93d2af7fc2",
+"en": "Bemstar: ……"
+},
+{
+"id": "5B98BE",
+"src": "8e93d2af7fc2",
+"en": "Bemstar: ……"
+},
+{
+"id": "5B98D9",
+"src": "8e93d2af7fc2",
+"en": "Bemstar: ……"
+},
+{
+"id": "5B98F4",
+"src": "8e93d2af7fc2",
+"en": "Bemstar: ……"
+},
+{
+"id": "5B990F",
+"src": "420094eda468",
+"en": "Barricane: ……"
+},
+{
+"id": "5B992A",
+"src": "420094eda468",
+"en": "Barricane: ……"
+},
+{
+"id": "5B9945",
+"src": "420094eda468",
+"en": "Barricane: ……"
+},
+{
+"id": "5B9960",
+"src": "420094eda468",
+"en": "Barricane: ……"
+},
+{
+"id": "5B997B",
+"src": "420094eda468",
+"en": "Barricane: ……"
+},
+{
+"id": "5B9996",
+"src": "420094eda468",
+"en": "Barricane: ……"
+},
+{
+"id": "5B99B1",
+"src": "420094eda468",
+"en": "Barricane: ……"
+},
+{
+"id": "5B99CC",
+"src": "b2600f1ef155",
+"en": "Black King: Graaaah!"
+},
+{
+"id": "5B99ED",
+"src": "94cfd87c37cc",
+"en": "Black King: Gra… aah… ah…"
+},
+{
+"id": "5B9A1C",
+"src": "b2600f1ef155",
+"en": "Black King: Graaaah!"
+},
+{
+"id": "5B9A3D",
+"src": "b2600f1ef155",
+"en": "Black King: Graaaah!"
+},
+{
+"id": "5B9A5E",
+"src": "f1aa03fafa1c",
+"en": "Black King: ……"
+},
+{
+"id": "5B9A7D",
+"src": "f1aa03fafa1c",
+"en": "Black King: ……"
+},
+{
+"id": "5B9A9C",
+"src": "f1aa03fafa1c",
+"en": "Black King: ……"
+},
+{
+"id": "5B9ABB",
+"src": "054a9e0f2424",
+"en": "Yametaranse: Everyone, quit quitting!"
+},
+{
+"id": "5B9AEA",
+"src": "1e3bbacf0075",
+"en": "Yametaranse: ……"
+},
+{
+"id": "5B9B07",
+"src": "7ddb2bdcec6b",
+"en": "Yametaranse: Please, quit it!"
+},
+{
+"id": "5B9B26",
+"src": "7ddb2bdcec6b",
+"en": "Yametaranse: Please, quit it!"
+},
+{
+"id": "5B9B45",
+"src": "7ddb2bdcec6b",
+"en": "Yametaranse: Please, quit it!"
+},
+{
+"id": "5B9B64",
+"src": "1e3bbacf0075",
+"en": "Yametaranse: ……"
+},
+{
+"id": "5B9B81",
+"src": "1e3bbacf0075",
+"en": "Yametaranse: ……"
+},
+{
+"id": "5B9B9E",
+"src": "c1736ed3a485",
+"en": "Alien Bat: Die here in this arena, like a gladiator of ancient Rome!"
+},
+{
+"id": "5B9BDE",
+"src": "6320f86d6e2d",
+"en": "Alien Bat: Gwaaaagh!"
+},
+{
+"id": "5B9BFB",
+"src": "db453e3828fe",
+"en": "Alien Bat: Gwagh!"
+},
+{
+"id": "5B9C12",
+"src": "59eb903c35f4",
+"en": "Alien Bat: Ngh…"
+},
+{
+"id": "5B9C2B",
+"src": "053dbc96a5b0",
+"en": "Alien Bat: Hahahahaha…!"
+},
+{
+"id": "5B9C4C",
+"src": "ba0ff0c49050",
+"en": "Alien Bat: Nngh…"
+},
+{
+"id": "5B9C65",
+"src": "ba0ff0c49050",
+"en": "Alien Bat: Nngh…"
+},
+{
+"id": "5B9C7E",
+"src": "61aa63d6000f",
+"en": "Zetton: Zetton…"
+},
+{
+"id": "5B9CA3",
+"src": "f884b03eaec2",
+"en": "Zetton: ……"
+},
+{
+"id": "5B9CC6",
+"src": "f884b03eaec2",
+"en": "Zetton: ……"
+},
+{
+"id": "5B9CE9",
+"src": "f884b03eaec2",
+"en": "Zetton: ……"
+},
+{
+"id": "5B9D0C",
+"src": "f884b03eaec2",
+"en": "Zetton: ……"
+},
+{
+"id": "5B9D2F",
+"src": "f884b03eaec2",
+"en": "Zetton: ……"
+},
+{
+"id": "5B9D52",
+"src": "f884b03eaec2",
+"en": "Zetton: ……"
+},
+{
+"id": "5B9D75",
+"src": "db9659d8d89d",
+"en": "Alien Demon: ……"
+},
+{
+"id": "5B9D90",
+"src": "db9659d8d89d",
+"en": "Alien Demon: ……"
+},
+{
+"id": "5B9DAB",
+"src": "db9659d8d89d",
+"en": "Alien Demon: ……"
+},
+{
+"id": "5B9DC6",
+"src": "db9659d8d89d",
+"en": "Alien Demon: ……"
+},
+{
+"id": "5B9DE1",
+"src": "db9659d8d89d",
+"en": "Alien Demon: ……"
+},
+{
+"id": "5B9DFC",
+"src": "db9659d8d89d",
+"en": "Alien Demon: ……"
+},
+{
+"id": "5B9E17",
+"src": "db9659d8d89d",
+"en": "Alien Demon: ……"
+},
+{
+"id": "5B9E32",
+"src": "d38770ecd786",
+"en": "Windom: ……"
+},
+{
+"id": "5B9E4D",
+"src": "d38770ecd786",
+"en": "Windom: ……"
+},
+{
+"id": "5B9E68",
+"src": "d38770ecd786",
+"en": "Windom: ……"
+},
+{
+"id": "5B9E83",
+"src": "d38770ecd786",
+"en": "Windom: ……"
+},
+{
+"id": "5B9E9E",
+"src": "d38770ecd786",
+"en": "Windom: ……"
+},
+{
+"id": "5B9EB9",
+"src": "d38770ecd786",
+"en": "Windom: ……"
+},
+{
+"id": "5B9ED4",
+"src": "d38770ecd786",
+"en": "Windom: ……"
+},
+{
+"id": "5B9EEF",
+"src": "6e304dc1f331",
+"en": "Miclas: Gyaaaan!"
+},
+{
+"id": "5B9F0A",
+"src": "6dd61771cf29",
+"en": "Miclas: Gya… aah… ah…"
+},
+{
+"id": "5B9F33",
+"src": "6e304dc1f331",
+"en": "Miclas: Gyaaaan!"
+},
+{
+"id": "5B9F4E",
+"src": "6e304dc1f331",
+"en": "Miclas: Gyaaaan!"
+},
+{
+"id": "5B9F69",
+"src": "1ee79703fe4b",
+"en": "Miclas: ……"
+},
+{
+"id": "5B9F82",
+"src": "1ee79703fe4b",
+"en": "Miclas: ……"
+},
+{
+"id": "5B9F9B",
+"src": "1ee79703fe4b",
+"en": "Miclas: ……"
+},
+{
+"id": "5B9FB4",
+"src": "1de23a3dffb6",
+"en": "Agira: Graaaah!"
+},
+{
+"id": "5B9FCD",
+"src": "3c4fa6e67f60",
+"en": "Agira: Gra… aah… ah…"
+},
+{
+"id": "5B9FF4",
+"src": "1de23a3dffb6",
+"en": "Agira: Graaaah!"
+},
+{
+"id": "5BA00D",
+"src": "1de23a3dffb6",
+"en": "Agira: Graaaah!"
+},
+{
+"id": "5BA026",
+"src": "3768217e3961",
+"en": "Agira: ……"
+},
+{
+"id": "5BA03D",
+"src": "3768217e3961",
+"en": "Agira: ……"
+},
+{
+"id": "5BA054",
+"src": "3768217e3961",
+"en": "Agira: ……"
+}
+]

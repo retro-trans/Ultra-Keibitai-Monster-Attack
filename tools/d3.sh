@@ -1,0 +1,3 @@
+#!/bin/sh
+# compact 3-column disassembly: d3.sh ADDR:LEN ...
+py -3.11 "$(dirname "$0")/disasm.py" "$@" | cut -c1-68 | awk '{printf "%s%s",$0,(NR%3?" | ":"\n")}END{print ""}' | sed 's/  */ /g;s/080/ /g;s/#0x/#/g'

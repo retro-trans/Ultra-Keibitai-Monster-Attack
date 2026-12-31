@@ -1,0 +1,107 @@
+[
+ {
+  "jp": "了解",
+  "en": "Roger!",
+  "note": ""
+ },
+ {
+  "jp": "キャップ",
+  "en": "Cap",
+  "note": "only for Muramatsu"
+ },
+ {
+  "jp": "隊長",
+  "en": "Captain",
+  "note": ""
+ },
+ {
+  "jp": "隊員",
+  "en": "Crew / member",
+  "note": ""
+ },
+ {
+  "jp": "ウルトラ５つの誓い",
+  "en": "The Five Ultra Oaths",
+  "note": ""
+ },
+ {
+  "jp": "アンドロイド０指令",
+  "en": "Android Zero Directive",
+  "note": ""
+ },
+ {
+  "jp": "宇宙ステーションＶ３",
+  "en": "Space Station V3",
+  "note": ""
+ },
+ {
+  "jp": "多々良島",
+  "en": "Tatara Island",
+  "note": ""
+ },
+ {
+  "jp": "ジョンスン島",
+  "en": "Johnson Island",
+  "note": ""
+ },
+ {
+  "jp": "反撃不能",
+  "en": "Can't counter",
+  "note": ""
+ },
+ {
+  "jp": "味方フェイズ",
+  "en": "Allied Phase",
+  "note": ""
+ },
+ {
+  "jp": "敵フェイズ",
+  "en": "Enemy Phase",
+  "note": ""
+ },
+ {
+  "jp": "図鑑",
+  "en": "Database",
+  "note": ""
+ },
+ {
+  "jp": "味方戦力",
+  "en": "Our Forces",
+  "note": ""
+ },
+ {
+  "jp": "支持率",
+  "en": "Support",
+  "note": ""
+ },
+ {
+  "jp": "改造／開発",
+  "en": "Upgrade",
+  "note": ""
+ },
+ {
+  "jp": "能力",
+  "en": "Status",
+  "note": ""
+ },
+ {
+  "jp": "作戦室",
+  "en": "War Room",
+  "note": ""
+ },
+ {
+  "jp": "出動準備",
+  "en": "Launch",
+  "note": ""
+ },
+ {
+  "jp": "作戦終了",
+  "en": "MISSION END",
+  "note": ""
+ },
+ {
+  "jp": "星人",
+  "en": "Alien + name",
+  "note": "plural for the people: Baltans, Pedans"
+ }
+]

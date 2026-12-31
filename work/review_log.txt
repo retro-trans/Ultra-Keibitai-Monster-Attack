@@ -1,0 +1,44 @@
+accuracy	361	Call the Cap!	Call Cap!
+accuracy	667	Pigmon: …Monsters beaten by Science Patrol and Ultraman…	Pigmon: …The monsters defeated by the Science Patrol and Ultraman
+accuracy	668	Geronimon's power bring them back to life.	are being revived by Geronimon's power.
+accuracy	669	They plan all-out attack. It start already.	A plan for an all-out attack is under way.
+accuracy	672	Pigmon: In five hours, from all over world,	Pigmon: In five hours, more than 60 monsters
+accuracy	673	more than 60 monsters come together in Japan.	from around the world will gather in Japan.
+accuracy	674	Beat Geronimon now, before then.	Defeat Geronimon while you still can.
+accuracy	676	Pigmon: Geronimon is chief of monsters.	Pigmon: Geronimon is the chieftain of the monsters.
+accuracy	677	Have psychic powers. Be careful!	It has psychic powers. Be careful!
+accuracy	690	Pigmon: I show you way.	Pigmon: I will guide you.
+accuracy	708	Ide: Don't get so worked up. Ultraman will be along any minute now.	Ide: Don't try to act so tough. Relax, Ultraman'll be along any minute now.
+accuracy	864	that this Earth will become a star	that this Earth will become a world
+accuracy	2451	Voice: This time, we lose. Ultraman,	Voice: We lose this time, Ultraman.
+accuracy	2452	you had better be grateful to MAT…	You had better be grateful to MAT…
+accuracy	2729	Arashi: For the past several months, no country in the world	Arashi: No country anywhere in the world is supposed to have
+accuracy	2730	should've been testing atomic bombs. Where on earth did it come from?	tested an atomic bomb in the past several months.
+accuracy	2731	I can't make sense of it.	So where on earth did this come from?
+accuracy	3396	not only Yapool, but all of its alien henchmen, too?!	not only Yapool,
+accuracy	3397	There's no end to them!	but all of its alien henchmen, too?!
+editorial	q150	Alien Mefilas: I have not given up on the Earth. I will be back!	Alien Mefilas: I have not given up. I will be back!
+editorial	q219	Eleking: Geeeek!	Eleking: Skreeee!
+editorial	q220	Eleking: Geeek……	Eleking: Skreee……
+editorial	q221	Eleking: Geeeek!	Eleking: Skreeee!
+editorial	q222	Eleking: Geeeek!	Eleking: Skreeee!
+editorial	q226	Eleking: Geeeek!	Eleking: Skreeee!
+editorial	q227	Eleking: Geeek……	Eleking: Skreee……
+editorial	q228	Eleking: Geeeek!	Eleking: Skreeee!
+editorial	q229	Eleking: Geeeek!	Eleking: Skreeee!
+proof	2732	Muramatsu: Neither can I…	Muramatsu: I have no idea…
+proof	3349	Dan: Ah, that's a small VTOL!	Dan: Ah, that's a Small VTOL!
+playtest	05A158	This beautiful star, Earth,	This beautiful planet, Earth,
+playtest	058D00	Take off	Fly
+playtest	058D10	Separate	Split
+playtest	058D18	Combine	Merge
+playtest	058E90	End your actions?	End your turn?
+playtest	058EE4	Appeal	Call Out
+playtest	058704	%sR0 has %sR1	%sR0 takes aim at %sR1
+playtest	058714	in its sights.	and moves to attack.
+playtest	058724	%sR0 has %sR1	%sR0 is heading to %sR1
+playtest	058734	to protect and is on the way.	to protect it.
+playtest	058750	%sR0 has changed	%sR0 has set out
+playtest	058764	its destination.	for a new destination.
+playtest	1031	When all three are flying side by side, they can combine into Ultra Hawk 1.	When all three are flying side by side, they can merge into Ultra Hawk 1.
+playtest	1057	Soga: We should've at least asked its name. Hahaha!	Soga: We should've at least asked his name. Hahaha!
