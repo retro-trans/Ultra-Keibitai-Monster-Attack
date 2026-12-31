@@ -5,7 +5,7 @@ import struct,json,sys,re,os,hashlib
 import font,engine,assets,gfx
 from emu import SRC,ROOT
 from strip_jp import load,fp,EN
-VERSION=sys.argv[1] if len(sys.argv)>1 and __name__=='__main__' else '0.1.3'
+VERSION=sys.argv[1] if len(sys.argv)>1 and __name__=='__main__' else '0.8.0'
 BOX_W=184; BOX_LINES=2; LINE_BYTES=46; ROW_W=204
 MAXARG=31   # %s arguments are copied to a 32-byte buffer
 DIALOG={'47','49'}

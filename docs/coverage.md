@@ -1,6 +1,6 @@
-# Coverage, build 0.1.3
+# Coverage, build 0.8.0
 
-Target language: English. ROM SHA-1 `c7a1ed76a4b9233694f3d63f9bd5353a3ae6b39f`.
+Target language: English. ROM SHA-1 `c7a1ed76a4b9233694f3d63f9bd5353a3ae6b39f`, the same as 0.1.3, so every check named below for 0.1.3 holds for 0.8.0.
 
 ## Translation
 | Source | Done | Kept in Japanese |
@@ -25,6 +25,9 @@ Accuracy and editorial were one read, not two. The interface strings and quotes 
 ## Playtest
 The playtest reports and screenshots named here stay on the project's own machine.
 
+Build 0.8.0: stage 17 was cleared again from power-on, with lowered enemy HP, up to the stage map after it. A save written by the Japanese
+ROM loaded in the English one.
+
 Second playtest: stages 18, 10 and 2 were cleared on build 0.1.1, one stage was lost on purpose, and 4 defects were fixed in 0.1.2. All
 43 monster and 18 craft entries of the database were viewed. See `work/playtests/ultra-keibitai-20261231b/report.md`.
 
@@ -45,7 +48,7 @@ repeated: 0.1.1 changes a few texts, label positions and five menu words.
 | Font simulation against the game (0.1.3) | 2984 of 3260 different script pages were drawn, and all of them equal the simulation pixel for pixel; so do all 228 strings on 20 War Room screens. The other 276 pages were not drawn in this run |
 
 ## Not checked
-- Build 0.1.3 changed the font spacing, titles, banners and battle buttons. No stage was won by playing on it.
+- Build 0.1.3 changed the font spacing, titles, banners and battle buttons. Only stage 17 was won by playing after that.
 - No complete playthrough. 24 of the 30 stages were never won by playing. Later stages were started directly with test data.
 - 273 script lines not drawn in the replays (`tools/coverage.py -v` lists them) passed the build checks only. Most need a certain battle
   event, unit or earlier answer.

@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.8.0 (2026-12-31)
+First public release. The game is the same as 0.1.3, byte for byte. Only the version number changed.
+
 ## 0.1.3 (2026-12-31)
 All text now uses the Fusion Pixel font exactly as designed.
 

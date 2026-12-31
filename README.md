@@ -15,14 +15,23 @@ The parts that most need a player are listed under [Status](#status).
 
 ## Play it
 
-**No patch has been released yet.** The current version is 0.1.3, and for now you have to [build it yourself](#translate-it). It covers:
+The latest release is **[v0.8.0](https://github.com/retro-trans/Ultra-Keibitai-Monster-Attack/releases/tag/v0.8.0)**, the first public version. It covers:
 
 - All story text: 3,446 lines of dialogue, narration, choices and the ending.
 - 1,035 interface strings: menus, units, weapons, terrain, objectives, the database and the credits, plus 457 battle quotes.
 - 47 pictures with text: title logo, stage titles, buttons, tabs and mission banners.
 - A proportional English font.
 
-You need your own dump of the Japanese cartridge. It must match these values:
+### Apply
+
+The easiest way is [Retro Trans](https://github.com/retro-trans/retro-trans-tools/releases/latest). Open **Automatic**, refresh the
+catalog, select your Japanese `.gba` file, choose **Latest** and click **Patch**. Or patch it yourself:
+
+| Platform | Edition | Required input | Patch |
+| --- | --- | --- | --- |
+| Game Boy Advance | Japan (BUTJ) | Japanese cartridge dump, `.gba` | `Ultra-Keibitai-Monster-Attack-English-v0.8.0.xdelta` |
+
+Your Japanese `.gba` must match these values. The patch refuses a file that does not match.
 
 | | |
 | --- | --- |
@@ -32,8 +41,14 @@ You need your own dump of the Japanese cartridge. It must match these values:
 | MD5 | `d4d5b7d5370be6cd8c695ec5483f676e` |
 | SHA-256 | `0e291011ac3b60d2f8ccd2798a1a71e31f468fa3d45133a9a6c8b1f87662a228` |
 
-**Start the English game from power-on.** Emulator save states from the Japanese game or an older build keep old data in memory. The
-cartridge save type is unchanged, but saves made with the Japanese game have not been tested.
+Use Delta Patcher, or xdelta3 on the command line:
+
+    xdelta3 -d -s "Ultra Keibitai - Monster Attack (Japan).gba" Ultra-Keibitai-Monster-Attack-English-v0.8.0.xdelta "Ultra Keibitai - Monster Attack (English v0.8.0).gba"
+
+The result must have the SHA-256 `db36475dbfc2ab001c427be829430222e03c59528cd708fd556a41262600a685`.
+
+**Start the English game from power-on.** Emulator save states from the Japanese game or an older build keep old data in memory. Normal
+cartridge saves carry over: a save made by the Japanese game loaded in the English one in our emulator. Back up your save first.
 
 ## Check the translation
 
@@ -61,10 +76,10 @@ Each line is `NUMBER|text`. Leave the number alone, and keep codes such as `%sR0
 made for you. The build stops if a line is too wide, a code is missing or a letter is not in the font. For letters beyond English, add them to
 the list in `tools/font.py`.
 
-Without changes, version 0.1.3 builds to the SHA-1 `c7a1ed76a4b9233694f3d63f9bd5353a3ae6b39f`. To make a patch:
+Without changes, version 0.8.0 builds to the SHA-1 `c7a1ed76a4b9233694f3d63f9bd5353a3ae6b39f`. To make a patch:
 
 ```sh
-python tools/mkpatch.py make "work/source/Ultra Keibitai - Monster Attack (Japan).gba" "work/output/Ultra Keibitai - Monster Attack (English v0.1.3).gba" my-patch.bps
+python tools/mkpatch.py make "work/source/Ultra Keibitai - Monster Attack (Japan).gba" "work/output/Ultra Keibitai - Monster Attack (English v0.8.0).gba" my-patch.bps
 ```
 
 ## What is here
@@ -131,10 +146,10 @@ Names follow the [Ultraman Wiki](https://ultra.fandom.com/wiki/Ultraman_Wiki) wh
 | Human proofreading | not started. The text has had two machine reads: one for accuracy and style, one for proofreading |
 | Playtesting | 6 of 30 stages won, in the project's own emulator |
 
-**Won in English:** stages 1, 2, 9, 10, 17 and 18, on versions 0.1.0 and 0.1.1, with cheats such as lowered enemy HP. Losing, saving and loading
-also worked. No stage has been won on 0.1.3, which changed the font spacing, stage titles and battle buttons.
+**Won in English:** stage 17 on v0.8.0, and stages 1, 2, 9, 10 and 18 on earlier builds, with cheats such as lowered enemy HP. Losing, saving
+and loading also worked.
 
-**Checked by a tool:** on 0.1.3, 2,984 of 3,260 pages of story text were drawn in the running game, and every one matched the font exactly.
+**Checked by a tool:** 2,984 of 3,260 pages of story text were drawn in the running game, and every one matched the font exactly.
 
 **Not checked yet:** winning the other 24 stages, 276 pages of story text that never came up, and anything on a real Game Boy Advance. The
 second emulator we tried, Mednafen, has only shown the opening.
